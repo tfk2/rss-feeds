@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Garmin Rumors",
+   "source_home": "https://garminrumors.com/",
+   "title": "Velo Says Garmin Owns the Best Training Data, but Its Software Gives Big Tech an Opening",
+   "link": "https://garminrumors.com/velo-garmin-training-data-ai/",
+   "published": "2026-11-29T03:18:10Z",
+   "date": "2026-11-29",
+   "first_seen": "2026-11-29T03:21:03Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Velo’s senior tech editor, Josh Ross, published a column on Friday arguing that Garmin has more training data than any of its rivals, but still hasn’t figured out what to do with it. Active Intelligence, the main Garmin feature it calls AI-powered, is part of Connect+. Image: Garmin. His argument is that bike computer hardware […]"
+  },
+  {
    "source": "Engadget",
    "source_home": "https://www.engadget.com/",
    "title": "5 Whoop alternatives worth considering for health & fitness tracking",
