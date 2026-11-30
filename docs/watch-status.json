@@ -128,13 +128,13 @@
  "Android Central": {
   "ok": true,
   "items": 50,
-  "kept": 5,
+  "kept": 4,
   "last_ok": "2026-11-30T11:00Z"
  },
  "Notebookcheck": {
   "ok": true,
   "items": 500,
-  "kept": 13,
+  "kept": 12,
   "last_ok": "2026-11-30T11:00Z"
  },
  "Pocket-lint": {
@@ -175,8 +175,7 @@
  },
  "Engadget": {
   "ok": true,
-  "items": 20,
-  "kept": 0,
-  "last_ok": "2026-11-30T11:00Z"
+  "last_ok": "2026-11-30T11:00Z",
+  "error": "no items (bozo: none; starts: '<?xml version=\"1.0\" encoding=\"UTF-8\"?> <rss version=\"2.0\" xmlns:content=\"http://purl.org/rss/1.0/modules/content/\" ')"
  }
 }
