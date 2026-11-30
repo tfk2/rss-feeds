@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "source": "Android Authority",
+   "source_home": "https://www.androidauthority.com/",
+   "title": "Amazfit brings Garmin-style live workout tracking to its smartwatches",
+   "link": "https://www.androidauthority.com/amazfit-november-update-live-workout-sharing-3741299/",
+   "published": "2026-11-30T15:25:16Z",
+   "date": "2026-11-30",
+   "first_seen": "2026-11-30T15:31:03Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Friends and family can follow your workouts in real time."
+  },
+  {
+   "source": "Tom's Guide",
+   "source_home": "https://www.tomsguide.com/",
+   "title": "The Soundcore AeroClips are my favorite open-ear earbuds for the gym, and they’re nearly 50% off for Cyber Monday",
+   "link": "https://www.tomsguide.com/audio/headphones/the-soundcore-aeroclips-are-my-favorite-open-ear-earbuds-for-the-gym-and-theyre-nearly-50-percent-off-for-cyber-monday",
+   "published": "2026-11-30T15:22:04Z",
+   "date": "2026-11-30",
+   "first_seen": "2026-11-30T15:31:03Z",
+   "topics": [
+    "sports_earphones"
+   ],
+   "excerpt": "Get up to 47% off AeroClips and 15% off the newer AeroClips 2 with Cyber Monday headphone deals."
+  },
+  {
    "source": "The Verge",
    "source_home": "https://www.theverge.com/",
    "title": "The Verge’s guide to Cyber Monday 2026",
@@ -1836,19 +1862,6 @@
     "sports_earphones"
    ],
    "excerpt": "GymKit has been one of Apple Watch’s smartest fitness features since it launched in 2017. Tap your watch to compatible gym equipment, and Apple Watch shares your heart rate while the machine sends back metrics like distance, incline, pace, and calories. With iOS 27, Apple is expanding that idea beyond Apple Watch . I tested the new GymKit on iPhone and AirPods Pro 3 ($149, reg. $249) experience wi"
-  },
-  {
-   "source": "Android Authority",
-   "source_home": "https://www.androidauthority.com/",
-   "title": "Train for weeks between charges with the Amazfit Active Max at 30% off",
-   "link": "https://www.androidauthority.com/amazfit-active-max-black-friday-deal-3738392/",
-   "published": "2026-11-23T15:29:44Z",
-   "date": "2026-11-23",
-   "first_seen": "2026-11-23T15:40:48Z",
-   "topics": [
-    "watches"
-   ],
-   "excerpt": "The Amazfit Active Max is down to $118.99 on Amazon, matching its all-time low with up to 25 days of battery life."
   }
  ]
 }
