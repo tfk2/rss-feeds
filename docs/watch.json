@@ -1,6 +1,20 @@
 {
  "stories": [
   {
+   "source": "Cycling Weekly",
+   "source_home": "https://www.cyclingweekly.com/",
+   "title": "With over 250 hours logged on my Wahoo Kickr Core 2 with Zwift Cog and Click to date, there's no need to second-guess buying one this Cyber Monday",
+   "link": "https://www.cyclingweekly.com/deals/with-over-250-hours-logged-on-my-wahoo-kickr-core-2-with-zwift-cog-and-click-to-date-theres-no-need-to-second-guess-buying-one-this-cyber-monday",
+   "published": "2026-11-30T10:21:55Z",
+   "date": "2026-11-30",
+   "first_seen": "2026-11-30T10:31:03Z",
+   "topics": [
+    "cycling_computers",
+    "sports_software"
+   ],
+   "excerpt": "Wahoo Kickr Core 2 with Zwift Cog down to £399 from £500 in the UK and $399 down from $549.99 this Cyber Monday"
+  },
+  {
    "source": "Gadgets & Wearables",
    "source_home": "https://gadgetsandwearables.com/",
    "title": "Google Pixel Watch 5 gets some tempting Cyber Monday discounts",
@@ -424,7 +438,7 @@
   {
    "source": "Android Central",
    "source_home": "https://www.androidcentral.com/",
-   "title": "I've compared these two Fitbit models to see which one is best for you this Black Friday — do you want performance, or affordability?",
+   "title": "This is your last chance to score two of our favorite Fitbit models this Cyber Monday — but do you want performance, or affordability?",
    "link": "https://www.androidcentral.com/wearables/fitbit/ive-compared-these-two-fitbit-models-to-see-which-one-is-best-for-you-this-black-friday-do-you-want-performance-or-affordability",
    "published": "2026-11-27T07:48:48Z",
    "date": "2026-11-27",
@@ -1914,19 +1928,6 @@
     "sports_earphones"
    ],
    "excerpt": "Apple's AirPods Pro 3 are just $149 in Amazon's Black Friday sale. Don't miss out on this."
-  },
-  {
-   "source": "WinFuture",
-   "source_home": "https://winfuture.de/",
-   "title": "Black Week bei Media Markt & Saturn: Diese 12 Angebote lohnen sich",
-   "link": "https://winfuture.de/news,162837.html",
-   "published": "2026-11-23T10:30:00Z",
-   "date": "2026-11-23",
-   "first_seen": "2026-11-24T07:40:42Z",
-   "topics": [
-    "watches"
-   ],
-   "excerpt": "Neue Prospekte, große Versprechen: Media Markt und Saturn läuten die Black Week ein. Doch wo lohnt sich der Griff zum Warenkorb wirk­lich? Unser Preischeck zeigt 12 echte Schnäppchen - von Fern­seher und Konsole bis Smartwatch und Kühlschrank. ( Weiter lesen )"
   }
  ]
 }
