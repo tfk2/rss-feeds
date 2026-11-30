@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Android Authority",
+   "source_home": "https://www.androidauthority.com/",
+   "title": "Garmin’s Venu 3S smartwatch is $151 off for Cyber Monday",
+   "link": "https://www.androidauthority.com/garmin-venu-3s-cyber-monday-deal-3741431/",
+   "published": "2026-11-30T19:33:07Z",
+   "date": "2026-11-30",
+   "first_seen": "2026-11-30T19:40:55Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "The compact 41mm Garmin Venu 3S drops to $299 on Amazon, saving you $151 on Garmin's AMOLED fitness smartwatch."
+  },
+  {
    "source": "Tom's Guide",
    "source_home": "https://www.tomsguide.com/",
    "title": "My favorite headphones have industry-leading ANC — and the AirPods Max 2 just crashed to their lowest-ever price",
@@ -1810,19 +1823,6 @@
     "sports_earphones"
    ],
    "excerpt": "I've been testing the Baseus PicoGo Pro for over a week now and it's one of the smartest GaN chargers, plus it's discounted down by 31% off for Black Friday."
-  },
-  {
-   "source": "Garmin News",
-   "source_home": "https://www.garminnews.com/",
-   "title": "Garmin Releases Fresh Beta Update 28.08 for Fenix 7, Epix 2, and MARQ Gen 2: What’s New?",
-   "link": "https://www.garminnews.com/garmin-releases-fresh-beta-update-28-08-for-fenix-7-epix-2-and-marq-gen-2-whats-new/",
-   "published": "2026-11-23T19:32:39Z",
-   "date": "2026-11-23",
-   "first_seen": "2026-11-23T19:40:57Z",
-   "topics": [
-    "watches"
-   ],
-   "excerpt": "Garmin has started releasing a fresh beta software update, version 28.08, for several of its high-end smartwatches. The update is currently making its way to the Fenix 7, Quatix 7, Epix 2, Enduro 2, and MARQ Gen 2 models. Rather than introducing major new features, this release focuses on smoothing out everyday glitches and improving […] The post Garmin Releases Fresh Beta Update 28.08 for Fenix 7"
   }
  ]
 }
