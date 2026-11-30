@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Athletech News",
+   "source_home": "https://athletechnews.com/",
+   "title": "The 100+ Best Cyber Monday Fitness & Wellness Sales: Hyperice, Rhone, Oura & More",
+   "link": "https://athletechnews.com/best-cyber-monday-fitness-wellness-gear-sale-deals/",
+   "published": "2026-11-30T21:34:56Z",
+   "date": "2026-11-30",
+   "first_seen": "2026-11-30T21:40:49Z",
+   "topics": [
+    "other_wearables"
+   ],
+   "excerpt": "We've rounded up the best Cyber Monday 2025 deals on activewear, home gym equipment, workout gear, health tests, supplements, tech and more."
+  },
+  {
    "source": "TechRadar",
    "source_home": "https://www.techradar.com/",
    "title": "Like Oura, but don’t want to pay a subscription? The RingConn Gen 2 is 1/3 off for Cyber Monday",
@@ -1744,19 +1757,6 @@
     "watches"
    ],
    "excerpt": "Fenix has added another model to its E06R series of flat EDC flashlights. The E06R Pro Tac combines three light sources in a single body and is aimed primarily at professional users."
-  },
-  {
-   "source": "The Verge",
-   "source_home": "https://www.theverge.com/",
-   "title": "The Apple Watch Series 12 is cheaper than ever ahead of Black Friday",
-   "link": "https://www.theverge.com/gadgets/1034512/apple-watch-series-12-black-friday-deal-sale",
-   "published": "2026-11-23T21:36:48Z",
-   "date": "2026-11-23",
-   "first_seen": "2026-11-23T21:40:43Z",
-   "topics": [
-    "watches"
-   ],
-   "excerpt": "If you’re still sporting an Apple Watch that launched five or so years ago, now is a good time to upgrade. Apple’s latest smartwatch, the 42mm Apple Watch Series 12 with Wi-Fi and GPS connectivity, has dropped to a new all-time low of $299 ($100 off) at Amazon and Walmart, beating its most sale price […]"
   }
  ]
 }
