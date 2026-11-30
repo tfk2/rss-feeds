@@ -1,9 +1,4 @@
 {
- "https://insider.fitt.co/press-release/astadaily-launches-pure-12-mg-and-vision-care-bringing-innovation-to-astaxanthin-supplement/": {
-  "image": "https://insider.fitt.co/wp-content/uploads/2026/11/Astadaily_products_under_1MB-e1795472775441.jpg",
-  "para": "Canadian wellness brand introduces a higher-strength antioxidant supplement and an innovative eye health formula, building on over a decade of astaxanthin expertise.",
-  "published": ""
- },
  "https://insider.fitt.co/press-release/bon-charge-launches-its-red-light-face-mask-pro-introducing-a-new-1072-nm-deep-near-infrared-wavelength/": {
   "image": "https://insider.fitt.co/wp-content/uploads/2026/11/RLFMPRo_Studio_2.png",
   "para": "It’s time to go Pro, the premium wellness technology brand’s latest addition features 252 LEDs including 19 triple-core LEDs and is available for pre-sale with a special introductory price of £284.25",
@@ -74,9 +69,9 @@
   "para": "USDA Organic Arabica Blends Deliver a Quality, Functional Cup With Ingredients Selected for Performance, Focus, Digestive Health, and Hydration – No Coffee Maker Required",
   "published": ""
  },
- "https://insider.fitt.co/press-release/longevity-design-leaders-partners-with-fashion-forward-at-sagamore-south-beach-for-miami-art-design-week/": {
-  "image": "https://insider.fitt.co/wp-content/uploads/2026/11/IMG-20261120-WA0015.jpg",
-  "para": "Longevity Design Leaders Partners With Fashion Forward at Sagamore South Beach For Miami Art & Design Week",
+ "https://insider.fitt.co/press-release/more-than-4000-people-set-to-attend-the-uks-first-deka-trifecta-weekend/": {
+  "image": "https://insider.fitt.co/wp-content/uploads/2026/11/260321DEKA_ANAHEIM-Saturday-MDer-33_websize-1.jpg",
+  "para": "Competitors aged 10 to 73, representing 19 countries and around 140 fitness communities, will descend on Farnborough this weekend as DEKA makes its London West debut.",
   "published": ""
  },
  "https://insider.fitt.co/press-release/nfl-announces-winner-of-healthtech-challenge-for-innovative-chinstrap-design/": {
@@ -117,6 +112,11 @@
  "https://insider.fitt.co/press-release/umbro-puts-the-scroll-first-to-bring-sport-fitness-and-style-to-a-new-generation/": {
   "image": "https://insider.fitt.co/wp-content/uploads/2026/11/Umbro_AW26_1280x720.jpg",
   "para": "The global sportswear brand has turned to Absurd, a digital studio in its founding city of Manchester, to give younger audiences a new way to explore its campaigns and collections.",
+  "published": ""
+ },
+ "https://insider.fitt.co/press-release/watson-gym-equipment-transforms-frome-facility-into-fifth-manufacturing-hub/": {
+  "image": "https://insider.fitt.co/wp-content/uploads/2026/11/FF-THE-STRAND-092-LR.jpg",
+  "para": "Watson Gym Equipment, a leading British manufacturer of specialist strength and conditioning machinery, has announced the major refurbishment of the former Saputo Dairy UK site on Marston Trading Estate in Frome, Somerset.",
   "published": ""
  },
  "https://insider.fitt.co/press-release/zenowell-expands-vagus-nerve-community-globally-uniting-clinics-studios-and-retailers-in-neuro-wellness/": {
@@ -183,253 +183,5 @@
   "image": "https://www.ccsinsight.com/wp-content/uploads/2026/11/Microsoft_tech_outage.png",
   "para": "The technology industry has become reasonably good at investigating major failures and explaining what went wrong. But the question is whether those lessons consistently translate into better resilience across the organizations that depend on its systems.",
   "published": "2026-11-17T16:06:35+00:00"
- },
- "https://www.wareable.com/android-wear/google-november-2026-pixel-watch-drop-new-features-compatibility": {
-  "image": "https://media.wareable.com/images/featured-big/2026/10/google-pixel-watch-5-fitbit-today.jpg",
-  "para": "The smartwatch portion of the release combines immediate health tools with a preview of several smart features scheduled to land on supported models over the coming weeks.",
-  "published": "2026-11-11T14:25:37+00:00"
- },
- "https://www.wareable.com/apple/apple-health-ai-usage-study-announcement-openevidence-united-states": {
-  "image": "https://media.wareable.com/images/featured-big/2026/11/apple-health-ai-usage-study.jpg",
-  "para": "Developed in collaboration with OpenEvidence—a clinical AI platform for healthcare professionals—the study aims to examine user trust, response comprehension, and everyday health actions.",
-  "published": "2026-11-17T13:29:21+00:00"
- },
- "https://www.wareable.com/apple/apple-watch-series-12-review": {
-  "image": "https://media.wareable.com/images/featured-big/2026/10/apple-watch-series-12-flow-watch-face.jpg",
-  "para": "Every September, the latest Apple Watch Series—the world's default smartwatch—arrives with a familiar handful of refinements. A few weeks later, we tend to give the same advice to anyone who bought one of the last few generations: stay put and don't upgrade yet."
- },
- "https://www.wareable.com/ar/rayneo-air-3s-pro-review": {
-  "image": "https://media.wareable.com/images/featured-big/2026/10/rayneo-air-3s.jpg",
-  "para": "RayNeo Air 3s Pro promises a more engaging way to watch films and play games, putting a wearable display in front of your eyes rather than another screen in your bag. That makes these glasses an interesting proposition for travel, sofa sessions, or sharing a room without sharing your entertainment.",
-  "published": "2026-11-03T08:48:03+00:00"
- },
- "https://www.wareable.com/ar/rayneo-air-4-pro-review": {
-  "image": "https://media.wareable.com/images/750w/2026/10/rayneo-air-4-pro-review.jpg",
-  "para": "RayNeo Air 4 Pro is a pair of extended reality glasses that project a virtual screen in front of your eyes. With them, you can game, binge-watch shows, and scroll TikTok while keeping your hands free and without constantly looking down at your smartphone.",
-  "published": "2026-10-30T09:13:08+00:00"
- },
- "https://www.wareable.com/ar/samsung-smart-glasses-may-let-you-talk-to-ai-simply-by-looking-at-objects": {
-  "image": "https://media.wareable.com/images/featured-big/2026/10/samsung-smart-glasses.jpg",
-  "para": "A new Samsung patent details how future XR glasses might let you use an AI assistant just by looking at a virtual object, so you wouldn’t need to say a wake word.",
-  "published": "2026-10-30T15:47:22+00:00"
- },
- "https://www.wareable.com/ar/the-best-smartglasses-google-glass-and-the-rest": {
-  "image": "https://media.wareable.com/images/featured-big/2025/09/oakley-meta-hstn-hands-on.jpg",
-  "para": "The smart glasses landscape has exploded in the last few years. What was once a niche, experimental corner of the wearables world has become one of its most exciting frontiers, with new devices launching at a blistering pace.",
-  "published": "2025-09-24T11:07:00+00:00"
- },
- "https://www.wareable.com/fashion/best-smart-rings-1340": {
-  "image": "https://media.wareable.com/images/750w/2026/11/Best-smart-rings-BF-CM.jpg",
-  "para": "Smart rings represent the most exciting and fastest-moving area of wearables, with the top options offering accurate health tracking, sleep monitoring, and stress insights.",
-  "published": "2026-08-07T17:33:00+00:00"
- },
- "https://www.wareable.com/fitbit/google-ends-fitbit-versa-sense-global-third-party-app-support-november-28": {
-  "image": "https://media.wareable.com/images/750w/2024/migration-4/7281-wearable-tech-news-fitbit-sense-2-vs-fitbit-versa-4-which-new-smartwatch-is-best-for-you-image7-ws4uckdakm-1.jpg",
-  "para": "Google is pulling the plug on third-party apps and clock faces for legacy Fitbit Versa and Sense devices, marking another step in the gradual wind-down of the brand's standalone smartwatches.",
-  "published": "2026-11-10T12:04:35+00:00"
- },
- "https://www.wareable.com/fitness-trackers/best-whoop-alternatives": {
-  "image": "https://media.wareable.com/images/750w/2026/10/The-best-WHOOP-alternative.jpg",
-  "para": "Fitness trackers have been popular for years now, and it’s hard to miss them on people’s wrist at the gym or during everyday activities.",
-  "published": "2026-10-30T09:19:32+00:00"
- },
- "https://www.wareable.com/garmin/garmin-q3-revenue-earnings-call-fitness-outdoors-marine-aviation": {
-  "image": "https://media.wareable.com/images/featured-big/2026/10/garmin-marq-gen-3-hands-on-adventurer.jpg",
-  "para": "Garmin has capped off a stellar third quarter with record consolidated revenue of $1.99 billion—a 12% year-over-year increase—driven largely by booming demand across its fitness, outdoor, and marine divisions.",
-  "published": "2026-10-28T16:29:54+00:00"
- },
- "https://www.wareable.com/health-and-wellbeing/huawei-watch-d3-review": {
-  "image": "https://media.wareable.com/images/featured-big/2026/11/huawei-watch-d3-hero-alternative.jpg",
-  "para": "Blood pressure tracking has evolved into a key modern focus areas for those building health wearables—especially since the biggest names in the industry began circling it.",
-  "published": "2026-11-04T16:51:37+00:00"
- },
- "https://www.wareable.com/health-and-wellbeing/natural-cycles-nc-smart-ring-features-price-availability": {
-  "image": "https://media.wareable.com/images/featured-big/2026/11/natural-cycles-nc-ring.jpg",
-  "para": "Available to order starting today across Europe, Canada, and Australia, the NC° Ring costs £89.99 for an annual subscription, with the ring included at no additional cost for new subscribers through the end of this year.",
-  "published": "2026-11-17T13:03:45+00:00"
- },
- "https://www.wareable.com/health-tech/best-affordable-vibration-plates": {
-  "image": "https://media.wareable.com/images/750w/2026/11/best-affordable-vibration-plate.jpg",
-  "para": "Vibration plates appeal to home exercisers because they offer a compact way to add variety to familiar movements, without filling a room with gym equipment. Affordable models are worth a look if you want to try vibration training without a big upfront commitment. But choosing the best affordable vibration plate means looking beyond the price tag.",
-  "published": "2026-11-11T11:31:57+00:00"
- },
- "https://www.wareable.com/health-tech/best-vibration-plates": {
-  "image": "https://media.wareable.com/images/750w/2026/11/best-vibration-plate-featured-image.jpg",
-  "para": "We’ve noticed growing public interest in weight management and fitness lately. It’s always been an important topic—but we definitely don’t want to return to the body-image obsession of the 2000s. Instead, the current conversation seems more focused on overall wellness and staying active.",
-  "published": "2026-11-11T15:24:03+00:00"
- },
- "https://www.wareable.com/health-tech/best-vibration-plates-for-cellulite": {
-  "image": "https://media.wareable.com/images/featured-big/2026/11/best-vibration-plate-for-cellulite-featured-image.jpg",
-  "para": "Cellulite is common and totally harmless—however, that doesn’t mean that you are wrong for trying to find ways to minimize it. It can affect self-esteem, and wanting to improve the appearance of your skin is a completely valid personal choice.",
-  "published": "2026-11-12T13:26:57+00:00"
- },
- "https://www.wareable.com/health-tech/best-vibration-plates-for-neuropathy": {
-  "image": "https://media.wareable.com/images/featured-big/2026/11/best-vibration-plate-for-neuropathy-featured-image.jpg",
-  "para": "Numbness, tingling, and burning in the feet can change how you move through your day. Many people with these symptoms look for at-home options that help them stay active , and vibration plates often come up in those searches.",
-  "published": "2026-11-12T13:25:04+00:00"
- },
- "https://www.wareable.com/health-tech/glokore-knee-massager-review": {
-  "image": "https://media.wareable.com/images/featured-big/2026/10/glokore-knee-massager-featured-image.jpg",
-  "para": "Knee massagers can be helpful tools for at-home recovery and comfort. However, rather than testing another premium device, this time I chose to review Glokore Knee Massager—a fairly priced device designed for the everyday user."
- },
- "https://www.wareable.com/health-tech/jovs-6d-laser-mask-review": {
-  "image": "https://media.wareable.com/images/750w/2026/11/jovs-laser-mask-featured-image.jpg",
-  "para": "JOVS 6D Laser & EMS Anti-Aging Therapy Mask brings two approaches into the same wearable: advertised laser technology aimed at signs of skin aging, plus electrical muscle stimulation (EMS) claimed for facial toning. JOVS positions that combination as a way to address both skin appearance and facial contours at home.",
-  "published": "2026-11-16T13:44:00+00:00"
- },
- "https://www.wareable.com/health-tech/lifepro-rumblex-4d-review": {
-  "image": "https://media.wareable.com/images/featured-big/2026/11/LifePro-Rumblex-4D-review.png",
-  "para": "Rumblex 4D is a multi-motion vibration plate for home use. It’s one of LifePro's more advanced models, built to move 3 ways: lateral, oscillating, and pulsating. The device is designed to engage your whole body and help level up your workouts, support recovery, and ease everyday stress.",
-  "published": "2026-11-10T07:50:18+00:00"
- },
- "https://www.wareable.com/health-tech/lifepro-waver-mini-review": {
-  "image": "https://media.wareable.com/images/750w/2026/11/lifepro-waver-mini-vibration-plate-review.jpg",
-  "para": "LifePro Waver Mini is a compact vibration plate designed for home use, ideal for anyone with limited workout space. The vibration helps promote relaxation and adds a little extra to your training, though it’s no replacement for regular exercise.",
-  "published": "2026-11-09T14:25:05+00:00"
- },
- "https://www.wareable.com/health-tech/muse-s-athena-review": {
-  "image": "https://media.wareable.com/images/featured-big/2026/11/Muse-S-Athena-review.png",
-  "para": "In the past, I have tested Muse 2, a biofeedback device that aims to deepen meditation. Even during that time, I was curious about Muse S Athena as well—it seemed to offer way more than what you can find in Muse 2.",
-  "published": "2026-11-04T08:17:04+00:00"
- },
- "https://www.wareable.com/health-tech/oxiline-scale-md-pro-gen-2-review": {
-  "image": "https://media.wareable.com/images/750w/2026/11/Oxiline-Scale-MD-Pro-Gen-2.png",
-  "para": "Oxiline Scale MD Pro Gen 2 is an upgraded and refreshed version of our previously reviewed Oxiline Scale MD Pro. The new model now offers Bluetooth and Wi-Fi connectivity, measures 57 body parameters, and features a more premium and streamlined design.",
-  "published": "2026-11-13T10:24:22+00:00"
- },
- "https://www.wareable.com/health-tech/power-plate-move-review": {
-  "image": "https://media.wareable.com/images/featured-big/2026/11/Power-Plate-MOVE-review.png",
-  "para": "I remember reading that NASA researched this technology to see whether it could help astronauts deal with the effects of zero gravity, like bone loss. Later, I found out that some Olympic athletes use whole-body vibration (WBV) for training and recovery. I got curious.",
-  "published": "2026-11-18T09:02:11+00:00"
- },
- "https://www.wareable.com/health-tech/power-plate-vs-lifepro": {
-  "image": "https://media.wareable.com/images/750w/2026/11/Power-Plate-vs-LifePro.png",
-  "para": "Power Plate and LifePro sit on opposite ends of the vibration plate spectrum, with Power Plate focused more on professional use and LifePro designed for everyday sessions at home.",
-  "published": "2026-11-24T13:45:23+00:00"
- },
- "https://www.wareable.com/hearables/future-apple-airpods-and-smart-glasses-could-keep-private-calls-off-limits-to-nearby-ears": {
-  "image": "https://media.wareable.com/images/featured-big/2026/11/future-apple-airpods.jpg",
-  "para": "A newly surfaced Apple patent describes a head-worn audio system that could automatically switch private calls to bone-conduction audio, while everyday sounds would still play through regular speakers.",
-  "published": "2026-11-04T09:00:55+00:00"
- },
- "https://www.wareable.com/news/study-where-wearable-interest-is-booming-worldwide": {
-  "image": "https://media.wareable.com/images/750w/2026/11/Featured.jpg",
-  "para": "Australia has the world’s biggest appetite for smartwatches and fitness trackers—narrowly ahead of Japan—according to a new analysis of 12 months of Google searches across 101 countries.",
-  "published": "2026-11-09T12:23:09+00:00"
- },
- "https://www.wareable.com/news/wareable-readers-choice-awards-2026-your-winners-revealed": {
-  "image": "https://media.wareable.com/images/750w/2026/11/wrbl-winner-2026.png",
-  "para": "For the past few years, Wareable Tech Awards have been shaped only by our editorial team’s picks.",
-  "published": "2026-11-05T07:19:00+00:00"
- },
- "https://www.wareable.com/running/inside-runna-app-plan-changes-new-features-academic-review-loughborough-stanford-steph-kessell": {
-  "image": "https://media.wareable.com/images/featured-big/2026/11/runna-generic-image.jpg",
-  "para": "Running coaching platform Runna is rolling out a series of targeted product updates and plan refinements informed by elite sports science, following an audit of more than 800 training plans by academic experts from Loughborough University and Stanford Lifestyle Medicine.",
-  "published": "2026-11-12T16:39:48+00:00"
- },
- "https://www.wareable.com/samsung/a-future-samsung-galaxy-watch-could-spot-body-tremors-using-existing-sensors": {
-  "image": "https://media.wareable.com/images/750w/2026/11/samsung.jpg",
-  "para": "A newly published Samsung patent reveals how future smartwatches might use existing optical PPG light sensors and motion trackers to detect and record body tremors.",
-  "published": "2026-11-10T13:44:08+00:00"
- },
- "https://www.wareable.com/samsung/samsung-targets-deep-belly-fat-with-radar-based-smartwatch-tracking": {
-  "image": "https://media.wareable.com/images/featured-big/2026/11/samsung-visceral-fat.jpg",
-  "para": "A new Samsung patent describes a system that combines ultra-wideband (UWB) radar with body composition sensors to estimate subcutaneous and visceral fat without clinical scans.",
-  "published": "2026-11-09T14:12:32+00:00"
- },
- "https://www.wareable.com/smartwatches/google-pixel-watch-5-review": {
-  "image": "https://media.wareable.com/images/featured-big/2026/10/google-pixel-watch-5-watch-face.jpg",
-  "para": "Just 10 months after Google's previous smartwatch hit store shelves, its successor is here—earlier than we expected, and priced slightly higher.",
-  "published": "2026-11-02T14:08:35+00:00"
- },
- "https://www.wareable.com/smartwatches/meta-brings-its-muse-ai-agent-to-apple-watch-and-android-wear-os": {
-  "image": "https://media.wareable.com/images/750w/2026/11/Muse-AI-agent-on-Apple-watch.jpg",
-  "para": "Meta’s Muse AI agent is now available on Apple Watch and Wear OS, bringing the company’s assistant to smartwatches for the first time.",
-  "published": "2026-11-11T13:25:58+00:00"
- },
- "https://www.wareable.com/sport/core-2-body-temperature-sensor-heat-training-plans-platform-update": {
-  "image": "https://media.wareable.com/images/featured-big/2026/11/core-2-body-temp.jpg",
-  "para": "Core—the maker of the Core 2 body temperature sensor—has released a major software update to its companion app that introduces personalized heat training plans for endurance athletes.",
-  "published": "2026-11-25T17:10:32+00:00"
- },
- "https://www.wareable.com/sport/coros-vertix-4-launch-announcement-expedition-flashlight-battery-life-availability": {
-  "image": "https://media.wareable.com/images/featured-big/2026/11/coros-vertix-4.jpg",
-  "para": "Priced at $799 / £669, the Vertix 4 goes on sale on November 27 in black and silver case designs.",
-  "published": "2026-11-24T17:54:47+00:00"
- },
- "https://www.wareable.com/vr/future-apple-headsets-could-fix-pass-through-videos-biggest-problem": {
-  "image": "https://media.wareable.com/images/featured-big/2026/10/apple-ar-headsets.jpg",
-  "para": "Apple appears to be exploring the idea of an XR headset design with dual forward-facing cameras separated by a dedicated nasal bridge to deliver improved video passthrough.",
-  "published": "2026-10-30T15:11:55+00:00"
- },
- "https://www.wareable.com/wearable-tech/been-waiting-to-buy-an-oura-ring-5-black-friday-just-knocked-up-to-25-off-its-price": {
-  "image": "https://media.wareable.com/images/750w/2026/11/Oura-Ring-5-review-BF-CM.jpg",
-  "para": "Black Friday is officially here, and one of our favorite wearables of 2026 has just become considerably more affordable.",
-  "published": "2026-11-27T10:04:05+00:00"
- },
- "https://www.wareable.com/wearable-tech/even-realities-g2-brown-2-edition-polarized-sun-clips-chain": {
-  "image": "https://media.wareable.com/images/featured-big/2026/10/even-realities-brown-2-glasses.jpg",
-  "para": "Even Realities has introduced Brown 2, a tortoiseshell-inspired colorway for its flagship Even G2 smart glasses, alongside a pair of practical new accessories.",
-  "published": "2026-10-28T15:49:01+00:00"
- },
- "https://www.wareable.com/wearable-tech/htc-vive-eagle-review": {
-  "image": "https://media.wareable.com/images/featured-big/2026/11/htc-vive-eagle-glasses-hero.jpg",
-  "para": "A little over a year after launching in Taiwan, HTC's first smart glasses have finally flown the nest.",
-  "published": "2026-11-06T17:20:23+00:00"
- },
- "https://www.wareable.com/wearable-tech/nothing-ear-note-unveil-reveal-teaser-announcement-ai-hardware": {
-  "image": "https://media.wareable.com/images/featured-big/2026/11/nothing-ear-note.jpg",
-  "para": "Scheduled for full release on December 8, the Ear (note) marks the brand's entry into the consumer AI-focused wearables sub-category, which has become exceedingly popular in 2026.",
-  "published": "2026-11-25T16:31:06+00:00"
- },
- "https://www.wareable.com/wearable-tech/oura-ring-ucsd-health-glp-1-bariatric-study-clinical-trial": {
-  "image": "https://media.wareable.com/images/featured-big/2026/07/oura-ring-5-on-tree-wide-angle.jpg",
-  "para": "Smart ring maker Oura is launching its first clinical trial in partnership with UC San Diego Health to study how biometric data can track and improve outcomes for patients undergoing obesity treatments, including GLP-1 therapies and bariatric surgery.",
-  "published": "2026-10-28T15:23:16+00:00"
- },
- "https://www.wareable.com/wearable-tech/oura-ultrahuman-smart-ring-pro-lawsuit-alleged-patent-infringement": {
-  "image": "https://media.wareable.com/images/featured-big/2026/09/oura-ring-5-vs-ultrahuman-ring-pro.jpg",
-  "para": "Filed in a Texas federal court, the complaint alleges that Ultrahuman’s Ring Pro infringes two of Oura’s patents—'D804,471' and '12,769,363'—covering the physical design and internal component layout of the ring, including its curved battery, circuit board, magnets, and optical sensor setup.",
-  "published": "2026-10-23T13:57:53+00:00"
- },
- "https://www.wareable.com/wearable-tech/rokid-glasses-2-color-ring-announcement-international-availability": {
-  "image": "https://media.wareable.com/images/featured-big/2026/10/rokid-glasses-2.jpg",
-  "para": "Rokid has unveiled its next-generation smart glasses, introducing the monochrome Rokid Glasses 2, the all-new full-color Rokid Color, and a companion gesture-control smart ring.",
-  "published": "2026-10-29T14:20:00+00:00"
- },
- "https://www.wareable.com/wearable-tech/samsung-explores-a-smart-ring-with-a-built-in-display-and-touch-sensor": {
-  "image": "https://media.wareable.com/images/featured-big/2024/07/IMG_2268-2.jpg",
-  "para": "Samsung is exploring a ring-shaped wearable with a curved, flexible display designed to read your pulse and detect finger gestures.",
-  "published": "2026-11-12T06:57:16+00:00"
- },
- "https://www.wareable.com/wearable-tech/samsung-google-intelligent-eyewear-smart-glasses-warby-parker-gentle-monster-official-price-availability": {
-  "image": "https://media.wareable.com/images/featured-big/2026/11/samsung-google-glasses.jpg",
-  "para": "Samsung and Google have officially detailed release timing, pricing, and availability for their joint smart glasses collection, developed in partnership with fashion brands Warby Parker and Gentle Monster.",
-  "published": "2026-11-12T15:32:34+00:00"
- },
- "https://www.wareable.com/wearable-tech/ultrahuman-muscle-fatigue-strength-training-workouts-patent": {
-  "image": "https://media.wareable.com/images/featured-big/2026/09/ultrahuman-ring-pro-logo-stamp-close-up.jpg",
-  "para": "Smart ring maker Ultrahuman is eyeing a system to provide athletes with real-time muscle fatigue warnings—a tool that could help prevent injuries and inform training loads.",
-  "published": "2026-11-09T16:26:59+00:00"
- },
- "https://www.wareable.com/wearable-tech/whoop-daily-vo2-max-score-passive-active-data-sources-patent-explained": {
-  "image": "https://media.wareable.com/images/featured-big/2025/05/whoop-5-desk-.jpg",
-  "para": "Whoop is exploring a new system to estimate the wearer’s VO2 max once per day by alternating between available data sources based on data quality.",
-  "published": "2026-11-03T13:49:08+00:00"
- },
- "https://www.wareable.com/wearable-tech/whoop-humans-social-network-feed-announcement-features-rollout": {
-  "image": "https://media.wareable.com/images/featured-big/2024/04/whoop-5-gym.jpg",
-  "para": "Whoop has announced a left-field expansion beyond individual health tracking with Whoop Humans, a new in-app social networking feed built around member health data.",
-  "published": "2026-11-12T17:03:28+00:00"
- },
- "https://www.wareable.com/wearable-tech/whoop-respiratory-rate-variability-patent-exclusive": {
-  "image": "https://media.wareable.com/images/featured-big/2026/11/whoop-mg-ios-app.jpg",
-  "para": "The company has patented a system in which the pulse sensor and accelerometer on the screenless fitness tracker work together to detect the onset of respiratory cycles and determine the respiratory cycle length (RCL), or—to you and me—the time between the start of one inhale and the next.",
-  "published": "2026-11-18T15:54:17+00:00"
- },
- "https://www.wareable.com/xiaomi/xiaomi-smart-band-11-watch-s5-41mm-international-uk-europe-launch-announcement": {
-  "image": "https://media.wareable.com/images/featured-big/2026/11/xiaomi-smart-band-11.jpg",
-  "para": "After launching in China back in September, the Smart Band 11 is now expanding its global footprint to the UK and parts of Europe. However, like previous generations, an official US retail release of the fitness tracker remains unlikely.",
-  "published": "2026-11-17T14:30:50+00:00"
  }
 }
