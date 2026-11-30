@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "The Verge",
+   "source_home": "https://www.theverge.com/",
+   "title": "Apple’s latest Product Red lineup includes HomePod Mini 2, AirPods, and an AirTag",
+   "link": "https://www.theverge.com/tech/1046299/apple-red-homepod-mini-2-airpods-max-apple-watch-airtag",
+   "published": "2026-11-30T13:27:12Z",
+   "date": "2026-11-30",
+   "first_seen": "2026-11-30T13:40:49Z",
+   "topics": [
+    "sports_earphones"
+   ],
+   "excerpt": "Apple has taken the wraps off a new lineup of Product Red devices, including a new HomePod Mini 2 with red mesh and a matching power cable, as well as AirPods Max 2 in silver with red accents. There's also a new Watch Series 12 with a titanium case, a custom red band, and a […]"
+  },
+  {
    "source": "TechRadar",
    "source_home": "https://www.techradar.com/",
    "title": "The AirPods Max 2 are down to $399 for only the second time — quick!",
@@ -1862,19 +1875,6 @@
     "other_wearables"
    ],
    "excerpt": "A special-edition RingConn Gen 3 is The One Ring to rule them all, and you can preorder it now. more…"
-  },
-  {
-   "source": "9to5Google",
-   "source_home": "https://9to5google.com/",
-   "title": "‘Galaxy Watch 10’ won’t launch in 2027 as Samsung tries to slow RAMageddon losses",
-   "link": "https://9to5google.com/2026/11/23/samsung-galaxy-watch-10-new-schedule-report/",
-   "published": "2026-11-23T13:35:00Z",
-   "date": "2026-11-23",
-   "first_seen": "2026-11-23T13:40:44Z",
-   "topics": [
-    "watches"
-   ],
-   "excerpt": "According to a new report, Samsung’s next “Galaxy Watch 10” won’t be releasing in 2027 with the company moving to a bi-yearly release schedule for its smartwatches. more…"
   }
  ]
 }
