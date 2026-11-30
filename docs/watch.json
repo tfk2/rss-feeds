@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Athletech News",
+   "source_home": "https://athletechnews.com/",
+   "title": "Peloton’s Commercial Series Delivers More Than Just a Workout",
+   "link": "https://athletechnews.com/pelotons-commercial-series-delivers-more-than-just-a-workout/",
+   "published": "2026-11-30T11:00:00Z",
+   "date": "2026-11-30",
+   "first_seen": "2026-11-30T11:01:13Z",
+   "topics": [
+    "sports_software"
+   ],
+   "excerpt": "With intuitive software at its core, the new equipment bridges the gap between personalized fitness experiences and smarter facility management"
+  },
+  {
    "source": "Cycling Weekly",
    "source_home": "https://www.cyclingweekly.com/",
    "title": "With over 250 hours logged on my Wahoo Kickr Core 2 with Zwift Cog and Click to date, there's no need to second-guess buying one this Cyber Monday",
