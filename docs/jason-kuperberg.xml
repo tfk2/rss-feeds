@@ -6,6 +6,13 @@
 <atom:link rel="self" href="https://tfk2.github.io/rss-feeds/jason-kuperberg.xml" type="application/rss+xml"/>
 <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
 <item>
+<title>Which AI can read your fitness data?</title>
+<link>https://newsletter.jasonkuperberg.com/p/which-ai-can-read-your-fitness-data</link>
+<guid isPermaLink="true">https://newsletter.jasonkuperberg.com/p/which-ai-can-read-your-fitness-data</guid>
+<description>&lt;p&gt;&lt;img src="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/40a7abfd-0a1a-47da-ac34-453dbf8da48d/ai-card-og.png?t=1796098145" alt=""&gt;&lt;/p&gt;&lt;p&gt;Roast your November on Strava, then see which watches connect to ChatGPT, Claude or Gemini (and what works in the US vs. UK and Europe).&lt;/p&gt;</description>
+<media:content url="https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/40a7abfd-0a1a-47da-ac34-453dbf8da48d/ai-card-og.png?t=1796098145" medium="image"/>
+</item>
+<item>
 <title>I spoke at Strava's developer conference</title>
 <link>https://newsletter.jasonkuperberg.com/p/i-spoke-at-strava-s-developer-conference</link>
 <guid isPermaLink="true">https://newsletter.jasonkuperberg.com/p/i-spoke-at-strava-s-developer-conference</guid>
