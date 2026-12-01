@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Garmin News",
+   "source_home": "https://www.garminnews.com/",
+   "title": "Garmin Releases Fresh Stable Update 31.76 for Edge 1040, 840, and 540: What’s New?",
+   "link": "https://www.garminnews.com/garmin-releases-fresh-stable-update-31-76-for-edge-1040-840-and-540-whats-new/",
+   "published": "2026-12-01T18:19:42Z",
+   "date": "2026-12-01",
+   "first_seen": "2026-12-01T18:20:52Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Garmin has started pushing out stable software version 31.76 to the Edge 1040, Edge 840, and Edge 540 bike computers. This release arrives 13 days after the previous stable release, version 31.74, which added major new features. You can read more about those additions in our coverage of Garmin’s major update 31.74 for Edge 1040, […] The post Garmin Releases Fresh Stable Update 31.76 for Edge 1040,"
+  },
+  {
    "source": "MacRumors",
    "source_home": "https://www.macrumors.com/",
    "title": "Third iOS 27.3 and macOS Golden Gate 27.3 Public Betas Now Available",
@@ -12,6 +25,20 @@
     "watches"
    ],
    "excerpt": "Apple today seeded the third betas of iOS 27.3, iPadOS 27.3, macOS Golden Gate 27.3, tvOS 27.3, and watchOS 27.3 to public beta testers. iOS 27.3 is a major update that adds a Vertical Tabs layout option and Adaptive Dark Mode for Safari. Siri AI can do more in and across Apple's apps, and developers are now able to create actions for ‌Siri‌ to carry out. In the second developer beta , Apple intro"
+  },
+  {
+   "source": "Notebookcheck",
+   "source_home": "https://www.notebookcheck.net/",
+   "title": "Whoop MotionTrace promises \"magical\" strength exercise tracking",
+   "link": "https://www.notebookcheck.net/Whoop-MotionTrace-promises-magical-strength-exercise-tracking.1464593.0.html",
+   "published": "2026-12-01T18:04:00Z",
+   "date": "2026-12-01",
+   "first_seen": "2026-12-01T18:20:52Z",
+   "topics": [
+    "watches",
+    "other_wearables"
+   ],
+   "excerpt": "Whoop has gained several competitors in the Google Fitbit Air, Garmin CIRQA, and Polar Loop. Now, the screenless wristband pioneer is looking to stand out from the competition with an intriguing feature called MotionTrace."
   },
   {
    "source": "The Verge",
