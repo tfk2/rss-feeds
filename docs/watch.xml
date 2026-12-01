@@ -5,12 +5,28 @@
 <description>Competitor stories on watches, bike computers, sports earphones, wearables and sports software</description>
 <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
 <item>
+<title>9to5Mac Apple Watch: Anthropic just released the first Claude app for Apple Watch</title>
+<link>https://9to5mac.com/2026/12/01/anthropic-just-released-the-first-claude-app-for-apple-watch/</link>
+<guid isPermaLink="true">https://9to5mac.com/2026/12/01/anthropic-just-released-the-first-claude-app-for-apple-watch/</guid>
+<description>Claude users can now access Anthropic’s AI tools directly on the Apple Watch . The latest version of Claude’s iPhone app is the first to add support for watchOS. more…</description>
+<category>watches</category>
+<pubDate>Tue, 01 Dec 2026 19:22:05 +0000</pubDate>
+</item>
+<item>
 <title>Gadgets &amp; Wearables: WHOOP wants you to leave your phone alone at the gym</title>
 <link>https://gadgetsandwearables.com/2026/12/01/whoop-motiontrace-automatic-strength-training/</link>
 <guid isPermaLink="true">https://gadgetsandwearables.com/2026/12/01/whoop-motiontrace-automatic-strength-training/</guid>
 <description>WHOOP will soon be able to recognise more than 200 strength exercises and automatically count your sets and reps. The The post WHOOP wants you to leave your phone alone at the gym appeared first on Gadgets &amp; Wearables .</description>
 <category>other_wearables</category>
 <pubDate>Tue, 01 Dec 2026 18:49:59 +0000</pubDate>
+</item>
+<item>
+<title>Garmin News: Garmin Edge 1060 Receives New Stable Update Version 8.50</title>
+<link>https://www.garminnews.com/garmin-edge-1060-receives-new-stable-update-version-8-50/</link>
+<guid isPermaLink="true">https://www.garminnews.com/garmin-edge-1060-receives-new-stable-update-version-8-50/</guid>
+<description>Garmin has begun rolling out stable software update version 8.50 for the Edge 1060 bike computer. This release comes 11 days after version 8.24, which shipped on November 20 and brought support for more simultaneous maps alongside several fixes. Rather than introducing new tools, version 8.50 is a targeted maintenance patch. It focuses on a […] The post Garmin Edge 1060 Receives New Stable Update </description>
+<category>watches</category>
+<pubDate>Tue, 01 Dec 2026 18:30:54 +0000</pubDate>
 </item>
 <item>
 <title>Garmin Rumors: Garmin Releases Fenix 7 Series Stable Version 28.08</title>
@@ -787,21 +803,5 @@
 <description>Google's slim Fitbit tracker is 31% off on Amazon, with a color touchscreen and up to 10 days of battery life.</description>
 <category>watches</category>
 <pubDate>Thu, 26 Nov 2026 12:22:26 +0000</pubDate>
-</item>
-<item>
-<title>Gadgets &amp; Wearables: Nestlé wants your smartwatch to recommend what you eat</title>
-<link>https://gadgetsandwearables.com/2026/11/26/nestle-smartwatch-wearable-data-personalised-nutrition/</link>
-<guid isPermaLink="true">https://gadgetsandwearables.com/2026/11/26/nestle-smartwatch-wearable-data-personalised-nutrition/</guid>
-<description>Imagine your smartwatch telling you that you’re not getting enough protein and then pointing you towards a protein shake to The post Nestlé wants your smartwatch to recommend what you eat appeared first on Gadgets &amp; Wearables .</description>
-<category>watches, other_wearables</category>
-<pubDate>Thu, 26 Nov 2026 11:14:10 +0000</pubDate>
-</item>
-<item>
-<title>Gadgets &amp; Wearables: New study finds daytime HRV tracking is still a challenge for Oura</title>
-<link>https://gadgetsandwearables.com/2026/11/26/oura-ring-4-daytime-hrv-accuracy-study/</link>
-<guid isPermaLink="true">https://gadgetsandwearables.com/2026/11/26/oura-ring-4-daytime-hrv-accuracy-study/</guid>
-<description>Oura is pretty good at tracking heart rate variability (HRV) while you’re asleep. But a new study suggests things get The post New study finds daytime HRV tracking is still a challenge for Oura appeared first on Gadgets &amp; Wearables .</description>
-<category>other_wearables</category>
-<pubDate>Thu, 26 Nov 2026 11:00:31 +0000</pubDate>
 </item>
 </channel></rss>
