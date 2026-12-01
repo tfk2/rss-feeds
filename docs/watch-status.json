@@ -116,7 +116,7 @@
  "road.cc": {
   "ok": true,
   "items": 25,
-  "kept": 2,
+  "kept": 1,
   "last_ok": "2026-12-01T14:00Z"
  },
  "Cycling Weekly": {
@@ -134,7 +134,7 @@
  "Notebookcheck": {
   "ok": true,
   "items": 500,
-  "kept": 6,
+  "kept": 5,
   "last_ok": "2026-12-01T14:00Z"
  },
  "Pocket-lint": {
