@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Gadgets & Wearables",
+   "source_home": "https://gadgetsandwearables.com/",
+   "title": "Claude lands on Apple Watch",
+   "link": "https://gadgetsandwearables.com/2026/12/01/claude-apple-watch-app/",
+   "published": "2026-12-01T21:48:02Z",
+   "date": "2026-12-01",
+   "first_seen": "2026-12-01T21:50:42Z",
+   "topics": [
+    "other_wearables"
+   ],
+   "excerpt": "Anthropic has released its first official Claude app for Apple Watch, letting you have voice conversations with the AI assistant The post Claude lands on Apple Watch appeared first on Gadgets & Wearables ."
+  },
+  {
    "source": "Garmin News",
    "source_home": "https://www.garminnews.com/",
    "title": "Garmin Drops Stable Update 28.08 for Fenix 7, Tactix 7, Epix 2, and Marq Gen 2: What’s New?",
