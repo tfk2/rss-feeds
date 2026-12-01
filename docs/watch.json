@@ -17,6 +17,19 @@
   {
    "source": "Garmin Rumors",
    "source_home": "https://garminrumors.com/",
+   "title": "Garmin Releases Edge 1040, 840 and 540 Series Stable Software Version 31.76",
+   "link": "https://garminrumors.com/garmin-releases-edge-1040-840-and-540-series-stable-software-version-31-76/",
+   "published": "2026-12-01T16:19:44Z",
+   "date": "2026-12-01",
+   "first_seen": "2026-12-01T16:40:47Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Garmin’s stable software update 31.76 is rolling out to the Edge 1040, 840 and 540 Series. See the full changelog and how to update."
+  },
+  {
+   "source": "Garmin Rumors",
+   "source_home": "https://garminrumors.com/",
    "title": "Garmin Releases Edge 1060 Stable Software Version 8.50",
    "link": "https://garminrumors.com/garmin-releases-edge-1060-stable-software-version-8-50/",
    "published": "2026-12-01T16:03:09Z",
@@ -1760,19 +1773,6 @@
     "watches"
    ],
    "excerpt": "Huawei has officially launched the Watch Air, packing serious smartwatch hardware into an ultra-thin body. Just weeks ago, we spotted the watch under model KTA-B19 in Indonesia’s and Eurasia’s regulatory databases on October 30, 2026. Later, on November 16, 2026, a leak pointed to its 6.9 mm titanium build and five-day battery life. Now the […] The post Huawei Watch Air Launches With an Ultra-Thin"
-  },
-  {
-   "source": "TechRadar",
-   "source_home": "https://www.techradar.com/",
-   "title": "Fitbit Air app hacks the Google tracker to add its biggest missing feature",
-   "link": "https://www.techradar.com/health-fitness/fitness-apps/new-fitbit-air-app-hacks-the-google-tracker-to-add-its-biggest-missing-feature-notifications-from-your-phone",
-   "published": "2026-11-24T16:37:42Z",
-   "date": "2026-11-24",
-   "first_seen": "2026-11-24T16:40:46Z",
-   "topics": [
-    "watches"
-   ],
-   "excerpt": "If you've always wished your Fitbit Air could buzz your wrist when your phone gets an alert, it's now possible."
   }
  ]
 }
