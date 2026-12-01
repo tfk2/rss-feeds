@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "source": "MacRumors",
+   "source_home": "https://www.macrumors.com/",
+   "title": "Third iOS 27.3 and macOS Golden Gate 27.3 Public Betas Now Available",
+   "link": "https://www.macrumors.com/2026/12/01/ios-27-3-public-beta-3/",
+   "published": "2026-12-01T18:06:22Z",
+   "date": "2026-12-01",
+   "first_seen": "2026-12-01T18:10:45Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Apple today seeded the third betas of iOS 27.3, iPadOS 27.3, macOS Golden Gate 27.3, tvOS 27.3, and watchOS 27.3 to public beta testers. iOS 27.3 is a major update that adds a Vertical Tabs layout option and Adaptive Dark Mode for Safari. Siri AI can do more in and across Apple's apps, and developers are now able to create actions for ‌Siri‌ to carry out. In the second developer beta , Apple intro"
+  },
+  {
+   "source": "The Verge",
+   "source_home": "https://www.theverge.com/",
+   "title": "Beats’ fitness-focused Powerbeats Pro 2 are still at their Cyber Monday low",
+   "link": "https://www.theverge.com/gadgets/1048189/beats-powerbeats-pro-2-earbuds-cyber-monday-2026-deal-sale",
+   "published": "2026-12-01T17:58:48Z",
+   "date": "2026-12-01",
+   "first_seen": "2026-12-01T18:10:45Z",
+   "topics": [
+    "sports_earphones"
+   ],
+   "excerpt": "With the new year just a month away (!!), now is a great time to save on some fitness gear if you want to get a head start on your resolutions. Luckily, many of the best Cyber Monday deals we found are still hanging around, including one on the fitness-focused Beats Powerbeats Pro 2. Right […]"
+  },
+  {
    "source": "9to5Google",
    "source_home": "https://9to5google.com/",
    "title": "The Fitbit Air is simply the best tech product of the year",
@@ -1734,19 +1760,6 @@
     "other_wearables"
    ],
    "excerpt": "Early buyers of the Vire Clip will meet weekly with women’s health specialists to decide which data is worth tracking"
-  },
-  {
-   "source": "Wareable",
-   "source_home": "https://www.wareable.com/",
-   "title": "Coros launches Vertix 4 with AMOLED display and built-in flashlight",
-   "link": "https://www.wareable.com/sport/coros-vertix-4-launch-announcement-expedition-flashlight-battery-life-availability",
-   "published": null,
-   "date": "2026-11-24",
-   "first_seen": "2026-11-24T18:01:15Z",
-   "topics": [
-    "watches"
-   ],
-   "excerpt": "Coros has officially unveiled the Vertix 4, bringing significant hardware overhauls to its flagship outdoor watch line. Priced at $799 / £669, the Vertix 4 goes on sale on November 27 in black and silver case designs."
   }
  ]
 }

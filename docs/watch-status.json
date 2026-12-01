@@ -92,7 +92,7 @@
  "MacRumors": {
   "ok": true,
   "items": 20,
-  "kept": 1,
+  "kept": 2,
   "last_ok": "2026-12-01T18:00Z"
  },
  "9to5Mac Apple Watch": {
@@ -116,7 +116,7 @@
  "road.cc": {
   "ok": true,
   "items": 25,
-  "kept": 1,
+  "kept": 0,
   "last_ok": "2026-12-01T18:00Z"
  },
  "Cycling Weekly": {
@@ -170,7 +170,7 @@
  "The Verge": {
   "ok": true,
   "items": 10,
-  "kept": 0,
+  "kept": 1,
   "last_ok": "2026-12-01T18:00Z"
  },
  "Engadget": {
