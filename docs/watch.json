@@ -1,6 +1,21 @@
 {
  "stories": [
   {
+   "source": "Gadgets & Wearables",
+   "source_home": "https://gadgetsandwearables.com/",
+   "title": "Amazfit named one of Strava’s fastest-growing watch brands",
+   "link": "https://gadgetsandwearables.com/2026/12/01/amazfit-strava-year-in-sport-2026/",
+   "published": "2026-12-01T19:35:36Z",
+   "date": "2026-12-01",
+   "first_seen": "2026-12-01T19:40:50Z",
+   "topics": [
+    "watches",
+    "other_wearables",
+    "sports_software"
+   ],
+   "excerpt": "Zepp Health is among the fastest-growing watch brands on Strava in 2026, according to the platform’s latest Year in Sport The post Amazfit named one of Strava’s fastest-growing watch brands appeared first on Gadgets & Wearables ."
+  },
+  {
    "source": "9to5Mac Apple Watch",
    "source_home": "https://9to5mac.com/",
    "title": "Anthropic just released the first Claude app for Apple Watch",
