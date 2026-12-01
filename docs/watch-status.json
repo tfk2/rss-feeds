@@ -103,8 +103,9 @@
  },
  "Gizmochina": {
   "ok": true,
-  "last_ok": "2026-12-01T16:00Z",
-  "error": "403 Client Error: Forbidden for url: https://www.gizmochina.com/feed/"
+  "items": 40,
+  "kept": 2,
+  "last_ok": "2026-12-01T17:00Z"
  },
  "Bikerumor": {
   "ok": true,
@@ -114,8 +115,9 @@
  },
  "road.cc": {
   "ok": true,
-  "last_ok": "2026-12-01T17:00Z",
-  "error": "HTTPSConnectionPool(host='road.cc', port=443): Read timed out. (read timeout=20)"
+  "items": 25,
+  "kept": 1,
+  "last_ok": "2026-12-01T17:00Z"
  },
  "Cycling Weekly": {
   "ok": true,
