@@ -103,8 +103,9 @@
  },
  "Gizmochina": {
   "ok": true,
-  "last_ok": "2026-12-01T14:00Z",
-  "error": "Exceeded 30 redirects."
+  "items": 40,
+  "kept": 2,
+  "last_ok": "2026-12-01T14:00Z"
  },
  "Bikerumor": {
   "ok": true,
