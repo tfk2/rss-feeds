@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Garmin Rumors",
+   "source_home": "https://garminrumors.com/",
+   "title": "Garmin Releases Fenix 7 Series Stable Version 28.08",
+   "link": "https://garminrumors.com/garmin-releases-fenix-7-series-stable-version-28-08/",
+   "published": "2026-12-01T18:19:52Z",
+   "date": "2026-12-01",
+   "first_seen": "2026-12-01T18:30:58Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Garmin’s stable software update 28.08 is rolling out to the Fenix 7 Series. See the full changelog and how to update."
+  },
+  {
    "source": "Garmin News",
    "source_home": "https://www.garminnews.com/",
    "title": "Garmin Releases Fresh Stable Update 31.76 for Edge 1040, 840, and 540: What’s New?",

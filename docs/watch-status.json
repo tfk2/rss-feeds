@@ -14,7 +14,7 @@
  "Garmin Rumors": {
   "ok": true,
   "items": 30,
-  "kept": 11,
+  "kept": 12,
   "last_ok": "2026-12-01T18:00Z"
  },
  "Gadgets & Wearables": {
@@ -170,7 +170,7 @@
  "The Verge": {
   "ok": true,
   "items": 10,
-  "kept": 1,
+  "kept": 0,
   "last_ok": "2026-12-01T18:00Z"
  },
  "Engadget": {
