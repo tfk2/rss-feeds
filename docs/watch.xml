@@ -5,6 +5,14 @@
 <description>Competitor stories on watches, bike computers, sports earphones, wearables and sports software</description>
 <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
 <item>
+<title>Athletech News: Gen Z Loves Lifting for Longevity, Strava Data Shows</title>
+<link>https://athletechnews.com/strava-data-year-in-sport-report-gen-z-loves-lifting-strength-training-for-longevity/</link>
+<guid isPermaLink="true">https://athletechnews.com/strava-data-year-in-sport-report-gen-z-loves-lifting-strength-training-for-longevity/</guid>
+<description>Strava's 2026 wrap-up report shows strength training continues to gain ground with young adults, many of whom say they're lifting to stay fit as they age</description>
+<category>sports_software</category>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+</item>
+<item>
 <title>MacRumors: Apple Releases Third watchOS 27.3, tvOS 27.3 and visionOS 27.3 Betas</title>
 <link>https://www.macrumors.com/2026/11/30/apple-releases-watchos-27-3-beta-3/</link>
 <guid isPermaLink="true">https://www.macrumors.com/2026/11/30/apple-releases-watchos-27-3-beta-3/</guid>
@@ -795,13 +803,5 @@
 <description>Save $87 on the 44mm T-Rex 3 Pro with a titanium bezel, sapphire glass, offline maps, and a flashlight.</description>
 <category>watches</category>
 <pubDate>Wed, 25 Nov 2026 11:26:01 +0000</pubDate>
-</item>
-<item>
-<title>Android Central: Fitbit Air finally gets this highly requested function — but Google isn’t the one that’s responsible for the rollout</title>
-<link>https://www.androidcentral.com/wearables/fitbit/fitbit-air-finally-gets-this-highly-requested-function-but-google-isnt-the-one-thats-responsible-for-the-rollout</link>
-<guid isPermaLink="true">https://www.androidcentral.com/wearables/fitbit/fitbit-air-finally-gets-this-highly-requested-function-but-google-isnt-the-one-thats-responsible-for-the-rollout</guid>
-<description>Cuff is an Android app that lets you customize app alerts and incoming calls for the screenless Fitbit Air.</description>
-<category>watches</category>
-<pubDate>Wed, 25 Nov 2026 11:17:30 +0000</pubDate>
 </item>
 </channel></rss>
