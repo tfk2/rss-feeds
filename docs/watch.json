@@ -1,6 +1,33 @@
 {
  "stories": [
   {
+   "source": "Gizmochina",
+   "source_home": "https://www.gizmochina.com/",
+   "title": "Timex brings back its black Marlin Automatic Day-Date smartwatch in the US",
+   "link": "https://www.gizmochina.com/2026/12/01/timex-brings-back-its-black-marlin-automatic-day-date-smartwatch-in-the-us/",
+   "published": "2026-12-01T10:16:59Z",
+   "date": "2026-12-01",
+   "first_seen": "2026-12-01T10:20:44Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "The black Timex Marlin Automatic Day-Date is back on the company’s US website under a new reference number, TWH6Z9010. However, the specifications match the TW2U11700 model that launched in 2020, so it’s unclear whether Timex has made any changes to the watch. The new listing shows a price of $194.25, down from $259, although the […] The post Timex brings back its black Marlin Automatic Day-Date s"
+  },
+  {
+   "source": "Gadgets & Wearables",
+   "source_home": "https://gadgetsandwearables.com/",
+   "title": "Amazfit’s winter roadmap puts running accuracy and battery life in focus",
+   "link": "https://gadgetsandwearables.com/2026/12/01/amazfit-november-2026-software-roadmap/",
+   "published": "2026-12-01T10:12:47Z",
+   "date": "2026-12-01",
+   "first_seen": "2026-12-01T10:20:44Z",
+   "topics": [
+    "watches",
+    "other_wearables"
+   ],
+   "excerpt": "Zepp Health has refreshed its software roadmap with a focus on running pace accuracy, HYROX, strength training and better battery The post Amazfit’s winter roadmap puts running accuracy and battery life in focus appeared first on Gadgets & Wearables ."
+  },
+  {
    "source": "Gadgets & Wearables",
    "source_home": "https://gadgetsandwearables.com/",
    "title": "Acemate tennis robots can now coach you through your earbuds",
@@ -1797,19 +1824,6 @@
     "watches"
    ],
    "excerpt": "A developer behind The Surfr. App has reported a sharp increase in activity recording failures following Garmin's latest Fenix 8 firmware update. Abnormal session endings rose from 1.8% to 13.2% among the same 117 users. Garmin has since acknowledged the bug report."
-  },
-  {
-   "source": "Gadgets & Wearables",
-   "source_home": "https://gadgetsandwearables.com/",
-   "title": "Huawei Watch Air is official and it’s ridiculously thin",
-   "link": "https://gadgetsandwearables.com/2026/11/24/huawei-watch-air-launch-specs-price/",
-   "published": "2026-11-24T10:15:22Z",
-   "date": "2026-11-24",
-   "first_seen": "2026-11-24T10:49:50Z",
-   "topics": [
-    "other_wearables"
-   ],
-   "excerpt": "Huawei Watch Air made its official debut in China this morning, sporting a titanium body just 6.9mm thick and weighing The post Huawei Watch Air is official and it’s ridiculously thin appeared first on Gadgets & Wearables ."
   }
  ]
 }
