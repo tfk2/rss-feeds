@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Gadgets & Wearables",
+   "source_home": "https://gadgetsandwearables.com/",
+   "title": "Google leaves model behind in December Pixel Watch update",
+   "link": "https://gadgetsandwearables.com/2026/12/01/pixel-watch-december-2026-update-pixel-watch-2/",
+   "published": "2026-12-01T20:03:37Z",
+   "date": "2026-12-01",
+   "first_seen": "2026-12-01T20:10:54Z",
+   "topics": [
+    "other_wearables"
+   ],
+   "excerpt": "Google has started rolling out Wear OS 7.1 to the Pixel Watch 3, 4 and 5, with two new features The post Google leaves model behind in December Pixel Watch update appeared first on Gadgets & Wearables ."
+  },
+  {
    "source": "Athletech News",
    "source_home": "https://athletechnews.com/",
    "title": "Trainer Talks: Peloton’s Matt Wilpers on Hyrox Training, Recovery Myths",
@@ -1854,19 +1867,6 @@
     "watches"
    ],
    "excerpt": "Swimmers using the Garmin Fenix 8 on System Software 24.20 are reporting a tracking problem during Pool Swim sessions right after pausing and resuming a workout. Several swimmers say the watch misses the first pool length after resuming and stops splitting paused sets into separate intervals in Garmin Connect. The issue surfaced on the official […] The post Garmin Fenix 8 Software 24.20 Triggers P"
-  },
-  {
-   "source": "Athletech News",
-   "source_home": "https://athletechnews.com/",
-   "title": "Backed By Oura’s Founders, Vire Health Takes Women’s Health Tracking to the Waist",
-   "link": "https://athletechnews.com/backed-by-oura-founders-vire-health-takes-womens-health-tracking-to-the-waist/",
-   "published": "2026-11-24T20:01:55Z",
-   "date": "2026-11-24",
-   "first_seen": "2026-11-24T20:10:43Z",
-   "topics": [
-    "other_wearables"
-   ],
-   "excerpt": "Early buyers of the Vire Clip will meet weekly with women’s health specialists to decide which data is worth tracking"
   }
  ]
 }
