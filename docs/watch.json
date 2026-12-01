@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "TechRadar",
+   "source_home": "https://www.techradar.com/",
+   "title": "Apple has unveiled its new PRODUCT (RED) gadgets, and one of them's not even red",
+   "link": "https://www.techradar.com/audio/earbuds-airpods/apple-has-finally-unveiled-its-hotly-anticipated-product-red-airpods-max-2-headphones-and-sadly-theyre-not-actually-red",
+   "published": "2026-12-01T13:33:12Z",
+   "date": "2026-12-01",
+   "first_seen": "2026-12-01T13:40:44Z",
+   "topics": [
+    "sports_earphones"
+   ],
+   "excerpt": "Apple has unveiled a set of AirPods Max 2 with a red digital crown and that's… a little disappointing, considering what we'd imagined"
+  },
+  {
    "source": "Athletech News",
    "source_home": "https://athletechnews.com/",
    "title": "Whoop Acquires Startup That Uses AI to Automatically Track Sets & Reps",
@@ -1745,19 +1758,6 @@
     "watches"
    ],
    "excerpt": "The Coros Vertix 4 is a new flagship adventure watch that offers impressive battery life, a built-in flashlight and satellite maps on your wrist"
-  },
-  {
-   "source": "Cycling Weekly",
-   "source_home": "https://www.cyclingweekly.com/",
-   "title": "I’ve been tracking Wahoo prices all year – now up to $170 off, the Elemnt Bolt, Roam & Ace have hit record-low Black Friday prices",
-   "link": "https://www.cyclingweekly.com/deals/ive-been-tracking-the-wahoo-bolt-roam-and-ace-prices-all-year-with-up-to-usd170-off-these-are-some-of-the-most-genuine-discounts-youll-find-this-black-friday",
-   "published": "2026-11-24T13:34:58Z",
-   "date": "2026-11-24",
-   "first_seen": "2026-11-24T13:40:42Z",
-   "topics": [
-    "cycling_computers"
-   ],
-   "excerpt": "All of Wahoo's Elemnt bike computers are discounted this Black Friday by up to 35%, which is significantly better than any previous lowest prices"
   }
  ]
 }
