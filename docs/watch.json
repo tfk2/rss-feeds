@@ -1,6 +1,20 @@
 {
  "stories": [
   {
+   "source": "Notebookcheck",
+   "source_home": "https://www.notebookcheck.net/",
+   "title": "New Garmin smartwatch gets more features and upgrades in update",
+   "link": "https://www.notebookcheck.net/New-Garmin-smartwatch-gets-more-features-and-upgrades-in-update.1464513.0.html",
+   "published": "2026-12-01T22:12:00Z",
+   "date": "2026-12-01",
+   "first_seen": "2026-12-01T22:30:56Z",
+   "topics": [
+    "watches",
+    "other_wearables"
+   ],
+   "excerpt": "Garmin is rolling out system software version 24.22 to one of its smartwatches. This stable update brings two new features as well as upgraded mapping to users of the recently released Approach S72 wearable."
+  },
+  {
    "source": "Gadgets & Wearables",
    "source_home": "https://gadgetsandwearables.com/",
    "title": "Claude lands on Apple Watch",
@@ -1867,32 +1881,6 @@
     "watches"
    ],
    "excerpt": "DC Rainmaker calls the COROS Vertix 4 one of the best watches COROS has made, but says the $799 price and Black Friday launch are the problem."
-  },
-  {
-   "source": "Garmin Rumors",
-   "source_home": "https://garminrumors.com/",
-   "title": "COROS Vertix 4 Launches at $799: How It Compares to the Fenix 9 Pro and Enduro 4",
-   "link": "https://garminrumors.com/coros-vertix-4-launch-vs-fenix-9-pro-enduro-4/",
-   "published": "2026-11-24T22:29:29Z",
-   "date": "2026-11-24",
-   "first_seen": "2026-11-24T22:40:44Z",
-   "topics": [
-    "watches"
-   ],
-   "excerpt": "COROS launched the Vertix 4 at $799 with a 1.47-inch AMOLED, its first flashlight, a speaker, and up to 105 hours of GPS. Here is how it compares to the Fenix 9 Pro and Enduro 4."
-  },
-  {
-   "source": "Garmin News",
-   "source_home": "https://www.garminnews.com/",
-   "title": "Garmin Fenix 8 Software 24.20 Triggers Pool Swim Tracking Bug After Pausing",
-   "link": "https://www.garminnews.com/fenix-8-software-24-20-triggers-pool-swim-tracking-bug-after-pausing/",
-   "published": "2026-11-24T22:27:35Z",
-   "date": "2026-11-24",
-   "first_seen": "2026-11-24T23:01:08Z",
-   "topics": [
-    "watches"
-   ],
-   "excerpt": "Swimmers using the Garmin Fenix 8 on System Software 24.20 are reporting a tracking problem during Pool Swim sessions right after pausing and resuming a workout. Several swimmers say the watch misses the first pool length after resuming and stops splitting paused sets into separate intervals in Garmin Connect. The issue surfaced on the official […] The post Garmin Fenix 8 Software 24.20 Triggers P"
   }
  ]
 }
