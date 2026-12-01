@@ -115,8 +115,9 @@
  },
  "road.cc": {
   "ok": true,
-  "last_ok": "2026-12-01T12:00Z",
-  "error": "HTTPSConnectionPool(host='road.cc', port=443): Read timed out. (read timeout=20)"
+  "items": 25,
+  "kept": 2,
+  "last_ok": "2026-12-01T12:00Z"
  },
  "Cycling Weekly": {
   "ok": true,
