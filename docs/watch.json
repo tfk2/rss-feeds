@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Athletech News",
+   "source_home": "https://athletechnews.com/",
+   "title": "Trainer Talks: Peloton’s Matt Wilpers on Hyrox Training, Recovery Myths",
+   "link": "https://athletechnews.com/trainer-talks-peloton-matt-wilpers-on-hyrox-training-recovery-myths-exclusive-interview/",
+   "published": "2026-12-01T19:48:06Z",
+   "date": "2026-12-01",
+   "first_seen": "2026-12-01T19:50:52Z",
+   "topics": [
+    "sports_software"
+   ],
+   "excerpt": "Wilpers shares how he balanced marathon and Hyrox training, why he’s skeptical of trendy recovery tools and the simple habits he believes make the biggest difference"
+  },
+  {
    "source": "Gadgets & Wearables",
    "source_home": "https://gadgetsandwearables.com/",
    "title": "Amazfit named one of Strava’s fastest-growing watch brands",
