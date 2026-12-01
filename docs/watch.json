@@ -3,7 +3,7 @@
   {
    "source": "Cycling Weekly",
    "source_home": "https://www.cyclingweekly.com/",
-   "title": "Have you ridden any of Strava’s top 5 most popular cycling segment of 2026?",
+   "title": "Have you ridden any of Strava’s top 5 most popular cycling segments of 2026?",
    "link": "https://www.cyclingweekly.com/news/have-you-ridden-any-of-stravas-top-5-most-popular-cycling-segment-of-2026",
    "published": "2026-12-01T10:47:47Z",
    "date": "2026-12-01",
@@ -104,7 +104,7 @@
    "topics": [
     "watches"
    ],
-   "excerpt": "Rollme's Hero D1 is a rugged smartwatch with a 1.7-inch HD display, an aerospace-grade aluminium alloy bezel, 5ATM water resistance and a 1,100mAh battery rated for up to 100 days on standby."
+   "excerpt": "Rollme's Hero D1 is a rugged smartwatch with a 1.7-inch display, an aerospace-grade aluminium alloy bezel, 5ATM water resistance and a 1,100mAh battery rated for up to 100 days on standby."
   },
   {
    "source": "Cycling Weekly",
@@ -1810,20 +1810,6 @@
     "watches"
    ],
    "excerpt": "Huawei unveiled its first continuous glucose sensor. Huawei Sense G1 measures blood glucose, displays the readings on a smartphone or smartwatch, and alerts users when readings are abnormal. It is intended not only to help people with diabetes but also to support early detection of the condition."
-  },
-  {
-   "source": "Gadgets & Wearables",
-   "source_home": "https://gadgetsandwearables.com/",
-   "title": "Someone just gave Fitbit Air the notifications Google left out",
-   "link": "https://gadgetsandwearables.com/2026/11/24/fitbit-air-phone-notifications-third-party-apps/",
-   "published": "2026-11-24T11:32:53Z",
-   "date": "2026-11-24",
-   "first_seen": "2026-11-24T11:50:41Z",
-   "topics": [
-    "watches",
-    "other_wearables"
-   ],
-   "excerpt": "Who says you need a screen to get smartphone notifications? Fitbit Air already has a perfectly capable vibration motor, but The post Someone just gave Fitbit Air the notifications Google left out appeared first on Gadgets & Wearables ."
   }
  ]
 }
