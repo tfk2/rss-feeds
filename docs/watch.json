@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Garmin News",
+   "source_home": "https://www.garminnews.com/",
+   "title": "Garmin Drops Stable Update 28.08 for Fenix 7, Tactix 7, Epix 2, and Marq Gen 2: What’s New?",
+   "link": "https://www.garminnews.com/garmin-drops-stable-update-28-08-for-fenix-7-tactix-7-epix-2-and-marq-gen-2-whats-new/",
+   "published": "2026-12-01T20:18:00Z",
+   "date": "2026-12-01",
+   "first_seen": "2026-12-01T20:31:06Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Garmin has started sending out a new stable software update, version 28.08, to several of its popular multisport smartwatches. The update is now available for the Fenix 7 series, Epix 2, Enduro 2, Marq Gen 2, Quatix 7, and Tactix 7 models. Rather than adding big new features, this release focuses on fixing annoying bugs […] The post Garmin Drops Stable Update 28.08 for Fenix 7, Tactix 7, Epix 2, a"
+  },
+  {
    "source": "Gadgets & Wearables",
    "source_home": "https://gadgetsandwearables.com/",
    "title": "Google leaves model behind in December Pixel Watch update",
