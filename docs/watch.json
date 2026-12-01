@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "source": "Cycling Weekly",
+   "source_home": "https://www.cyclingweekly.com/",
+   "title": "Have you ridden any of Strava’s top 5 most popular cycling segment of 2026?",
+   "link": "https://www.cyclingweekly.com/news/have-you-ridden-any-of-stravas-top-5-most-popular-cycling-segment-of-2026",
+   "published": "2026-12-01T10:47:47Z",
+   "date": "2026-12-01",
+   "first_seen": "2026-12-01T10:50:42Z",
+   "topics": [
+    "sports_software"
+   ],
+   "excerpt": "The Year in Sport report is out, and revealed within it are the most popular riding routes of 2026"
+  },
+  {
+   "source": "Tom's Guide",
+   "source_home": "https://www.tomsguide.com/",
+   "title": "Apple launches new (RED) products for the first time in 3 years, including AirPods Max 2, HomePod mini 2 and Apple Watch Series 12",
+   "link": "https://www.tomsguide.com/audio/airpods/apple-launches-new-red-products-for-the-first-time-in-3-years-including-airpods-max-2-homepod-mini-2-and-apple-watch-series-12",
+   "published": "2026-12-01T10:38:55Z",
+   "date": "2026-12-01",
+   "first_seen": "2026-12-01T10:50:42Z",
+   "topics": [
+    "sports_earphones"
+   ],
+   "excerpt": "Apple brings back its (RED) collection for 2026 as part of a continued effort to fight against AIDS."
+  },
+  {
    "source": "Gizmochina",
    "source_home": "https://www.gizmochina.com/",
    "title": "Timex brings back its black Marlin Automatic Day-Date smartwatch in the US",
