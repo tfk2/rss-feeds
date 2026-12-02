@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Tom's Guide",
+   "source_home": "https://www.tomsguide.com/",
+   "title": "Forget Spotify Wrapped: According to Strava, these are the most popular artists to listen to when you’re working out",
+   "link": "https://www.tomsguide.com/wellness/workouts/forget-spotify-wrapped-according-to-strava-these-are-the-most-popular-artists-to-listen-to-when-youre-working-out",
+   "published": "2026-12-02T20:15:46Z",
+   "date": "2026-12-02",
+   "first_seen": "2026-12-02T20:20:42Z",
+   "topics": [
+    "sports_software"
+   ],
+   "excerpt": "According to Strava, these are the five most popular artists to work out to in 2026."
+  },
+  {
    "source": "Wearable Fans",
    "source_home": "https://www.wearablefans.com/",
    "title": "KOSPET Launches the Tank T5 and Tank M5 Smartwatches: Which One Should You Buy?",
@@ -1618,20 +1631,6 @@
     "watches"
    ],
    "excerpt": "Looking to buy a sleep tracker in the Black Friday sales? I put 3 of our favorites in a direct head to head, but do I trust the Fitbit Air, Withings Sleep Mat or Hatch Sleep Clock with my sleep?"
-  },
-  {
-   "source": "Gadgets & Wearables",
-   "source_home": "https://gadgetsandwearables.com/",
-   "title": "Amazfit’s push into premium sports watches is proving costly",
-   "link": "https://gadgetsandwearables.com/2026/11/25/amazfit-zepp-health-q3-2026-results/",
-   "published": "2026-11-25T20:16:53Z",
-   "date": "2026-11-25",
-   "first_seen": "2026-11-25T20:50:40Z",
-   "topics": [
-    "watches",
-    "other_wearables"
-   ],
-   "excerpt": "More people are buying into Amazfit’s higher-priced watch ranges, but the financial picture at Zepp Health isn’t looking particularly pretty. The post Amazfit’s push into premium sports watches is proving costly appeared first on Gadgets & Wearables ."
   }
  ]
 }
