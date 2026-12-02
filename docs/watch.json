@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "TechRadar",
+   "source_home": "https://www.techradar.com/",
+   "title": "Strava’s Year in Sports says strength training is up 50% — higher than cycling",
+   "link": "https://www.techradar.com/health-fitness/fitness-apps/stravas-year-in-sports-says-strength-training-is-up-50-percent-and-after-seeing-its-workout-builder-sync-up-with-my-garmin-watch-i-can-see-why",
+   "published": "2026-12-02T15:56:39Z",
+   "date": "2026-12-02",
+   "first_seen": "2026-12-02T16:01:13Z",
+   "topics": [
+    "sports_software"
+   ],
+   "excerpt": "‘Now our third most popular sport type, strength training has become more central to how people move’: Strava’s Year in Sports says strength has overtaken cycling."
+  },
+  {
    "source": "road.cc",
    "source_home": "https://road.cc/",
    "title": "Trek is the most popular road bike brand and Canyon is the new number one for gravel, according to Strava",
@@ -1725,32 +1738,6 @@
     "other_wearables"
    ],
    "excerpt": "Some Garmin Fenix 9 owners are finding that their expensive new sports watch is noticeably slower to respond than the The post Garmin Fenix 9 button delays persist despite multiple firmware updates appeared first on Gadgets & Wearables ."
-  },
-  {
-   "source": "Zwift Insider",
-   "source_home": "https://zwiftinsider.com/",
-   "title": "Ride of the Week Calendar: See Zwift’s Route and Climb of the Week Schedule",
-   "link": "https://zwiftinsider.com/weekly-challenges/",
-   "published": "2026-11-25T16:00:00Z",
-   "date": "2026-11-25",
-   "first_seen": "2026-11-25T19:30:59Z",
-   "topics": [
-    "sports_software"
-   ],
-   "excerpt": "A full calendar of Route, Climb, and Workout of the Week challenges."
-  },
-  {
-   "source": "Zwift Insider",
-   "source_home": "https://zwiftinsider.com/",
-   "title": "Zwift RoboPacer Cycling Route Schedule",
-   "link": "https://zwiftinsider.com/robopacer-schedule/",
-   "published": "2026-11-25T16:00:00Z",
-   "date": "2026-11-25",
-   "first_seen": "2026-11-25T23:30:58Z",
-   "topics": [
-    "sports_software"
-   ],
-   "excerpt": "Where are the RoboPacers today... and next week?"
   }
  ]
 }
