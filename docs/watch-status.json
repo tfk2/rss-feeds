@@ -55,9 +55,8 @@
  },
  "Endurance Sportswire": {
   "ok": true,
-  "items": 12,
-  "kept": 0,
-  "last_ok": "2026-12-02T08:00Z"
+  "last_ok": "2026-12-02T08:00Z",
+  "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
  },
  "Garmin Newsroom": {
   "ok": true,
