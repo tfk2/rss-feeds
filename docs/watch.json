@@ -1,6 +1,20 @@
 {
  "stories": [
   {
+   "source": "Engadget",
+   "source_home": "https://www.engadget.com/",
+   "title": "The accuracy of Fitbit, Apple Watch and other sleep trackers might surprise you",
+   "link": "https://www.engadget.com/2329616/fitbit-apple-watch-sleep-tracker-accuracy-study/",
+   "published": "2026-12-02T00:00:00Z",
+   "date": "2026-12-02",
+   "first_seen": "2026-12-02T00:10:44Z",
+   "topics": [
+    "watches",
+    "other_wearables"
+   ],
+   "excerpt": "Wondering if your Fitbit or Apple Watch is giving you good sleep data? Here's how wearables compare with clinical sleep studies and when their numbers matter."
+  },
+  {
    "source": "Notebookcheck",
    "source_home": "https://www.notebookcheck.net/",
    "title": "New Garmin smartwatch gets more features and upgrades in update",
