@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Notebookcheck",
+   "source_home": "https://www.notebookcheck.net/",
+   "title": "Garmin releases long-awaited update for budget smartwatch",
+   "link": "https://www.notebookcheck.net/Garmin-releases-long-awaited-update-for-budget-smartwatch.1465392.0.html",
+   "published": "2026-12-02T13:13:00Z",
+   "date": "2026-12-02",
+   "first_seen": "2026-12-02T13:20:43Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Garmin has finally released a new stable update for one of its cheaper smartwatches. Promising over half a dozen improvements for the Instinct E, the new update is now available on Garmin's Instinct 3 Solar smartwatches, too."
+  },
+  {
    "source": "road.cc",
    "source_home": "https://road.cc/",
    "title": "Drawing pins and ‘cyclists go home’ graffiti spotted on popular pro cycling training climb in Spain",
