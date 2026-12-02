@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Cycling Weekly",
+   "source_home": "https://www.cyclingweekly.com/",
+   "title": "Canyon crowned as the new brand of choice for gravel riders, according to Strava stats, while Trek remains the most popular road bike",
+   "link": "https://www.cyclingweekly.com/news/canyon-crowned-as-the-new-brand-of-choice-for-gravel-riders-according-to-strava-stats-while-trek-remains-the-most-popular-road-bike",
+   "published": "2026-12-02T09:00:00Z",
+   "date": "2026-12-02",
+   "first_seen": "2026-12-02T09:01:08Z",
+   "topics": [
+    "sports_software"
+   ],
+   "excerpt": "The Year in Sport report is out, revealing what most people have been riding, and who they have been riding with, in 2026"
+  },
+  {
    "source": "Notebookcheck",
    "source_home": "https://www.notebookcheck.net/",
    "title": "What the new stable update changes for several Garmin smartwatches",
