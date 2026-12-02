@@ -14,7 +14,7 @@
  "Garmin Rumors": {
   "ok": true,
   "items": 30,
-  "kept": 10,
+  "kept": 9,
   "last_ok": "2026-12-02T12:00Z"
  },
  "Gadgets & Wearables": {
@@ -103,8 +103,9 @@
  },
  "Gizmochina": {
   "ok": true,
-  "last_ok": "2026-12-02T12:00Z",
-  "error": "403 Client Error: Forbidden for url: https://www.gizmochina.com/feed/"
+  "items": 40,
+  "kept": 1,
+  "last_ok": "2026-12-02T12:00Z"
  },
  "Bikerumor": {
   "ok": true,
@@ -127,7 +128,7 @@
  "Android Central": {
   "ok": true,
   "items": 50,
-  "kept": 3,
+  "kept": 2,
   "last_ok": "2026-12-02T12:00Z"
  },
  "Notebookcheck": {
