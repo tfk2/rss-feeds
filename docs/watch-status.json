@@ -115,8 +115,9 @@
  },
  "road.cc": {
   "ok": true,
-  "last_ok": "2026-12-03T09:00Z",
-  "error": "HTTPSConnectionPool(host='road.cc', port=443): Max retries exceeded with url: /rss (Caused by NewConnectionError(\"HTTPSConnection(host='road.cc', port=443): Failed to establish a new connection: [Errn"
+  "items": 25,
+  "kept": 2,
+  "last_ok": "2026-12-03T09:00Z"
  },
  "Cycling Weekly": {
   "ok": true,
