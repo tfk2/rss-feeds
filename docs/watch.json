@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "MacRumors",
+   "source_home": "https://www.macrumors.com/",
+   "title": "Meta Considers iPhone Rival and Revives Smartwatch Plans",
+   "link": "https://www.macrumors.com/2026/12/03/meta-considers-iphone-rival-and-smartwatch/",
+   "published": "2026-12-03T16:39:04Z",
+   "date": "2026-12-03",
+   "first_seen": "2026-12-03T16:40:44Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Meta is reviving plans for a smartwatch and is open to developing an iPhone-style device as it builds its hardware strategy around Muse. In an interview on Bloomberg 's \"Power On\" podcast , Meta Chief Technology Officer Andrew Bosworth said the company would \"consider\" building a larger, rectangular touchscreen device resembling a smartphone. Bosworth pointed to watching media as one reason users "
+  },
+  {
    "source": "Garmin Rumors",
    "source_home": "https://garminrumors.com/",
    "title": "Garmin Releases Venu 3 Series Stable Version 17.54",
