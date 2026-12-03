@@ -1,6 +1,20 @@
 {
  "stories": [
   {
+   "source": "Tom's Guide",
+   "source_home": "https://www.tomsguide.com/",
+   "title": "Sorry, Garmin — Strava says these are 2026's fastest-growing smartwatch brands",
+   "link": "https://www.tomsguide.com/wellness/smartwatches/sorry-garmin-strava-says-these-are-2026s-fastest-growing-smartwatch-brands",
+   "published": "2026-12-03T10:00:00Z",
+   "date": "2026-12-03",
+   "first_seen": "2026-12-03T10:01:12Z",
+   "topics": [
+    "watches",
+    "sports_software"
+   ],
+   "excerpt": "Strava’s 2026 fitness trend report just dropped, and the fastest-growing smartwatch brand of the year isn’t Garmin, Apple, Google, or even Samsung."
+  },
+  {
    "source": "Notebookcheck",
    "source_home": "https://www.notebookcheck.net/",
    "title": "Amazfit: Major app update makes smartwatches even more versatile",
