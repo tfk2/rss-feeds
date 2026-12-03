@@ -115,9 +115,8 @@
  },
  "road.cc": {
   "ok": true,
-  "items": 25,
-  "kept": 2,
-  "last_ok": "2026-12-03T09:00Z"
+  "last_ok": "2026-12-03T09:00Z",
+  "error": "500 Server Error: Internal Server Error for url: https://road.cc/feed/wp-admin/setup-config.php"
  },
  "Cycling Weekly": {
   "ok": true,
