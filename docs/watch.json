@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Cycling Weekly",
+   "source_home": "https://www.cyclingweekly.com/",
+   "title": "'This disease is a difficult time for me and my family' – Decathlon CMA CGM rider reveals cancer diagnosis",
+   "link": "https://www.cyclingweekly.com/racing/decathlon-cma-cgm-rider-reveals-cancer-diagnosis",
+   "published": "2026-12-04T11:14:29Z",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-04T11:20:43Z",
+   "topics": [
+    "other_wearables"
+   ],
+   "excerpt": "Aurélien Paret-Peintre is undergoing treatment for lymphoma"
+  },
+  {
    "source": "Notebookcheck",
    "source_home": "https://www.notebookcheck.net/",
    "title": "Mercedes-Benz and Meta want to change how you experience your car",
@@ -1687,19 +1700,6 @@
     "watches"
    ],
    "excerpt": "Besitzer älterer Samsung-Smartwatches müssen für aktuelle Gesundheitsfunktionen nicht zwingend auf ein neues Modell umsteigen. Mit einem Software-Update landen einige Neuerungen der jüngsten Generation jetzt auch auf deutlich älteren Uhren. ( Weiter lesen )"
-  },
-  {
-   "source": "Gadgets & Wearables",
-   "source_home": "https://gadgetsandwearables.com/",
-   "title": "Apple Watch prices tumble for Black Friday including the latest Ultra 4",
-   "link": "https://gadgetsandwearables.com/2026/11/27/apple-watch-series-12-black-friday/",
-   "published": "2026-11-27T11:12:01Z",
-   "date": "2026-11-27",
-   "first_seen": "2026-11-27T11:20:47Z",
-   "topics": [
-    "other_wearables"
-   ],
-   "excerpt": "Black Friday is here, and you don’t need to settle for last year’s Apple Watch to get a good deal. The post Apple Watch prices tumble for Black Friday including the latest Ultra 4 appeared first on Gadgets & Wearables ."
   },
   {
    "source": "Wareable",
