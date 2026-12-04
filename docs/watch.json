@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Zwift Insider",
+   "source_home": "https://zwiftinsider.com/",
+   "title": "Notable Zwift Events for the Weekend of December 5-6",
+   "link": "https://zwiftinsider.com/events-20261205/",
+   "published": "2026-12-04T13:00:00Z",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-04T14:20:51Z",
+   "topics": [
+    "sports_software"
+   ],
+   "excerpt": "Click to see our top event picks for this weekend on Zwift!"
+  },
+  {
    "source": "Notebookcheck",
    "source_home": "https://www.notebookcheck.net/",
    "title": "Garmin CIRQA loses out to Whoop and Fitbit Air, Samsung Galaxy Watch sales plummet",
