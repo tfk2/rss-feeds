@@ -134,7 +134,7 @@
  "Notebookcheck": {
   "ok": true,
   "items": 500,
-  "kept": 14,
+  "kept": 15,
   "last_ok": "2026-12-04T11:00Z"
  },
  "Pocket-lint": {
@@ -152,7 +152,7 @@
  "Tom's Guide": {
   "ok": true,
   "items": 50,
-  "kept": 3,
+  "kept": 2,
   "last_ok": "2026-12-04T11:00Z"
  },
  "9to5Google": {
