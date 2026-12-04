@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "The Verge",
+   "source_home": "https://www.theverge.com/",
+   "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
+   "link": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
+   "published": "2026-12-04T21:42:36Z",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-04T21:50:50Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas. The wheel Garcia stole was from NASA's Volatiles Investigating Polar Exploration Rover (VIPER), which is designed to search for ice and […]"
+  },
+  {
    "source": "Android Central",
    "source_home": "https://www.androidcentral.com/",
    "title": "Meta believes Muse AI is enough to warrant the return of its smartphone ambitions",
