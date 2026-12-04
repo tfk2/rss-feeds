@@ -1,6 +1,20 @@
 {
  "stories": [
   {
+   "source": "9to5Google",
+   "source_home": "https://9to5google.com/",
+   "title": "Fitbit Air is outselling Whoop as Google’s tracker shipments skyrocket",
+   "link": "https://9to5google.com/2026/12/03/fitbit-air-is-outselling-whoop-as-googles-tracker-shipments-skyrocket/",
+   "published": "2026-12-04T04:15:00Z",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-04T04:20:44Z",
+   "topics": [
+    "watches",
+    "other_wearables"
+   ],
+   "excerpt": "Google’s Fitbit Air is a hit, with the screenless tracker now outselling the Whoop band that launched the category, while the Pixel Watch is also growing too. more…"
+  },
+  {
    "source": "Garmin News",
    "source_home": "https://www.garminnews.com/",
    "title": "Garmin Drops Fresh Beta Update 8.22 for Fenix 9 and Enduro 4: What’s New?",
