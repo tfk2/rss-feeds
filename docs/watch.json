@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Android Central",
+   "source_home": "https://www.androidcentral.com/",
+   "title": "Meta believes Muse AI is enough to warrant the return of its smartphone ambitions",
+   "link": "https://www.androidcentral.com/apps-software/meta/meta-believes-muse-ai-is-enough-to-warrant-the-return-of-its-smartphone-ambitions",
+   "published": "2026-12-04T18:44:08Z",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-04T18:50:43Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Meta thinks highly of its Muse AI. So much so that it wants to bring a Meta phone and smartwatch back to the table."
+  },
+  {
    "source": "Gadgets & Wearables",
    "source_home": "https://gadgetsandwearables.com/",
    "title": "Meta revives its smartwatch plans and this time it has a reason",
@@ -1688,20 +1701,6 @@
     "other_wearables"
    ],
    "excerpt": "Oura will be dropping support for Android 11 on December 8th, 2026, and users may not have access to all of their data if they don't upgrade to Android 12 or higher before the deadline. The support page now reads: Oura will drop support for Android 11 on December 8, 2026. If you are using […]"
-  },
-  {
-   "source": "Gadgets & Wearables",
-   "source_home": "https://gadgetsandwearables.com/",
-   "title": "Garmin Q4 update brings Locate to more watches",
-   "link": "https://gadgetsandwearables.com/2026/11/27/garmin-q4-2026-feature-update/",
-   "published": "2026-11-27T18:47:23Z",
-   "date": "2026-11-27",
-   "first_seen": "2026-11-27T18:51:12Z",
-   "topics": [
-    "watches",
-    "other_wearables"
-   ],
-   "excerpt": "Garmin’s final quarterly update of 2026 is rolling out, and there’s a bit more to it than giving your dog The post Garmin Q4 update brings Locate to more watches appeared first on Gadgets & Wearables ."
   },
   {
    "source": "Wareable",
