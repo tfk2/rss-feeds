@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Athletech News",
+   "source_home": "https://athletechnews.com/",
+   "title": "Miley Cyrus Partners With ViPR in Latest Fitness Collab",
+   "link": "https://athletechnews.com/miley-cyrus-partners-with-vipr-in-latest-fitness-collab/",
+   "published": "2026-12-04T17:00:13Z",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-04T17:01:08Z",
+   "topics": [
+    "sports_software"
+   ],
+   "excerpt": "Following a campaign with Peloton, the pop star is furthering her engagement in fitness in a new partnership showcasing her workout routine with ViPR"
+  },
+  {
    "source": "Gizmochina",
    "source_home": "https://www.gizmochina.com/",
    "title": "Huawei’s thinnest smartwatch is an instant hit: Sells over 30,000 units in a day",
