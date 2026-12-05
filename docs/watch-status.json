@@ -115,8 +115,9 @@
  },
  "road.cc": {
   "ok": true,
-  "last_ok": "2026-12-05T03:00Z",
-  "error": "500 Server Error: Internal Server Error for url: https://road.cc/feed"
+  "items": 25,
+  "kept": 3,
+  "last_ok": "2026-12-05T03:00Z"
  },
  "Cycling Weekly": {
   "ok": true,
@@ -133,7 +134,7 @@
  "Notebookcheck": {
   "ok": true,
   "items": 500,
-  "kept": 16,
+  "kept": 17,
   "last_ok": "2026-12-05T03:00Z"
  },
  "Pocket-lint": {
