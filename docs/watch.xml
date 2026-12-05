@@ -5,6 +5,14 @@
 <description>Competitor stories on watches, bike computers, sports earphones, wearables and sports software</description>
 <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
 <item>
+<title>TechRadar: Fitbit’s co-founder on buying smartwatches for seniors and his new platform Luffu</title>
+<link>https://www.techradar.com/health-fitness/as-an-early-warning-signal-i-think-theyre-really-important-fitbits-co-founder-on-buying-smartwatches-for-seniors-his-new-platform-luffu-and-how-to-help-your-older-relative-set-their-smartwatch-up</link>
+<guid isPermaLink="true">https://www.techradar.com/health-fitness/as-an-early-warning-signal-i-think-theyre-really-important-fitbits-co-founder-on-buying-smartwatches-for-seniors-his-new-platform-luffu-and-how-to-help-your-older-relative-set-their-smartwatch-up</guid>
+<description>Fitbit’s co-founder James Park has built custom platform Luffu for ageing family care.</description>
+<category>watches</category>
+<pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
+</item>
+<item>
 <title>Tom's Guide: I've been testing the new Xiaomi Clip earbuds for 2 months and I finally have a verdict on the budget open earbuds</title>
 <link>https://www.tomsguide.com/audio/earbuds/xiaomi-clip-review</link>
 <guid isPermaLink="true">https://www.tomsguide.com/audio/earbuds/xiaomi-clip-review</guid>
@@ -795,13 +803,5 @@
 <description>According to Strava users, these are the three most popular pairs of running shoes to wear in 2026</description>
 <category>sports_software</category>
 <pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
-</item>
-<item>
-<title>MacRumors: Apple Releases Third watchOS 27.3, tvOS 27.3 and visionOS 27.3 Betas</title>
-<link>https://www.macrumors.com/2026/11/30/apple-releases-watchos-27-3-beta-3/</link>
-<guid isPermaLink="true">https://www.macrumors.com/2026/11/30/apple-releases-watchos-27-3-beta-3/</guid>
-<description>Alongside new betas of iOS 27.3 and iPadOS 27.3, Apple has released the third betas of watchOS 27.3, tvOS 27.3, and visionOS 27.3. The software comes two weeks after the second software betas were released. Registered developers can download the betas through the Settings app on each device. Two new Audio Intelligence features are coming to the Apple Watch Series 12 and Apple Watch Ultra 4 in watc</description>
-<category>watches</category>
-<pubDate>Mon, 30 Nov 2026 21:35:00 +0000</pubDate>
 </item>
 </channel></rss>
