@@ -1,6 +1,20 @@
 {
  "stories": [
   {
+   "source": "Engadget",
+   "source_home": "https://www.engadget.com/",
+   "title": "The pros and cons of using a Fitbit instead of a full smartwatch",
+   "link": "https://www.engadget.com/2331676/pros-and-cons-using-fitbit-instead-of-full-smartwatch/",
+   "published": "2026-12-05T18:00:00Z",
+   "date": "2026-12-05",
+   "first_seen": "2026-12-05T18:01:03Z",
+   "topics": [
+    "watches",
+    "other_wearables"
+   ],
+   "excerpt": "Is a Fitbit enough, or do you really need a smartwatch? We break down what each one does best so you can pick the right wearable for your wrist."
+  },
+  {
    "source": "Gadgets & Wearables",
    "source_home": "https://gadgetsandwearables.com/",
    "title": "Google Health 5.14 puts you in control of your health dashboard",
