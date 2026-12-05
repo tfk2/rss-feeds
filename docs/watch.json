@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Gadgets & Wearables",
+   "source_home": "https://gadgetsandwearables.com/",
+   "title": "Grok Bot now has access to your Apple Health data",
+   "link": "https://gadgetsandwearables.com/2026/12/05/grok-bot-apple-health-integration/",
+   "published": "2026-12-05T08:10:37Z",
+   "date": "2026-12-05",
+   "first_seen": "2026-12-05T08:20:47Z",
+   "topics": [
+    "other_wearables"
+   ],
+   "excerpt": "Grok Bot has added an Apple Health connection to its iPhone app, letting its AI agents answer questions using your The post Grok Bot now has access to your Apple Health data appeared first on Gadgets & Wearables ."
+  },
+  {
    "source": "TechRadar",
    "source_home": "https://www.techradar.com/",
    "title": "Fitbit’s co-founder on buying smartwatches for seniors and his new platform Luffu",
