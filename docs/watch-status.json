@@ -7,9 +7,8 @@
  },
  "DC Rainmaker": {
   "ok": true,
-  "items": 8,
-  "kept": 1,
-  "last_ok": "2026-12-06T04:00Z"
+  "last_ok": "2026-12-06T04:00Z",
+  "error": "HTTPSConnectionPool(host='www.dcrainmaker.com', port=443): Read timed out. (read timeout=20)"
  },
  "Garmin Rumors": {
   "ok": true,
