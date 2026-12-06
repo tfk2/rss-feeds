@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Engadget",
+   "source_home": "https://www.engadget.com/",
+   "title": "Common problems with Fitbit devices and how to fix them",
+   "link": "https://www.engadget.com/2333051/fitbit-common-problems-how-to-fix-them/",
+   "published": "2026-12-06T00:45:00Z",
+   "date": "2026-12-06",
+   "first_seen": "2026-12-06T00:50:44Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Your Fitbit can hit snags at the worst possible moment. Learn about the most common trouble spots and what to try before you call it quits for good."
+  },
+  {
    "source": "Gadgets & Wearables",
    "source_home": "https://gadgetsandwearables.com/",
    "title": "Upcoming Garmin watches and devices we expect in 2027",
