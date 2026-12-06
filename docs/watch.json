@@ -1,6 +1,20 @@
 {
  "stories": [
   {
+   "source": "Garmin Rumors",
+   "source_home": "https://garminrumors.com/",
+   "title": "Omdia: Garmin CIRQA Ships 400,000 in Its First Quarter as Screenless Bands Grow",
+   "link": "https://garminrumors.com/omdia-garmin-cirqa-400000-first-quarter-screenless-bands/",
+   "published": "2026-12-06T01:45:47Z",
+   "date": "2026-12-06",
+   "first_seen": "2026-12-06T01:50:39Z",
+   "topics": [
+    "watches",
+    "other_wearables"
+   ],
+   "excerpt": "Garmin’s CIRQA shows up in the market numbers for the first time. In new Q3 2026 estimates released December 3, research firm Omdia says Google’s Fitbit Air led screenless bands from July to September with 1.1 million units shipped. Whoop was second at about 700,000, and Garmin was third at 400,000. Screenless band shipments in […]"
+  },
+  {
    "source": "Engadget",
    "source_home": "https://www.engadget.com/",
    "title": "Common problems with Fitbit devices and how to fix them",
