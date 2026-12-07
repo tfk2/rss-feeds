@@ -5,6 +5,14 @@
 <description>Competitor stories on watches, bike computers, sports earphones, wearables and sports software</description>
 <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
 <item>
+<title>MacRumors: watchOS Can Now Run on the iPod Nano</title>
+<link>https://www.macrumors.com/2026/12/07/watchos-ipod-nano/</link>
+<guid isPermaLink="true">https://www.macrumors.com/2026/12/07/watchos-ipod-nano/</guid>
+<description>Porting operating systems to the iPod nano is a popular developer activity right now, and watchOS is the latest OS to run on Apple's tiny touchscreen iPod. Aaron Lau today shared his project bringing an early version of watchOS to the 7th-generation iPod nano. The GitHub project is designed to support watchOS 1.0, 2.1, and 3.0 to the iPod nano. No iPhone or companion app is required. The project s</description>
+<category>watches</category>
+<pubDate>Mon, 07 Dec 2026 21:35:53 +0000</pubDate>
+</item>
+<item>
 <title>The Verge: The Fitbit Edge will now automatically turn off its screen when you’re asleep</title>
 <link>https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update</link>
 <guid isPermaLink="true">https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update</guid>
@@ -795,13 +803,5 @@
 <description>The pins were found on the Coll de Rates, the Costa Blanca climb where Tadej Pogačar holds the Strava KOM, allegedly causing multiple punctures amid rising tensions between locals and cyclo-tourists</description>
 <category>sports_software</category>
 <pubDate>Wed, 02 Dec 2026 10:59:50 +0000</pubDate>
-</item>
-<item>
-<title>Android Authority: Garmin’s latest update brings dog profiles, Google Maps pin support, and more</title>
-<link>https://www.androidauthority.com/garmin-november-2026-update-dog-profiles-group-ride-3742083/</link>
-<guid isPermaLink="true">https://www.androidauthority.com/garmin-november-2026-update-dog-profiles-group-ride-3742083/</guid>
-<description>Man's best friend is now man's best workout buddy as well.</description>
-<category>watches</category>
-<pubDate>Wed, 02 Dec 2026 10:55:26 +0000</pubDate>
 </item>
 </channel></rss>
