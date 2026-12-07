@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Garmin Rumors",
+   "source_home": "https://garminrumors.com/",
+   "title": "Garmin Releases CIRQA Smart Band Stable Version 5.20",
+   "link": "https://garminrumors.com/garmin-releases-cirqa-smart-band-stable-version-5-20/",
+   "published": "2026-12-07T14:25:07Z",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-07T14:31:00Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Garmin’s stable software update 5.20 is rolling out to the CIRQA Smart Band. See the full changelog and how to update."
+  },
+  {
    "source": "Gizmochina",
    "source_home": "https://www.gizmochina.com/",
    "title": "Lenovo launches Lecoo Watch SE smartwatch with AMOLED display, 8-day battery & IP68 rating",
