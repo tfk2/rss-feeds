@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Notebookcheck",
+   "source_home": "https://www.notebookcheck.net/",
+   "title": "Lenovo launches affordable smartwatch with an AMOLED display and 8-day battery",
+   "link": "https://www.notebookcheck.net/Lenovo-launches-affordable-smartwatch-with-an-AMOLED-display-and-8-day-battery.1470831.0.html",
+   "published": "2026-12-07T18:51:00Z",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-07T19:01:08Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Lenovo's Lecoo sub-brand has launched the Lecoo Watch SE in China, an entry-level smartwatch with a 1.43-inch AMOLED display, Bluetooth calling and up to eight days of battery life. It has a launch price of ¥299 (about $45) and goes on sale on December 10."
+  },
+  {
    "source": "MacRumors",
    "source_home": "https://www.macrumors.com/",
    "title": "Apple Releases watchOS 27.3, tvOS 27.3 and visionOS 27.3 RCs",
