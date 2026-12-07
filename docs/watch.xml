@@ -5,6 +5,14 @@
 <description>Competitor stories on watches, bike computers, sports earphones, wearables and sports software</description>
 <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
 <item>
+<title>The Verge: The Fitbit Edge will now automatically turn off its screen when you’re asleep</title>
+<link>https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update</link>
+<guid isPermaLink="true">https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update</guid>
+<description>The Fitbit Edge will now turn off its display when it detects you're asleep, disabling calls, notifications, and its tilt-to-wake feature automatically. "Auto bedtime mode" first appeared with the Pixel Watch 3 and will allow you to doze off without creating a dedicated sleep schedule or adjusting any settings. This feature is rolling out as […]</description>
+<category>watches</category>
+<pubDate>Mon, 07 Dec 2026 21:06:34 +0000</pubDate>
+</item>
+<item>
 <title>Gadgets &amp; Wearables: Valencia Marathon’s top two men didn’t need Garmin’s latest watches</title>
 <link>https://gadgetsandwearables.com/2026/12/07/valencia-marathon-2026-garmin-forerunner-165-255/</link>
 <guid isPermaLink="true">https://gadgetsandwearables.com/2026/12/07/valencia-marathon-2026-garmin-forerunner-165-255/</guid>
@@ -795,13 +803,5 @@
 <description>The Year in Sport report is out, revealing what most people have been riding, and who they have been riding with, in 2026</description>
 <category>sports_software</category>
 <pubDate>Wed, 02 Dec 2026 09:00:00 +0000</pubDate>
-</item>
-<item>
-<title>Notebookcheck: What the new stable update changes for several Garmin smartwatches</title>
-<link>https://www.notebookcheck.net/What-the-new-stable-update-changes-for-several-Garmin-smartwatches.1465157.0.html</link>
-<guid isPermaLink="true">https://www.notebookcheck.net/What-the-new-stable-update-changes-for-several-Garmin-smartwatches.1465157.0.html</guid>
-<description>Garmin is rolling out a new software update to owners of several smartwatch models. This stable release for the Fenix 7 series is available even to users who are not enrolled in the beta program.</description>
-<category>watches</category>
-<pubDate>Wed, 02 Dec 2026 05:21:00 +0000</pubDate>
 </item>
 </channel></rss>
