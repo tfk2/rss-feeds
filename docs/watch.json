@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Notebookcheck",
+   "source_home": "https://www.notebookcheck.net/",
+   "title": "Amazon cuts price of Apple AirPods 5 with ANC by 31%",
+   "link": "https://www.notebookcheck.net/Amazon-cuts-price-of-Apple-AirPods-5-with-ANC-by-31.1470438.0.html",
+   "published": "2026-12-07T06:28:00Z",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-07T06:40:41Z",
+   "topics": [
+    "sports_earphones"
+   ],
+   "excerpt": "Deal | Amazon has dropped the price of the Apple AirPods 5 with Active Noise Cancellation to their lowest price ever after a substantial 31-percent discount off the MSRP of $129. The AirPods 5 provide up to 6 hours of rated runtime between charges."
+  },
+  {
    "source": "Gizmochina",
    "source_home": "https://www.gizmochina.com/",
    "title": "Meta’s Muse AI strong growth reviving company’s plans for smartphones and smartwatches",
