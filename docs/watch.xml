@@ -5,6 +5,14 @@
 <description>Competitor stories on watches, bike computers, sports earphones, wearables and sports software</description>
 <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
 <item>
+<title>Android Central: Google’s Fitbit Edge just got its first major update—and a reason to keep it on your wrist</title>
+<link>https://www.androidcentral.com/wearables/fitbit/googles-fitbit-edge-just-got-its-first-major-update-and-a-reason-to-keep-it-on-your-wrist</link>
+<guid isPermaLink="true">https://www.androidcentral.com/wearables/fitbit/googles-fitbit-edge-just-got-its-first-major-update-and-a-reason-to-keep-it-on-your-wrist</guid>
+<description>Just six weeks after launch, Google is addressing the Fitbit Edge's biggest day-one software omissions.</description>
+<category>watches</category>
+<pubDate>Mon, 07 Dec 2026 22:21:50 +0000</pubDate>
+</item>
+<item>
 <title>Android Authority: Fitbit Edge update delivers smarter workout controls, Auto-Bedtime Mode, and more</title>
 <link>https://www.androidauthority.com/fitbit-edge-december-software-update-3743699/</link>
 <guid isPermaLink="true">https://www.androidauthority.com/fitbit-edge-december-software-update-3743699/</guid>
@@ -795,13 +803,5 @@
 <description>‘Now our third most popular sport type, strength training has become more central to how people move’: Strava’s Year in Sports says strength has overtaken cycling.</description>
 <category>sports_software</category>
 <pubDate>Wed, 02 Dec 2026 15:56:39 +0000</pubDate>
-</item>
-<item>
-<title>road.cc: Trek is the most popular road bike brand and Canyon is the new number one for gravel, according to Strava</title>
-<link>https://road.cc/tech-news/trek-is-the-most-popular-road-bike-brand-and-canyon-is-the-new-number-one-for-gravel-according-to-strava</link>
-<guid isPermaLink="true">https://road.cc/tech-news/trek-is-the-most-popular-road-bike-brand-and-canyon-is-the-new-number-one-for-gravel-according-to-strava</guid>
-<description>Strava’s latest Year In Sport report reveals the bike brands dominating its users’ rides, plus a surge in women’s riding during the Tour de France Femmes</description>
-<category>sports_software</category>
-<pubDate>Wed, 02 Dec 2026 13:29:00 +0000</pubDate>
 </item>
 </channel></rss>

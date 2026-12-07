@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Android Central",
+   "source_home": "https://www.androidcentral.com/",
+   "title": "Google’s Fitbit Edge just got its first major update—and a reason to keep it on your wrist",
+   "link": "https://www.androidcentral.com/wearables/fitbit/googles-fitbit-edge-just-got-its-first-major-update-and-a-reason-to-keep-it-on-your-wrist",
+   "published": "2026-12-07T22:21:50Z",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-07T22:30:51Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Just six weeks after launch, Google is addressing the Fitbit Edge's biggest day-one software omissions."
+  },
+  {
    "source": "Android Authority",
    "source_home": "https://www.androidauthority.com/",
    "title": "Fitbit Edge update delivers smarter workout controls, Auto-Bedtime Mode, and more",
