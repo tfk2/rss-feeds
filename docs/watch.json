@@ -1,6 +1,20 @@
 {
  "stories": [
   {
+   "source": "Garmin News",
+   "source_home": "https://www.garminnews.com/",
+   "title": "Garmin Releases Fresh Stable Update 5.20 for CIRQA Smart Band: What’s New?",
+   "link": "https://www.garminnews.com/garmin-releases-fresh-stable-update-5-20-for-cirqa-smart-band-whats-new/",
+   "published": "2026-12-07T15:31:05Z",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-07T15:50:41Z",
+   "topics": [
+    "watches",
+    "other_wearables"
+   ],
+   "excerpt": "Garmin has officially started rolling out a new software update for the Garmin CIRQA Smart Band. Arriving roughly six weeks after the previous 4.20 release, version 5.20 brings several practical improvements and bug fixes to the wearable. New Activity and Step Goal Features With this update, users will notice smarter tracking alerts during their daily […] The post Garmin Releases Fresh Stable Upda"
+  },
+  {
    "source": "The Verge",
    "source_home": "https://www.theverge.com/",
    "title": "Apple and Sony’s latest noise-canceling earbuds have never been cheaper",
