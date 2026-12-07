@@ -5,6 +5,14 @@
 <description>Competitor stories on watches, bike computers, sports earphones, wearables and sports software</description>
 <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
 <item>
+<title>MacRumors: Apple Releases watchOS 27.3, tvOS 27.3 and visionOS 27.3 RCs</title>
+<link>https://www.macrumors.com/2026/12/07/apple-releases-watchos-27-3-rc/</link>
+<guid isPermaLink="true">https://www.macrumors.com/2026/12/07/apple-releases-watchos-27-3-rc/</guid>
+<description>Alongside release candidate versions of iOS 27.3 and iPadOS 27.3, Apple has released the watchOS 27.3, tvOS 27.3, and visionOS 27.3 release candidates. The software comes a week after the third software betas came out. RCs are the final version of the updates that will be released to the public if no bugs are found. Registered developers can download the betas through the Settings app on each devi</description>
+<category>watches</category>
+<pubDate>Mon, 07 Dec 2026 18:20:00 +0000</pubDate>
+</item>
+<item>
 <title>9to5Google: Google rolling out big Fitbit Edge December 2026 update</title>
 <link>https://9to5google.com/2026/12/07/fitbit-edge-december-update/</link>
 <guid isPermaLink="true">https://9to5google.com/2026/12/07/fitbit-edge-december-update/</guid>
@@ -795,13 +803,5 @@
 <description>Whoop has acquired Motra, an AI startup that automatically recognizes strength-training exercises and logs sets and reps. The technology will power Whoop MotionTrace, a feature launching in February that can detect more than 200 exercises … Read more › The post Whoop Acquires Startup That Uses AI to Automatically Track Sets &amp; Reps appeared first on Endurance Sportswire .</description>
 <category>other_wearables</category>
 <pubDate>Tue, 01 Dec 2026 23:26:19 +0000</pubDate>
-</item>
-<item>
-<title>Notebookcheck: New Garmin smartwatch gets more features and upgrades in update</title>
-<link>https://www.notebookcheck.net/New-Garmin-smartwatch-gets-more-features-and-upgrades-in-update.1464513.0.html</link>
-<guid isPermaLink="true">https://www.notebookcheck.net/New-Garmin-smartwatch-gets-more-features-and-upgrades-in-update.1464513.0.html</guid>
-<description>Garmin is rolling out system software version 24.22 to one of its smartwatches. This stable update brings two new features as well as upgraded mapping to users of the recently released Approach S72 wearable.</description>
-<category>watches, other_wearables</category>
-<pubDate>Tue, 01 Dec 2026 22:12:00 +0000</pubDate>
 </item>
 </channel></rss>
