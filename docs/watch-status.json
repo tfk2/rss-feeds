@@ -103,8 +103,9 @@
  },
  "Gizmochina": {
   "ok": true,
-  "last_ok": "2026-12-07T13:00Z",
-  "error": "403 Client Error: Forbidden for url: https://www.gizmochina.com/feed/"
+  "items": 40,
+  "kept": 4,
+  "last_ok": "2026-12-07T13:00Z"
  },
  "Bikerumor": {
   "ok": true,
@@ -133,7 +134,7 @@
  "Notebookcheck": {
   "ok": true,
   "items": 500,
-  "kept": 20,
+  "kept": 22,
   "last_ok": "2026-12-07T13:00Z"
  },
  "Pocket-lint": {

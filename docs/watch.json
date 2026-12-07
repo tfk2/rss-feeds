@@ -1,6 +1,46 @@
 {
  "stories": [
   {
+   "source": "Gizmochina",
+   "source_home": "https://www.gizmochina.com/",
+   "title": "Baseus launches a slim 7-in-1 charging station with a built-in Huawei Watch charger",
+   "link": "https://www.gizmochina.com/2026/12/07/baseus-enercore-cd11-charging-station-launched-specs-price/",
+   "published": "2026-12-07T13:43:05Z",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-07T13:50:43Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Baseus just listed a new desktop charging station on JD.com in China for 349 yuan. It’s called the EnerCore CD11, and it is essentially a 7-in-1 hub that tries to replace your standard power strip and a few charging bricks by putting AC outlets, USB ports, and a smartwatch charger into one flat device. Baseus […] The post Baseus launches a slim 7-in-1 charging station with a built-in Huawei Watch "
+  },
+  {
+   "source": "Notebookcheck",
+   "source_home": "https://www.notebookcheck.net/",
+   "title": "Amazfit confirms new smartwatch features on the way in early 2027",
+   "link": "https://www.notebookcheck.net/Amazfit-confirms-new-smartwatch-features-on-the-way-in-early-2027.1470741.0.html",
+   "published": "2026-12-07T13:41:00Z",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-07T13:50:43Z",
+   "topics": [
+    "watches",
+    "other_wearables"
+   ],
+   "excerpt": "Many of Amazfit’s smartwatches are set to get new features and improvements in early 2027. Zepp, the company behind the wearable brand, recently updated its software roadmap, revealing which models will get these upgrades and when."
+  },
+  {
+   "source": "Notebookcheck",
+   "source_home": "https://www.notebookcheck.net/",
+   "title": "Xiaomi’s affordable smart glasses with up to 11 days of battery life now available in the UK",
+   "link": "https://www.notebookcheck.net/Xiaomi-s-affordable-smart-glasses-with-up-to-11-days-of-battery-life-now-available-in-the-UK.1470731.0.html",
+   "published": "2026-12-07T13:37:00Z",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-07T13:50:43Z",
+   "topics": [
+    "other_wearables"
+   ],
+   "excerpt": "Xiaomi is now selling its Smart Audio Glasses at its online store in the UK. The wearable was also officially released in other European countries in recent weeks. Features include an up to 11 day battery life and touch controls."
+  },
+  {
    "source": "Gadgets & Wearables",
    "source_home": "https://gadgetsandwearables.com/",
    "title": "Xiaomi Watch 6 launches this week with a new way to track tennis",
