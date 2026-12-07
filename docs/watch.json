@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Android Authority",
+   "source_home": "https://www.androidauthority.com/",
+   "title": "Fitbit Edge update delivers smarter workout controls, Auto-Bedtime Mode, and more",
+   "link": "https://www.androidauthority.com/fitbit-edge-december-software-update-3743699/",
+   "published": "2026-12-07T22:14:12Z",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-07T22:20:44Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Google gifts Fitbit Edge users several new features in December update."
+  },
+  {
    "source": "Garmin Rumors",
    "source_home": "https://garminrumors.com/",
    "title": "AllTrails Now Charges to Export Trail Routes, Ending a Free Way to Get Them on Your Garmin",
