@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Android Authority",
+   "source_home": "https://www.androidauthority.com/",
+   "title": "AllTrails starts charging for route exports, and Garmin users aren’t happy",
+   "link": "https://www.androidauthority.com/alltrails-gpx-export-paywall-garmin-users-3743634/",
+   "published": "2026-12-07T20:07:12Z",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-07T20:10:40Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "A previously free feature now costs $35.99 a year."
+  },
+  {
    "source": "Notebookcheck",
    "source_home": "https://www.notebookcheck.net/",
    "title": "Garmin releases major new update to wearable with more improvements and added features",
