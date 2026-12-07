@@ -1,6 +1,43 @@
 {
  "stories": [
   {
+   "source": "Garmin Rumors",
+   "source_home": "https://garminrumors.com/",
+   "title": "AllTrails Now Charges to Export Trail Routes, Ending a Free Way to Get Them on Your Garmin",
+   "link": "https://garminrumors.com/alltrails-route-export-paywall-garmin/",
+   "published": "2026-12-07T22:09:02Z",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-07T22:10:43Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "AllTrails now requires a paid Plus or Peak membership to export its verified trail routes. That used to be free, and it was a common way for Garmin owners to get AllTrails routes onto their watches without paying for AllTrails’ Garmin integration. What free AllTrails members can still export, and what now needs Plus or […]"
+  },
+  {
+   "source": "Garmin Rumors",
+   "source_home": "https://garminrumors.com/",
+   "title": "Morgan Stanley Raises Its Garmin Price Target to $309",
+   "link": "https://garminrumors.com/garmin-stock-morgan-stanley-price-target-309/",
+   "published": "2026-12-07T22:06:58Z",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-07T22:10:43Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Morgan Stanley raised its price target on Garmin (GRMN) to $309 from $295 on Monday and kept a neutral rating on the stock. The new target is about 7% above Garmin’s $290.02 close on Friday. Analysts’ latest Garmin price targets, with Morgan Stanley’s new $309 target in blue. Where Analysts Stand Morgan Stanley’s new target […]"
+  },
+  {
+   "source": "9to5Mac Apple Watch",
+   "source_home": "https://9to5mac.com/",
+   "title": "New Hampshire reviews Apple Watch AI features over recording consent concerns",
+   "link": "https://9to5mac.com/2026/12/07/new-hampshire-reviews-apple-watch-ai-features-over-recording-consent-concerns/",
+   "published": "2026-12-07T22:01:50Z",
+   "date": "2026-12-07",
+   "first_seen": "2026-12-07T22:10:43Z",
+   "topics": [],
+   "excerpt": "404 Media reports that the New Hampshire Department of Justice is reviewing the Apple Watch’s new always-listening AI features and has contacted Apple about their potential implications under state law. Here are the details. more…"
+  },
+  {
    "source": "MacRumors",
    "source_home": "https://www.macrumors.com/",
    "title": "watchOS Can Now Run on the iPod Nano",
