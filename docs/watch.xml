@@ -5,6 +5,14 @@
 <description>Competitor stories on watches, bike computers, sports earphones, wearables and sports software</description>
 <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
 <item>
+<title>The Verge: The Apple Watch Series 12 has returned to its lowest price to date</title>
+<link>https://www.theverge.com/gadgets/1051670/apple-watch-series-12-magic-mouse-usb-c-deal-sale</link>
+<guid isPermaLink="true">https://www.theverge.com/gadgets/1051670/apple-watch-series-12-magic-mouse-usb-c-deal-sale</guid>
+<description>From the latest AirPods Pro to the new Amazon Echo Time, many of our favorite Black Friday deals have returned just in time for the holidays. One of our favorites extends to the Apple Watch Series 12, which has fallen to an all-time low of $299 ($100 off) at both Amazon and Best Buy in […]</description>
+<category>sports_earphones</category>
+<pubDate>Tue, 08 Dec 2026 16:43:23 +0000</pubDate>
+</item>
+<item>
 <title>Android Authority: Save $152 on the Garmin Vivoactive 5 at a record low</title>
 <link>https://www.androidauthority.com/garmin-vivoactive-5-orchid-deal-3744057/</link>
 <guid isPermaLink="true">https://www.androidauthority.com/garmin-vivoactive-5-orchid-deal-3744057/</guid>
@@ -91,6 +99,14 @@
 <description>While the original Apple Watch had 512 MB of RAM, a developer has managed to get watchOS 2.1 running with just 62 MB. The project uses an emulator of the seventh-generation iPod nano and supports local music playback.</description>
 <category>watches</category>
 <pubDate>Tue, 08 Dec 2026 10:11:00 +0000</pubDate>
+</item>
+<item>
+<title>road.cc: Cyclist almost wiped out by bus driver in cycle lane – but council insists studs still “provide safe segregation” after £21,000 spent ripping out bollards; Dutch compulsory helmet call; Strava swerves social media ban; Wout’s comic + more on the live blog</title>
+<link>https://road.cc/news/cycling-live-blog-8-december-2026</link>
+<guid isPermaLink="true">https://road.cc/news/cycling-live-blog-8-december-2026</guid>
+<description>Five more sleeps until the Glasgow World Cup… But until then, Ryan’s here to keep you occupied with all the latest cycling news and views on the Tuesday live blog</description>
+<category>sports_software</category>
+<pubDate>Tue, 08 Dec 2026 10:10:57 +0000</pubDate>
 </item>
 <item>
 <title>Android Central: AllTrails now charges Garmin users to export verified hiking routes</title>
@@ -787,21 +803,5 @@
 <description>Our first-ever winter episode.</description>
 <category>sports_software</category>
 <pubDate>Thu, 03 Dec 2026 16:49:12 +0000</pubDate>
-</item>
-<item>
-<title>MacRumors: Meta Considers iPhone Rival and Revives Smartwatch Plans</title>
-<link>https://www.macrumors.com/2026/12/03/meta-considers-iphone-rival-and-smartwatch/</link>
-<guid isPermaLink="true">https://www.macrumors.com/2026/12/03/meta-considers-iphone-rival-and-smartwatch/</guid>
-<description>Meta is reviving plans for a smartwatch and is open to developing an iPhone-style device as it builds its hardware strategy around Muse. In an interview on Bloomberg 's "Power On" podcast , Meta Chief Technology Officer Andrew Bosworth said the company would "consider" building a larger, rectangular touchscreen device resembling a smartphone. Bosworth pointed to watching media as one reason users </description>
-<category>watches</category>
-<pubDate>Thu, 03 Dec 2026 16:39:04 +0000</pubDate>
-</item>
-<item>
-<title>Garmin Rumors: Garmin Releases Venu 3 Series Stable Version 17.54</title>
-<link>https://garminrumors.com/garmin-releases-venu-3-series-stable-version-17-54/</link>
-<guid isPermaLink="true">https://garminrumors.com/garmin-releases-venu-3-series-stable-version-17-54/</guid>
-<description>Garmin’s stable software update 17.54 is rolling out to the Venu 3 Series. See the full changelog and how to update.</description>
-<category>watches</category>
-<pubDate>Thu, 03 Dec 2026 14:31:20 +0000</pubDate>
 </item>
 </channel></rss>

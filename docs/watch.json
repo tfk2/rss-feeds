@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "The Verge",
+   "source_home": "https://www.theverge.com/",
+   "title": "The Apple Watch Series 12 has returned to its lowest price to date",
+   "link": "https://www.theverge.com/gadgets/1051670/apple-watch-series-12-magic-mouse-usb-c-deal-sale",
+   "published": "2026-12-08T16:43:23Z",
+   "date": "2026-12-08",
+   "first_seen": "2026-12-08T16:50:41Z",
+   "topics": [
+    "sports_earphones"
+   ],
+   "excerpt": "From the latest AirPods Pro to the new Amazon Echo Time, many of our favorite Black Friday deals have returned just in time for the holidays. One of our favorites extends to the Apple Watch Series 12, which has fallen to an all-time low of $299 ($100 off) at both Amazon and Best Buy in […]"
+  },
+  {
    "source": "Android Authority",
    "source_home": "https://www.androidauthority.com/",
    "title": "Save $152 on the Garmin Vivoactive 5 at a record low",
@@ -142,6 +155,19 @@
     "watches"
    ],
    "excerpt": "While the original Apple Watch had 512 MB of RAM, a developer has managed to get watchOS 2.1 running with just 62 MB. The project uses an emulator of the seventh-generation iPod nano and supports local music playback."
+  },
+  {
+   "source": "road.cc",
+   "source_home": "https://road.cc/",
+   "title": "Cyclist almost wiped out by bus driver in cycle lane – but council insists studs still “provide safe segregation” after £21,000 spent ripping out bollards; Dutch compulsory helmet call; Strava swerves social media ban; Wout’s comic + more on the live blog",
+   "link": "https://road.cc/news/cycling-live-blog-8-december-2026",
+   "published": "2026-12-08T10:10:57Z",
+   "date": "2026-12-08",
+   "first_seen": "2026-12-08T16:50:41Z",
+   "topics": [
+    "sports_software"
+   ],
+   "excerpt": "Five more sleeps until the Glasgow World Cup… But until then, Ryan’s here to keep you occupied with all the latest cycling news and views on the Tuesday live blog"
   },
   {
    "source": "Android Central",
