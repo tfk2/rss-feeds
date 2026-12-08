@@ -1,6 +1,20 @@
 {
  "stories": [
   {
+   "source": "Notebookcheck",
+   "source_home": "https://www.notebookcheck.net/",
+   "title": "Garmin releases new wearable update with Morning Report fix",
+   "link": "https://www.notebookcheck.net/Garmin-releases-new-wearable-update-with-Morning-Report-fix.1471993.0.html",
+   "published": "2026-12-08T19:30:00Z",
+   "date": "2026-12-08",
+   "first_seen": "2026-12-08T19:40:42Z",
+   "topics": [
+    "watches",
+    "other_wearables"
+   ],
+   "excerpt": "The Garmin firmware version 3.34 update is now available for users of one of the brand’s wearables. It tackles bugs linked to the popular Morning Report feature and another of the vivosmart 5’s functions."
+  },
+  {
    "source": "Engadget",
    "source_home": "https://www.engadget.com/",
    "title": "Here's what you can do when your Fitbit won't sync",
@@ -1787,21 +1801,6 @@
     "sports_software"
    ],
    "excerpt": "Wilpers shares how he balanced marathon and Hyrox training, why he’s skeptical of trendy recovery tools and the simple habits he believes make the biggest difference"
-  },
-  {
-   "source": "Gadgets & Wearables",
-   "source_home": "https://gadgetsandwearables.com/",
-   "title": "Amazfit named one of Strava’s fastest-growing watch brands",
-   "link": "https://gadgetsandwearables.com/2026/12/01/amazfit-strava-year-in-sport-2026/",
-   "published": "2026-12-01T19:35:36Z",
-   "date": "2026-12-01",
-   "first_seen": "2026-12-01T19:40:50Z",
-   "topics": [
-    "watches",
-    "other_wearables",
-    "sports_software"
-   ],
-   "excerpt": "Zepp Health is among the fastest-growing watch brands on Strava in 2026, according to the platform’s latest Year in Sport The post Amazfit named one of Strava’s fastest-growing watch brands appeared first on Gadgets & Wearables ."
   }
  ]
 }
