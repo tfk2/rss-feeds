@@ -15,6 +15,19 @@
    "excerpt": "The Garmin firmware version 3.34 update is now available for users of one of the brand’s wearables. It tackles bugs linked to the popular Morning Report feature and another of the vivosmart 5’s functions."
   },
   {
+   "source": "Wearable Fans",
+   "source_home": "https://www.wearablefans.com/",
+   "title": "Inside the Suunto Run 2: Teardown Photos Reveal the Hardware Behind the Watch",
+   "link": "https://www.wearablefans.com/2026/12/08/inside-the-suunto-run-2-teardown-photos-reveal-the-hardware-behind-the-watch/",
+   "published": "2026-12-08T19:13:59Z",
+   "date": "2026-12-08",
+   "first_seen": "2026-12-08T19:50:41Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Today, we obtained exclusive teardown images for the Suunto Run 2 (model OW261), giving us a clear look at what sits underneath the watch’s case. While spec sheets tell you what a running watch can do, opening it up shows how engineers fit GPS, wireless radios, memory, sensors, and battery power into a small frame. […] The post Inside the Suunto Run 2: Teardown Photos Reveal the Hardware Behind th"
+  },
+  {
    "source": "Engadget",
    "source_home": "https://www.engadget.com/",
    "title": "Here's what you can do when your Fitbit won't sync",
@@ -1788,19 +1801,6 @@
     "other_wearables"
    ],
    "excerpt": "Google has started rolling out Wear OS 7.1 to the Pixel Watch 3, 4 and 5, with two new features The post Google leaves model behind in December Pixel Watch update appeared first on Gadgets & Wearables ."
-  },
-  {
-   "source": "Athletech News",
-   "source_home": "https://athletechnews.com/",
-   "title": "Trainer Talks: Peloton’s Matt Wilpers on Hyrox Training, Recovery Myths",
-   "link": "https://athletechnews.com/trainer-talks-peloton-matt-wilpers-on-hyrox-training-recovery-myths-exclusive-interview/",
-   "published": "2026-12-01T19:48:06Z",
-   "date": "2026-12-01",
-   "first_seen": "2026-12-01T19:50:52Z",
-   "topics": [
-    "sports_software"
-   ],
-   "excerpt": "Wilpers shares how he balanced marathon and Hyrox training, why he’s skeptical of trendy recovery tools and the simple habits he believes make the biggest difference"
   }
  ]
 }
