@@ -1,6 +1,31 @@
 {
  "stories": [
   {
+   "source": "9to5Mac Apple Watch",
+   "source_home": "https://9to5mac.com/",
+   "title": "Apple Watch’s latest app is designed for kids who don’t have an iPhone",
+   "link": "https://9to5mac.com/2026/12/08/apple-watchs-latest-app-is-designed-for-kids-who-dont-have-an-iphone/",
+   "published": "2026-12-08T14:39:33Z",
+   "date": "2026-12-08",
+   "first_seen": "2026-12-08T14:40:42Z",
+   "topics": [],
+   "excerpt": "Life360 is now available on Apple Watch ( currently on sale from $249 , reg. $299) with a new app for families with kids who aren’t ready for their first smartphone. It brings location sharing and messaging to the device. more…"
+  },
+  {
+   "source": "Garmin Rumors",
+   "source_home": "https://garminrumors.com/",
+   "title": "Valencia Marathon Runner-Up Set a 2:03:30 National Record on a Borrowed Garmin Forerunner 255",
+   "link": "https://garminrumors.com/valencia-marathon-2026-abdalla-borrowed-garmin-forerunner-255/",
+   "published": "2026-12-08T14:38:00Z",
+   "date": "2026-12-08",
+   "first_seen": "2026-12-08T14:40:42Z",
+   "topics": [
+    "watches",
+    "sports_software"
+   ],
+   "excerpt": "Yaseen Abdalla finished second at the Valencia Marathon on Sunday, December 6, in 2:03:30, a Sudanese record and just 19 seconds behind winner Tesfaye Deriba. His Strava upload of the race lists a Garmin Forerunner 255 Music as the device, but the watch wasn’t his. “My watch died so I borrowed Aniol Borràs Torramilans’s,” he […]"
+  },
+  {
    "source": "Garmin Rumors",
    "source_home": "https://garminrumors.com/",
    "title": "Suunto’s Q4 Update Adds a Race Planner, a Nightly HRV Curve and a Way to Import Your Garmin History",
