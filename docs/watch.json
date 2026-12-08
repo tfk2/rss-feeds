@@ -1,6 +1,20 @@
 {
  "stories": [
   {
+   "source": "Gadgets & Wearables",
+   "source_home": "https://gadgetsandwearables.com/",
+   "title": "Fitbit Edge gets live intervals and open-water swimming in its first big update",
+   "link": "https://gadgetsandwearables.com/2026/12/08/fitbit-edge-december-2026-update-intervals/",
+   "published": "2026-12-08T10:49:07Z",
+   "date": "2026-12-08",
+   "first_seen": "2026-12-08T10:50:40Z",
+   "topics": [
+    "watches",
+    "other_wearables"
+   ],
+   "excerpt": "Google has started rolling out a Fitbit Edge update that lets runners change intervals mid-session and adds a dedicated open-water The post Fitbit Edge gets live intervals and open-water swimming in its first big update appeared first on Gadgets & Wearables ."
+  },
+  {
    "source": "Notebookcheck",
    "source_home": "https://www.notebookcheck.net/",
    "title": "Apple's iPod nano gets an experimental watchOS port",
@@ -1831,19 +1845,6 @@
     "watches"
    ],
    "excerpt": "OLATHE, Kan./Dec. 1, 2026/PR Newswire – Garmin (NYSE: GRMN) today announced the GDM 450, a digital, solid-state, panel-mount distance measuring equipment (DME) system designed for Part 23 general aviation aircraft. Featuring a built-in color display, the GDM 450 can operate as a standalone DME solution that provides slant-distance information relative to DME ground stations. Dedicated […] The post"
-  },
-  {
-   "source": "Cycling Weekly",
-   "source_home": "https://www.cyclingweekly.com/",
-   "title": "Have you ridden any of Strava’s top 5 most popular cycling segments of 2026?",
-   "link": "https://www.cyclingweekly.com/news/have-you-ridden-any-of-stravas-top-5-most-popular-cycling-segment-of-2026",
-   "published": "2026-12-01T10:47:47Z",
-   "date": "2026-12-01",
-   "first_seen": "2026-12-01T10:50:42Z",
-   "topics": [
-    "sports_software"
-   ],
-   "excerpt": "The Year in Sport report is out, and revealed within it are the most popular riding routes of 2026"
   }
  ]
 }
