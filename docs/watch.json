@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Notebookcheck",
+   "source_home": "https://www.notebookcheck.net/",
+   "title": "Apple's iPod nano gets an experimental watchOS port",
+   "link": "https://www.notebookcheck.net/Apple-s-iPod-nano-gets-an-experimental-watchOS-port.1471614.0.html",
+   "published": "2026-12-08T10:11:00Z",
+   "date": "2026-12-08",
+   "first_seen": "2026-12-08T10:20:42Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "While the original Apple Watch had 512 MB of RAM, a developer has managed to get watchOS 2.1 running with just 62 MB. The project uses an emulator of the seventh-generation iPod nano and supports local music playback."
+  },
+  {
    "source": "Android Central",
    "source_home": "https://www.androidcentral.com/",
    "title": "AllTrails now charges Garmin users to export verified hiking routes",
@@ -1844,33 +1857,6 @@
     "sports_earphones"
    ],
    "excerpt": "Apple brings back its (RED) collection for 2026 as part of a continued effort to fight against AIDS."
-  },
-  {
-   "source": "Gizmochina",
-   "source_home": "https://www.gizmochina.com/",
-   "title": "Timex brings back its black Marlin Automatic Day-Date smartwatch in the US",
-   "link": "https://www.gizmochina.com/2026/12/01/timex-brings-back-its-black-marlin-automatic-day-date-smartwatch-in-the-us/",
-   "published": "2026-12-01T10:16:59Z",
-   "date": "2026-12-01",
-   "first_seen": "2026-12-01T10:20:44Z",
-   "topics": [
-    "watches"
-   ],
-   "excerpt": "The black Timex Marlin Automatic Day-Date is back on the company’s US website under a new reference number, TWH6Z9010. However, the specifications match the TW2U11700 model that launched in 2020, so it’s unclear whether Timex has made any changes to the watch. The new listing shows a price of $194.25, down from $259, although the […] The post Timex brings back its black Marlin Automatic Day-Date s"
-  },
-  {
-   "source": "Gadgets & Wearables",
-   "source_home": "https://gadgetsandwearables.com/",
-   "title": "Amazfit’s winter roadmap puts running accuracy and battery life in focus",
-   "link": "https://gadgetsandwearables.com/2026/12/01/amazfit-november-2026-software-roadmap/",
-   "published": "2026-12-01T10:12:47Z",
-   "date": "2026-12-01",
-   "first_seen": "2026-12-01T10:20:44Z",
-   "topics": [
-    "watches",
-    "other_wearables"
-   ],
-   "excerpt": "Zepp Health has refreshed its software roadmap with a focus on running pace accuracy, HYROX, strength training and better battery The post Amazfit’s winter roadmap puts running accuracy and battery life in focus appeared first on Gadgets & Wearables ."
   }
  ]
 }
