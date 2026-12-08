@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Notebookcheck",
+   "source_home": "https://www.notebookcheck.net/",
+   "title": "Nothing launches Ear (note) with a 16 feet AI recorder built into the case",
+   "link": "https://www.notebookcheck.net/Nothing-launches-Ear-note-with-a-16-feet-AI-recorder-built-into-the-case.1471989.0.html",
+   "published": "2026-12-08T17:16:00Z",
+   "date": "2026-12-08",
+   "first_seen": "2026-12-08T17:30:57Z",
+   "topics": [
+    "other_wearables"
+   ],
+   "excerpt": "Instead of selling a separate AI wearable, Nothing has hidden a standalone voice recorder inside the squared, machined aluminum case of its new Ear (note), complete with Walkman-inspired buttons and 53 hours of offline storage. Backed by the new Essential app and direct MCP links to ChatGPT, Claude, and Gemini, the $199 earbuds pair dual-driver LDAC audio with hands-free note-taking."
+  },
+  {
    "source": "Gadgets & Wearables",
    "source_home": "https://gadgetsandwearables.com/",
    "title": "Oura patent takes aim at the smart ring sizing problem",
@@ -25,6 +38,19 @@
     "sports_earphones"
    ],
    "excerpt": "From the latest AirPods Pro to the new Amazon Echo Time, many of our favorite Black Friday deals have returned just in time for the holidays. One of our favorites extends to the Apple Watch Series 12, which has fallen to an all-time low of $299 ($100 off) at both Amazon and Best Buy in […]"
+  },
+  {
+   "source": "Zwift Insider",
+   "source_home": "https://zwiftinsider.com/",
+   "title": "Zwift Update Version 1.127 (170035) Released",
+   "link": "https://zwiftinsider.com/update-1-127-170035/",
+   "published": "2026-12-08T16:30:00Z",
+   "date": "2026-12-08",
+   "first_seen": "2026-12-08T17:30:57Z",
+   "topics": [
+    "sports_software"
+   ],
+   "excerpt": "Read all about Zwift's latest game update..."
   },
   {
    "source": "Android Authority",
