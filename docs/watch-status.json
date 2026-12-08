@@ -19,9 +19,8 @@
  },
  "Gadgets & Wearables": {
   "ok": true,
-  "items": 10,
-  "kept": 10,
-  "last_ok": "2026-12-08T13:00Z"
+  "last_ok": "2026-12-08T13:00Z",
+  "error": "HTTPSConnectionPool(host='gadgetsandwearables.com', port=443): Read timed out. (read timeout=20)"
  },
  "Zwift Insider": {
   "ok": true,
