@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "source": "Garmin Rumors",
+   "source_home": "https://garminrumors.com/",
+   "title": "Suunto’s Q4 Update Adds a Race Planner, a Nightly HRV Curve and a Way to Import Your Garmin History",
+   "link": "https://garminrumors.com/suunto-q4-2026-update-race-planner-hrv/",
+   "published": "2026-12-08T12:33:22Z",
+   "date": "2026-12-08",
+   "first_seen": "2026-12-08T12:50:40Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Suunto has released its Q4 2026 software update, version 2.59.24. Most of what’s new lands on its three newest watches, the Race 2, Race 3S and Vertical 2. A new Race Planner also reaches older models, and a new import tool makes it easier to bring your activity history over from other brands, including Garmin. […]"
+  },
+  {
+   "source": "Garmin Rumors",
+   "source_home": "https://garminrumors.com/",
+   "title": "Garmin Patent Turns a Watch’s Metal Caseback Into a Satellite Antenna That Retunes for LTE",
+   "link": "https://garminrumors.com/garmin-patent-caseback-satellite-lte-antenna/",
+   "published": "2026-12-08T12:31:32Z",
+   "date": "2026-12-08",
+   "first_seen": "2026-12-08T12:50:40Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Garmin was granted a patent on December 1 for a watch that uses its metal caseback as an antenna for satellite messaging. A switch inside can retune that antenna so the watch works with the cellular and satellite bands used wherever you are. Garmin’s patent uses the bezel for GPS and the caseback for satellite […]"
+  },
+  {
    "source": "Garmin Newsroom",
    "source_home": "https://www.garmin.com/en-US/newsroom/",
    "title": "Garmin introduces GSB 20 high-power USB charger with up to 155W total power output",
