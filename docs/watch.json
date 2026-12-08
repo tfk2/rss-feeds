@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "TechRadar",
+   "source_home": "https://www.techradar.com/",
+   "title": "Google Fitbit Edge users are getting a bunch of new features for free",
+   "link": "https://www.techradar.com/health-fitness/fitness-trackers/google-fitbit-edge-users-are-getting-a-bunch-of-new-features-for-free-but-some-of-these-should-have-been-on-it-at-launch",
+   "published": "2026-12-08T21:30:00Z",
+   "date": "2026-12-08",
+   "first_seen": "2026-12-08T21:40:44Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Automatic Bedtime Mode and new tactile button functionalities are just a couple of the new features."
+  },
+  {
    "source": "Notebookcheck",
    "source_home": "https://www.notebookcheck.net/",
    "title": "Garmin releases new wearable update with Morning Report fix",
