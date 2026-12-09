@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Garmin Rumors",
+   "source_home": "https://garminrumors.com/",
+   "title": "Garmin’s New GSB 20 Aircraft Charger Puts Out Up to 155 W Over USB-C and Can Power a Starlink Mini",
+   "link": "https://garminrumors.com/garmin-gsb-20-aircraft-usb-c-charger-starlink-mini/",
+   "published": "2026-12-09T03:19:44Z",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-09T03:20:42Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Garmin announced the GSB 20 on Tuesday. It’s a compact dual USB-C charger that mounts in an aircraft’s instrument panel or an armrest and puts out up to 155 W in total. It’s a more powerful replacement for the GSB 15, and Garmin says it’s built for the devices pilots now carry, including laptops, iPads […]"
+  },
+  {
    "source": "TechRadar",
    "source_home": "https://www.techradar.com/",
    "title": "Google Fitbit Edge users are getting a bunch of new features for free",
