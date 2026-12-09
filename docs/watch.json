@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Notebookcheck",
+   "source_home": "https://www.notebookcheck.net/",
+   "title": "New Android 15 smartwatch with pop-up 5MP camera launched",
+   "link": "https://www.notebookcheck.net/New-Android-15-smartwatch-with-pop-up-5MP-camera-launched.1472639.0.html",
+   "published": "2026-12-09T07:48:00Z",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-09T08:00:56Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Rogbid's Model V is an Android 15 smartwatch powered by a MediaTek MT6769 octa-core chipset with 4GB of RAM and up to 64GB of storage. It pairs a 1.75-inch 466 x 466 AMOLED display with a pop-up 5MP camera and a SIM slot for standalone 4G."
+  },
+  {
    "source": "Tom's Guide",
    "source_home": "https://www.tomsguide.com/",
    "title": "Update: We asked TG readers 'What's your favorite Android smartwatch of 2026?' — and there's a clear winner",
