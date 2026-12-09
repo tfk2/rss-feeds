@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Tom's Guide",
+   "source_home": "https://www.tomsguide.com/",
+   "title": "Update: We asked TG readers 'What's your favorite Android smartwatch of 2026?' — and there's a clear winner",
+   "link": "https://www.tomsguide.com/wellness/smartwatches/update-we-asked-tg-readers-whats-your-favorite-android-smartwatch-of-2026-and-theres-a-clear-winner",
+   "published": "2026-12-09T07:00:00Z",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-09T07:10:39Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "4,752 TG readers responded to our poll, \"Which is your favorite Android smartwatch of 2026?\" And the winning margin is massive."
+  },
+  {
    "source": "Garmin Rumors",
    "source_home": "https://garminrumors.com/",
    "title": "Garmin’s New GSB 20 Aircraft Charger Puts Out Up to 155 W Over USB-C and Can Power a Starlink Mini",
