@@ -1,6 +1,21 @@
 {
  "stories": [
   {
+   "source": "Garmin Rumors",
+   "source_home": "https://garminrumors.com/",
+   "title": "Wahoo’s New My Readiness Score Reads Oura, Apple Watch and COROS Data",
+   "link": "https://garminrumors.com/wahoo-my-readiness-oura-apple-watch-coros-not-garmin/",
+   "published": "2026-12-09T12:28:48Z",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-09T12:30:59Z",
+   "topics": [
+    "watches",
+    "cycling_computers",
+    "other_wearables"
+   ],
+   "excerpt": "Wahoo’s My Readiness feature combines your Wahoo training history with overnight recovery data from a wearable to help you decide whether to push or back off. It launched in the Wahoo app in mid-November with the Oura Ring, and on November 17 Wahoo added COROS watches and Apple Health, which covers the Apple Watch and […]"
+  },
+  {
    "source": "TechRadar",
    "source_home": "https://www.techradar.com/",
    "title": "Smart ring maker RingConn has created a Lord Of The Rings-themed version of its Gen 3 ring",
