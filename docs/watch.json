@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Athletech News",
+   "source_home": "https://athletechnews.com/",
+   "title": "Strength Training, Racket Sports & Team Sports Surge Among Garmin Users",
+   "link": "https://athletechnews.com/strength-training-racket-sports-team-sports-surge-among-garmin-users/",
+   "published": "2026-12-09T19:00:00Z",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-09T19:01:06Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Garmin’s 2026 year-end report reveals another big year for strength training, while users are increasingly turning to recreational sports to stay active"
+  },
+  {
    "source": "DC Rainmaker",
    "source_home": "https://www.dcrainmaker.com/",
    "title": "Suunto Launches Site to Import Competitor Files",
