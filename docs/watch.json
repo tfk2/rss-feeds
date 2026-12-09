@@ -1,6 +1,20 @@
 {
  "stories": [
   {
+   "source": "Gadgets & Wearables",
+   "source_home": "https://gadgetsandwearables.com/",
+   "title": "Garmin’s Connect IQ store has a problem that goes beyond AI watch faces",
+   "link": "https://gadgetsandwearables.com/2026/12/09/garmin-connect-iq-store-search-sales-problems/",
+   "published": "2026-12-09T11:15:23Z",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-09T11:20:44Z",
+   "topics": [
+    "watches",
+    "other_wearables"
+   ],
+   "excerpt": "Finding a new watch face for your Garmin might be a little trickier than it should be these days. Developers The post Garmin’s Connect IQ store has a problem that goes beyond AI watch faces appeared first on Gadgets & Wearables ."
+  },
+  {
    "source": "Android Authority",
    "source_home": "https://www.androidauthority.com/",
    "title": "Google confirms Fitbit Edge and Air don’t support hourly movement reminders",
