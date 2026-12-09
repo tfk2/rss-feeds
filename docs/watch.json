@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "DC Rainmaker",
+   "source_home": "https://www.dcrainmaker.com/",
+   "title": "Suunto Launches Site to Import Competitor Files",
+   "link": "https://www.dcrainmaker.com/2026/12/suunto-launches-fit-file-import-tool.html",
+   "published": "2026-12-09T18:10:41Z",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-09T18:10:53Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "There’s no faster way to my data-driven heart than to announce you’ve launched a tool to import your competitors' files in. Over the past decade+, any time one of these things launches, I immediately open up a tab to see … Read More Here →"
+  },
+  {
    "source": "TechRadar",
    "source_home": "https://www.techradar.com/",
    "title": "Samsung launches a mega Christmas cashback offer — up to £200 off the Galaxy Z Fold 8, Galaxy Buds 4 Pro for £79, and more",
