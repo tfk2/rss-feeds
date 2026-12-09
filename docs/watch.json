@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "TechRadar",
+   "source_home": "https://www.techradar.com/",
+   "title": "Smart ring maker RingConn has created a Lord Of The Rings-themed version of its Gen 3 ring",
+   "link": "https://www.techradar.com/health-fitness/fitness-trackers/ever-wanted-to-count-the-steps-to-mordor-smart-ring-maker-ringconn-has-created-a-lord-of-the-rings-themed-version-of-its-gen-3-ring",
+   "published": "2026-12-09T12:04:37Z",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-09T12:10:44Z",
+   "topics": [
+    "other_wearables"
+   ],
+   "excerpt": "This limited edition One Ring — a laser-engraved RingConn Gen 3 smart ring — will come with an 'app skin' inspired by LOTR."
+  },
+  {
    "source": "Gadgets & Wearables",
    "source_home": "https://gadgetsandwearables.com/",
    "title": "Garmin users are hitting the gym more but sleeping worse at weekends",
