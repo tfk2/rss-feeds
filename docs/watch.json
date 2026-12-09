@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Android Authority",
+   "source_home": "https://www.androidauthority.com/",
+   "title": "Google confirms Fitbit Edge and Air don’t support hourly movement reminders",
+   "link": "https://www.androidauthority.com/fitbit-edge-air-hourly-movement-reminders-3744507/",
+   "published": "2026-12-09T10:37:53Z",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-09T10:50:41Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Google is open to feedback but isn't committing to bringing the feature to either tracker."
+  },
+  {
    "source": "Gadgets & Wearables",
    "source_home": "https://gadgetsandwearables.com/",
    "title": "The watches worn by the 5 fastest marathon runners of 2026",
