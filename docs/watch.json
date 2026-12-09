@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Garmin Rumors",
+   "source_home": "https://garminrumors.com/",
+   "title": "Strava Is Now Valued at $3.2 Billion and Still Says It’s on a Path to Going Public",
+   "link": "https://garminrumors.com/strava-3-2-billion-valuation-250-million-users/",
+   "published": "2026-12-09T11:24:07Z",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-09T11:30:55Z",
+   "topics": [
+    "sports_software"
+   ],
+   "excerpt": "Strava said on December 2 that its valuation has risen to $3.2 billion and that it now has more than 250 million registered users in over 185 countries. The new valuation comes from an employee tender, a sale of shares held by Strava employees to investors, rather than a round of new funding. Strava is […]"
+  },
+  {
    "source": "Gadgets & Wearables",
    "source_home": "https://gadgetsandwearables.com/",
    "title": "Garmin’s Connect IQ store has a problem that goes beyond AI watch faces",
