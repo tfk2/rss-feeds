@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Android Authority",
+   "source_home": "https://www.androidauthority.com/",
+   "title": "Google Messages adds Instinct as another AI assistant you can text in the US",
+   "link": "https://www.androidauthority.com/google-messages-adds-instinct-ai-assistant-3745107/",
+   "published": "2026-12-10T12:46:40Z",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-10T13:01:32Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Powered by RCS for Business, the personal AI agent requires no separate app downloads, with a global rollout planned next."
+  },
+  {
    "source": "Gizmochina",
    "source_home": "https://www.gizmochina.com/",
    "title": "Huawei Watch Air goes global with a 6.9mm Body, joined by New Earbuds",
