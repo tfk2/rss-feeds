@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "9to5Google",
+   "source_home": "https://9to5google.com/",
+   "title": "Fitbit Air gets December 2026 update with better stats & more workouts, including pickleball",
+   "link": "https://9to5google.com/2026/12/10/fitbit-air-december-2026-update-workouts-pickleball/",
+   "published": "2026-12-10T19:55:00Z",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-10T20:01:14Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Google is rolling out a new Fitbit Air update that adds a dozen new workout types – including pickleball – as well as improving overall stat accuracy. more…"
+  },
+  {
    "source": "Zwift Insider",
    "source_home": "https://zwiftinsider.com/",
    "title": "Top 5 Zwift Videos: Drafting Mechanics, Trainer Difficulties, and a Race Prank",
@@ -1730,20 +1743,6 @@
     "watches"
    ],
    "excerpt": "Meta’s Tamagotchi-like device packs a powerful personal assistant inside, two cameras, a fingerprint sensor, a display, and even Verizon connectivity. more…"
-  },
-  {
-   "source": "Notebookcheck",
-   "source_home": "https://www.notebookcheck.net/",
-   "title": "Coros Apex 4 flagship smartwatch becomes wearable gadget with official carabiner",
-   "link": "https://www.notebookcheck.net/Coros-Apex-4-flagship-smartwatch-becomes-wearable-gadget-with-official-carabiner.1467211.0.html",
-   "published": "2026-12-03T19:56:00Z",
-   "date": "2026-12-03",
-   "first_seen": "2026-12-03T20:01:10Z",
-   "topics": [
-    "watches",
-    "other_wearables"
-   ],
-   "excerpt": "The Coros Apex 4 is no longer just a smartwatch, but also a wearable gadget that can be attached to gear with a carabiner and a retractable cord. This means the Coros Apex 4 can also be carried during sports where a wristwatch might get in the way."
   }
  ]
 }
