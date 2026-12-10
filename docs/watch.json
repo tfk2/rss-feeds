@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Zwift Insider",
+   "source_home": "https://zwiftinsider.com/",
+   "title": "Top 5 Zwift Videos: Drafting Mechanics, Trainer Difficulties, and a Race Prank",
+   "link": "https://zwiftinsider.com/top-videos-309/",
+   "published": "2026-12-10T19:00:00Z",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-10T19:50:44Z",
+   "topics": [
+    "sports_software"
+   ],
+   "excerpt": "See our favorite Zwifty vids for the week!"
+  },
+  {
    "source": "Wearable Fans",
    "source_home": "https://www.wearablefans.com/",
    "title": "Exclusive: Polar H12 Release Date, Specs, and Price Revealed Ahead of CES 2027",
@@ -1731,19 +1744,6 @@
     "other_wearables"
    ],
    "excerpt": "The Coros Apex 4 is no longer just a smartwatch, but also a wearable gadget that can be attached to gear with a carabiner and a retractable cord. This means the Coros Apex 4 can also be carried during sports where a wristwatch might get in the way."
-  },
-  {
-   "source": "Garmin Rumors",
-   "source_home": "https://garminrumors.com/",
-   "title": "Garmin Releases Fenix 9 Series Beta Version 8.22",
-   "link": "https://garminrumors.com/garmin-releases-fenix-9-series-beta-version-8-22/",
-   "published": "2026-12-03T19:41:55Z",
-   "date": "2026-12-03",
-   "first_seen": "2026-12-03T20:01:10Z",
-   "topics": [
-    "watches"
-   ],
-   "excerpt": "Garmin has released beta version 8.22 for the Fenix 9 Series. See the full changelog and how to install it."
   }
  ]
 }
