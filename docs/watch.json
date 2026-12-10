@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Engadget",
+   "source_home": "https://www.engadget.com/",
+   "title": "Meta is banning a Muse rival from WhatsApp in the US and most other countries, founder says",
+   "link": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/",
+   "published": "2026-12-10T22:50:58Z",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-10T23:10:41Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "The company says it doesn't allow \"general purpose AI assistants\" like Instinct to use its platform."
+  },
+  {
    "source": "Android Central",
    "source_home": "https://www.androidcentral.com/",
    "title": "Fitbit Air gets better at counting steps, calories, and your favorite sports",
