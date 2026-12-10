@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Garmin Rumors",
+   "source_home": "https://garminrumors.com/",
+   "title": "Suunto Opens a Site That Imports Your Garmin Workouts, but Garmin’s Zipped Files Need One Extra Step",
+   "link": "https://garminrumors.com/suunto-fit-import-site-garmin-workouts/",
+   "published": "2026-12-10T21:26:42Z",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-10T21:30:59Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Suunto has launched a free website that imports workout files from other brands straight into your Suunto account, including your Garmin history. DC Rainmaker tried it out with his own Garmin files the day it went up, and it worked well once he got past one quirk in how Garmin hands you your data. Suunto’s […]"
+  },
+  {
    "source": "Gadgets & Wearables",
    "source_home": "https://gadgetsandwearables.com/",
    "title": "Fitbit Air December update tackles step and calorie tracking accuracy",
