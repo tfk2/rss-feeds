@@ -1,6 +1,20 @@
 {
  "stories": [
   {
+   "source": "Gadgets & Wearables",
+   "source_home": "https://gadgetsandwearables.com/",
+   "title": "Fitbit Air December update tackles step and calorie tracking accuracy",
+   "link": "https://gadgetsandwearables.com/2026/12/10/fitbit-air-december-update-tracking-accuracy/",
+   "published": "2026-12-10T21:13:18Z",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-10T21:20:50Z",
+   "topics": [
+    "watches",
+    "other_wearables"
+   ],
+   "excerpt": "Google is rolling out an update for Fitbit Air that promises more accurate step counts and workout calorie estimates. The The post Fitbit Air December update tackles step and calorie tracking accuracy appeared first on Gadgets & Wearables ."
+  },
+  {
    "source": "9to5Mac Apple Watch",
    "source_home": "https://9to5mac.com/",
    "title": "Apple Watch keeps getting smarter as Grok Bot arrives",
