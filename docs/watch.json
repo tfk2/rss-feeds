@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Tom's Guide",
+   "source_home": "https://www.tomsguide.com/",
+   "title": "‘You collected 6 legendary cards!’ — what’s new with Strava’s personalized Year in Sport stats for 2026?",
+   "link": "https://www.tomsguide.com/wellness/fitness/you-collected-6-legendary-cards-whats-new-with-stravas-personalized-year-in-sport-stats-for-2026",
+   "published": "2026-12-10T10:00:00Z",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-10T10:10:42Z",
+   "topics": [
+    "sports_software"
+   ],
+   "excerpt": "Strava’s personalized Year in Sport stats are rolling out now, and they include new features like collectable cards and a fitness persona."
+  },
+  {
    "source": "Notebookcheck",
    "source_home": "https://www.notebookcheck.net/",
    "title": "ThinkNode M8: $53 E-Ink smartwatch brings Meshtastic and long-range LoRa to your wrist",
