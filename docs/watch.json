@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Notebookcheck",
+   "source_home": "https://www.notebookcheck.net/",
+   "title": "ThinkNode M8: $53 E-Ink smartwatch brings Meshtastic and long-range LoRa to your wrist",
+   "link": "https://www.notebookcheck.net/ThinkNode-M8-53-E-Ink-smartwatch-brings-Meshtastic-and-long-range-LoRa-to-your-wrist.1473850.0.html",
+   "published": "2026-12-10T06:58:00Z",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-10T07:01:06Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "A new and relatively affordable smartwatch offers the ability to communicate over relatively long distances without a cellular modem. As a result, the ThinkNode M8 could offer genuine added value on hikes and comes equipped with an E-Ink display."
+  },
+  {
    "source": "Garmin Rumors",
    "source_home": "https://garminrumors.com/",
    "title": "Des Fit Shows Garmin’s New ComfortFit Band Style That Quietly Arrived With the Approach S72",
@@ -1776,19 +1789,6 @@
     "watches"
    ],
    "excerpt": "Amazfit smartwatches appear to be gaining ground, according to data from a popular training platform. Amazfit has now announced a major expansion of its ecosystem, giving users more options and making third-party services easier to use."
-  },
-  {
-   "source": "Gadgets & Wearables",
-   "source_home": "https://gadgetsandwearables.com/",
-   "title": "Kospet Tank T5 fixes some of the things I missed on the Tank T4",
-   "link": "https://gadgetsandwearables.com/2026/12/03/kospet-tank-t5-vs-tank-t4/",
-   "published": "2026-12-03T06:56:33Z",
-   "date": "2026-12-03",
-   "first_seen": "2026-12-03T07:01:10Z",
-   "topics": [
-    "other_wearables"
-   ],
-   "excerpt": "I reviewed the Kospet Tank T4 about a year ago, and now its successor is here with a brighter screen, The post Kospet Tank T5 fixes some of the things I missed on the Tank T4 appeared first on Gadgets & Wearables ."
   }
  ]
 }
