@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Notebookcheck",
+   "source_home": "https://www.notebookcheck.net/",
+   "title": "Fitbit Air gets three upgrades and 12 new workouts in December update",
+   "link": "https://www.notebookcheck.net/Fitbit-Air-gets-three-upgrades-and-12-new-workouts-in-December-update.1474339.0.html",
+   "published": "2026-12-10T20:24:00Z",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-10T20:31:07Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Google’s affordable screenless health and fitness tracker is receiving one of its biggest updates yet. After the December patch, Fitbit Air can not only track twelve new sports but also monitor heart rate while swimming and provide more reliable statistics."
+  },
+  {
    "source": "9to5Google",
    "source_home": "https://9to5google.com/",
    "title": "Fitbit Air gets December 2026 update with better stats & more workouts, including pickleball",
