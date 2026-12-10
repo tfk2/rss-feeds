@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "source": "Gizmochina",
+   "source_home": "https://www.gizmochina.com/",
+   "title": "Xiaomi Watch 6 debuts with titanium build, 3,000-nit AMOLED display, ECG, eSIM & 1200mAh battery",
+   "link": "https://www.gizmochina.com/2026/12/10/xiaomi-watch-6-launched-specs-price/",
+   "published": "2026-12-10T16:21:26Z",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-10T16:31:01Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Xiaomi has announced the Watch 6, its newest flagship smartwatch. It starts at 2,499 yuan ($374) for the standard Bluetooth model and 2,799 yuan ($419) for the eSIM version. The device is built with durable materials, offers extended battery life, and introduces a muscle-sensing gesture control system. Xiaomi Watch 6 Specifications The Watch 6 has […] The post Xiaomi Watch 6 debuts with titanium b"
+  },
+  {
+   "source": "Android Authority",
+   "source_home": "https://www.androidauthority.com/",
+   "title": "Fitbit Versa 4 is 40% off, matching its lowest price ever",
+   "link": "https://www.androidauthority.com/fitbit-versa-4-smartwatch-deal-3745214/",
+   "published": "2026-12-10T16:18:14Z",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-10T16:31:01Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Save $80 on the Fitbit Versa 4 on Amazon, a GPS smartwatch with six-day battery life."
+  },
+  {
    "source": "9to5Mac Apple Watch",
    "source_home": "https://9to5mac.com/",
    "title": "Apple Watch sleep tracking keeps getting better with these features",
