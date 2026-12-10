@@ -14,7 +14,7 @@
  "Garmin Rumors": {
   "ok": true,
   "items": 30,
-  "kept": 15,
+  "kept": 14,
   "last_ok": "2026-12-10T18:00Z"
  },
  "Gadgets & Wearables": {
@@ -73,9 +73,8 @@
  },
  "Samsung Newsroom": {
   "ok": true,
-  "items": 50,
-  "kept": 0,
-  "last_ok": "2026-12-10T18:00Z"
+  "last_ok": "2026-12-10T18:00Z",
+  "error": "403 Client Error: Forbidden for url: https://news.samsung.com/global/feed"
  },
  "Zwift press releases": {
   "ok": true,
