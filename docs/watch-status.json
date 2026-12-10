@@ -116,7 +116,7 @@
  "road.cc": {
   "ok": true,
   "last_ok": "2026-12-10T07:00Z",
-  "error": "HTTPSConnectionPool(host='road.cc', port=443): Read timed out. (read timeout=20)"
+  "error": "503 Server Error: Backend fetch failed for url: https://road.cc/feed"
  },
  "Cycling Weekly": {
   "ok": true,
