@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Android Authority",
+   "source_home": "https://www.androidauthority.com/",
+   "title": "Your Fitbit Air is getting tracking for 12 more sports, including football, soccer, and cricket",
+   "link": "https://www.androidauthority.com/fitbit-air-update-12-new-sports-better-accuracy-3745411/",
+   "published": "2026-12-10T21:36:37Z",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-10T21:41:08Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Swimmers are also getting heart rate tracking, and your everyday fitness stats should be more accurate."
+  },
+  {
    "source": "Garmin Rumors",
    "source_home": "https://garminrumors.com/",
    "title": "Suunto Opens a Site That Imports Your Garmin Workouts, but Garmin’s Zipped Files Need One Extra Step",
