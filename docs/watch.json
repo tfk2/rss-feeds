@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Tom's Guide",
+   "source_home": "https://www.tomsguide.com/",
+   "title": "I listen to podcasts during runs, and this third-party Garmin app makes it effortless",
+   "link": "https://www.tomsguide.com/wellness/smartwatches/i-listen-to-podcasts-during-runs-and-this-third-party-garmin-app-makes-it-effortless",
+   "published": "2026-12-11T07:30:00Z",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-11T07:30:58Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "If you listen to podcasts on the run and want to leave your phone behind, Podl is a great app for Garmin users."
+  },
+  {
    "source": "Android Authority",
    "source_home": "https://www.androidauthority.com/",
    "title": "Strava’s 2026 Year in Sport turns your workouts into head-to-head contests and collectible cards",
