@@ -38,7 +38,7 @@
  "Wearable Fans": {
   "ok": true,
   "items": 10,
-  "kept": 5,
+  "kept": 6,
   "last_ok": "2026-12-11T23:00Z"
  },
  "SammyGuru": {
@@ -170,7 +170,7 @@
  "The Verge": {
   "ok": true,
   "items": 10,
-  "kept": 1,
+  "kept": 0,
   "last_ok": "2026-12-11T23:00Z"
  },
  "Engadget": {
