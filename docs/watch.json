@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "The Verge",
+   "source_home": "https://www.theverge.com/",
+   "title": "Repairing Snap’s Specs AR glasses won’t be easy, iFixit’s teardown finds",
+   "link": "https://www.theverge.com/tech/1054866/snap-specs-ar-glasses-ifixit-teardown-difficult-glue",
+   "published": "2026-12-11T18:02:18Z",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-11T18:10:42Z",
+   "topics": [
+    "other_wearables"
+   ],
+   "excerpt": "Preorders for Snap's Specs AR smart glasses opened earlier this month, and if you're planning to drop $2,195 on the wearable you'll want to do everything in your power to avoid breaking them. As iFixit discovered in its latest gadget teardown, Snap succeeded in stuffing an entire computer platform into a pair of glasses, but […]"
+  },
+  {
    "source": "9to5Mac Apple Watch",
    "source_home": "https://9to5mac.com/",
    "title": "iOS 27.3 gives you a new reason to try Apple Fitness+",
