@@ -1,6 +1,71 @@
 {
  "stories": [
   {
+   "source": "Garmin Rumors",
+   "source_home": "https://garminrumors.com/",
+   "title": "Garmin Releases Forerunner 170 Series Beta Version 19.28",
+   "link": "https://garminrumors.com/garmin-releases-forerunner-170-series-beta-version-19-28/",
+   "published": "2026-12-11T21:29:17Z",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-11T21:31:00Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Garmin has released beta version 19.28 for the Forerunner 170 Series. See the full changelog and how to install it."
+  },
+  {
+   "source": "Garmin Rumors",
+   "source_home": "https://garminrumors.com/",
+   "title": "Garmin Releases Forerunner 970 Beta Version 19.27",
+   "link": "https://garminrumors.com/garmin-releases-forerunner-970-beta-version-19-27/",
+   "published": "2026-12-11T21:25:14Z",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-11T21:31:00Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Garmin has released beta version 19.27 for the Forerunner 970. See the full changelog and how to install it."
+  },
+  {
+   "source": "Garmin Rumors",
+   "source_home": "https://garminrumors.com/",
+   "title": "Garmin Releases Vivoactive 6 Beta Version 19.28",
+   "link": "https://garminrumors.com/garmin-releases-vivoactive-6-beta-version-19-28/",
+   "published": "2026-12-11T21:24:23Z",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-11T21:31:00Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Garmin has released beta version 19.28 for the Vivoactive 6. See the full changelog and how to install it."
+  },
+  {
+   "source": "Garmin Rumors",
+   "source_home": "https://garminrumors.com/",
+   "title": "Garmin Releases Venu X1 Beta Version 19.28",
+   "link": "https://garminrumors.com/garmin-releases-venu-x1-beta-version-19-28/",
+   "published": "2026-12-11T21:22:01Z",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-11T21:31:00Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Garmin has released beta version 19.28 for the Venu X1. See the full changelog and how to install it."
+  },
+  {
+   "source": "Garmin Rumors",
+   "source_home": "https://garminrumors.com/",
+   "title": "Garmin Releases Venu 4 Beta Version 19.27",
+   "link": "https://garminrumors.com/garmin-releases-venu-4-beta-version-19-27/",
+   "published": "2026-12-11T21:18:59Z",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-11T21:31:00Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Garmin has released beta version 19.27 for the Venu 4. See the full changelog and how to install it."
+  },
+  {
    "source": "Pocket-lint",
    "source_home": "https://www.pocket-lint.com/",
    "title": "This fitness tracker dares you to keep your phone in your pocket",
