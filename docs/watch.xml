@@ -5,6 +5,30 @@
 <description>Competitor stories on watches, bike computers, sports earphones, wearables and sports software</description>
 <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
 <item>
+<title>9to5Mac Apple Watch: Huawei’s take on an Apple Watch Air looks great until you see the whole thing</title>
+<link>https://9to5mac.com/2026/12/11/apple-watch-air-huawei/</link>
+<guid isPermaLink="true">https://9to5mac.com/2026/12/11/apple-watch-air-huawei/</guid>
+<description>Impressive. Huawei seems to have gotten around to copying an Apple product that Apple itself hasn’t actually made yet. Should it? more…</description>
+<category></category>
+<pubDate>Fri, 11 Dec 2026 21:41:50 +0000</pubDate>
+</item>
+<item>
+<title>Garmin Rumors: Garmin Releases Forerunner 570 Series Beta Version 19.28</title>
+<link>https://garminrumors.com/garmin-releases-forerunner-570-series-beta-version-19-28/</link>
+<guid isPermaLink="true">https://garminrumors.com/garmin-releases-forerunner-570-series-beta-version-19-28/</guid>
+<description>Garmin has released beta version 19.28 for the Forerunner 570 Series. See the full changelog and how to install it.</description>
+<category>watches</category>
+<pubDate>Fri, 11 Dec 2026 21:33:53 +0000</pubDate>
+</item>
+<item>
+<title>Garmin Rumors: Garmin Releases Forerunner 70 Beta Version 19.28</title>
+<link>https://garminrumors.com/garmin-releases-forerunner-70-beta-version-19-28/</link>
+<guid isPermaLink="true">https://garminrumors.com/garmin-releases-forerunner-70-beta-version-19-28/</guid>
+<description>Garmin has released beta version 19.28 for the Forerunner 70. See the full changelog and how to install it.</description>
+<category>watches</category>
+<pubDate>Fri, 11 Dec 2026 21:31:52 +0000</pubDate>
+</item>
+<item>
 <title>Garmin Rumors: Garmin Releases Forerunner 170 Series Beta Version 19.28</title>
 <link>https://garminrumors.com/garmin-releases-forerunner-170-series-beta-version-19-28/</link>
 <guid isPermaLink="true">https://garminrumors.com/garmin-releases-forerunner-170-series-beta-version-19-28/</guid>
@@ -779,29 +803,5 @@
 <description>Google has started rolling out a Fitbit Edge update that lets runners change intervals mid-session and adds a dedicated open-water The post Fitbit Edge gets live intervals and open-water swimming in its first big update appeared first on Gadgets &amp; Wearables .</description>
 <category>watches, other_wearables</category>
 <pubDate>Tue, 08 Dec 2026 10:49:07 +0000</pubDate>
-</item>
-<item>
-<title>Notebookcheck: Apple's iPod nano gets an experimental watchOS port</title>
-<link>https://www.notebookcheck.net/Apple-s-iPod-nano-gets-an-experimental-watchOS-port.1471614.0.html</link>
-<guid isPermaLink="true">https://www.notebookcheck.net/Apple-s-iPod-nano-gets-an-experimental-watchOS-port.1471614.0.html</guid>
-<description>While the original Apple Watch had 512 MB of RAM, a developer has managed to get watchOS 2.1 running with just 62 MB. The project uses an emulator of the seventh-generation iPod nano and supports local music playback.</description>
-<category>watches</category>
-<pubDate>Tue, 08 Dec 2026 10:11:00 +0000</pubDate>
-</item>
-<item>
-<title>road.cc: Cyclist almost wiped out by bus driver in cycle lane – but council insists studs still “provide safe segregation” after £21,000 spent ripping out bollards; Dutch compulsory helmet call; Strava swerves social media ban; Wout’s comic + more on the live blog</title>
-<link>https://road.cc/news/cycling-live-blog-8-december-2026</link>
-<guid isPermaLink="true">https://road.cc/news/cycling-live-blog-8-december-2026</guid>
-<description>Five more sleeps until the Glasgow World Cup… But until then, Ryan’s here to keep you occupied with all the latest cycling news and views on the Tuesday live blog</description>
-<category>sports_software</category>
-<pubDate>Tue, 08 Dec 2026 10:10:57 +0000</pubDate>
-</item>
-<item>
-<title>Android Central: "This is unacceptable": AllTrails now charges Garmin users to export verified hiking routes</title>
-<link>https://www.androidcentral.com/wearables/garmin/alltrails-now-charges-garmin-users-to-export-verified-hiking-routes</link>
-<guid isPermaLink="true">https://www.androidcentral.com/wearables/garmin/alltrails-now-charges-garmin-users-to-export-verified-hiking-routes</guid>
-<description>AllTrails is making free GPX downloads a paid perk, closing a convenient workaround for Garmin owners who prefer navigating with their watches.</description>
-<category>watches</category>
-<pubDate>Mon, 07 Dec 2026 23:56:27 +0000</pubDate>
 </item>
 </channel></rss>
