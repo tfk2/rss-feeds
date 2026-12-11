@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "TechRadar",
+   "source_home": "https://www.techradar.com/",
+   "title": "Fitbit Airs are getting an update to improve accuracy and add more workouts",
+   "link": "https://www.techradar.com/health-fitness/fitness-trackers/fitbit-air-owners-are-getting-a-big-free-december-update-google-says-it-boosts-accuracy-and-adds-12-new-workouts-including-pickleball",
+   "published": "2026-12-11T12:21:01Z",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-11T12:31:04Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "There are some useful upgrades heading to Fitbit Air devices over the next few weeks, and we've got the details."
+  },
+  {
    "source": "MacRumors",
    "source_home": "https://www.macrumors.com/",
    "title": "AI Assistant Instinct to Expand Beyond iMessage With Own App",
