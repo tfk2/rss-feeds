@@ -1,6 +1,30 @@
 {
  "stories": [
   {
+   "source": "9to5Mac Apple Watch",
+   "source_home": "https://9to5mac.com/",
+   "title": "iOS 27.3 gives you a new reason to try Apple Fitness+",
+   "link": "https://9to5mac.com/2026/12/11/apple-fitness-plus-gym-strength-ios-27-3/",
+   "published": "2026-12-11T17:23:30Z",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-11T17:30:59Z",
+   "topics": [],
+   "excerpt": "Apple Fitness+ is about to get a big strength training upgrade. With iOS 27.3, the service is adding Gym Strength, a new feature that creates a lifting plan around your goals, schedule, and available equipment. Apple released the iOS 27.3 release candidate this week , and the update is coming to everyone this month . Here’s what Fitness+ subscribers have to look forward to. more…"
+  },
+  {
+   "source": "Notebookcheck",
+   "source_home": "https://www.notebookcheck.net/",
+   "title": "New iPhone 18 Pro-inspired affordable smartphone debuts with 90 Hz display and 2 TB expandable storage",
+   "link": "https://www.notebookcheck.net/New-iPhone-18-Pro-inspired-affordable-smartphone-debuts-with-90-Hz-display-and-2-TB-expandable-storage.1475180.0.html",
+   "published": "2026-12-11T17:17:00Z",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-11T17:30:59Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Itel has unveiled the A300x, an entry-level smartphone with a 90 Hz display and an 8 MP rear camera. Available in ice blue, polar black, and wine red colorways, it features the Unisoc S561 chipset, up to 6 GB of RAM, and a 5,000 mAh battery with support for 15 W wired charging via USB Type-C."
+  },
+  {
    "source": "Notebookcheck",
    "source_home": "https://www.notebookcheck.net/",
    "title": "New Amazfit Helio wearable rears its head after recent Helio Strap 2 rumours",
