@@ -1,6 +1,20 @@
 {
  "stories": [
   {
+   "source": "Garmin Rumors",
+   "source_home": "https://garminrumors.com/",
+   "title": "Polar Files a New Chest Strap Heart Rate Sensor With the FCC, and Amazfit Files a New Smart Band",
+   "link": "https://garminrumors.com/polar-chest-strap-amazfit-smart-band-fcc-filings/",
+   "published": "2026-12-11T14:00:00Z",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-11T14:01:10Z",
+   "topics": [
+    "watches",
+    "other_wearables"
+   ],
+   "excerpt": "Two Garmin rivals have new wearables at the FCC this week. Polar filed a new “electrical heart rate sensor,” which is how Polar describes a chest strap, and Amazfit’s maker filed a new smart band. Polar’s new FCC filing. Screenshot: fccid.io. Polar’s New Chest Strap The Polar filing, FCC ID INW6M, was granted on December […]"
+  },
+  {
    "source": "Notebookcheck",
    "source_home": "https://www.notebookcheck.net/",
    "title": "New Garmin Express update fixes high rate of crashes, but Windows 11 26H2 issues remain",
