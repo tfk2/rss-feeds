@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Engadget",
+   "source_home": "https://www.engadget.com/",
+   "title": "Google brings 12 more workouts and swim heart rate tracking to the Fitbit Air",
+   "link": "https://www.engadget.com/2343394/google-brings-12-more-workouts-and-swim-heart-rate-tracking-to-the-fitbit-air/",
+   "published": "2026-12-11T15:49:41Z",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-11T16:10:41Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "The latest update enables more consistent step counting, Google said."
+  },
+  {
    "source": "Android Central",
    "source_home": "https://www.androidcentral.com/",
    "title": "Huawei just released its 'thinnest smartwatch yet' — here are 3 features that make it a serious Apple Watch and Galaxy Watch rival",
@@ -1884,32 +1897,6 @@
     "sports_software"
    ],
    "excerpt": "Following a campaign with Peloton, the pop star is furthering her engagement in fitness in a new partnership showcasing her workout routine with ViPR"
-  },
-  {
-   "source": "Gizmochina",
-   "source_home": "https://www.gizmochina.com/",
-   "title": "Huawei’s thinnest smartwatch is an instant hit: Sells over 30,000 units in a day",
-   "link": "https://www.gizmochina.com/2026/12/04/huawei-watch-air-on-sale-china-30000-units-day/",
-   "published": "2026-12-04T16:09:29Z",
-   "date": "2026-12-04",
-   "first_seen": "2026-12-04T16:10:41Z",
-   "topics": [
-    "watches"
-   ],
-   "excerpt": "Huawei’s latest smartwatch seems to have found an audience almost as quickly as it hit the shelves. The Watch Air, which Huawei introduced last month as its thinnest smartwatch yet, went on sale in China today and reportedly crossed 30,000 sales within its first 12 hours. A Chinese source says this is the strongest first-day […] The post Huawei’s thinnest smartwatch is an instant hit: Sells over 3"
-  },
-  {
-   "source": "Tom's Guide",
-   "source_home": "https://www.tomsguide.com/",
-   "title": "I've been testing the Amazfit Balance 3 smartwatch for workouts, sleep tracking and health monitoring over the last month — here's what I really think",
-   "link": "https://www.tomsguide.com/wellness/smartwatches/amazfit-balance-3-review",
-   "published": "2026-12-04T16:06:25Z",
-   "date": "2026-12-04",
-   "first_seen": "2026-12-04T16:10:41Z",
-   "topics": [
-    "watches"
-   ],
-   "excerpt": "The Amazfit Balance 3 is one of the best smartwatches out there, but it’s a little too big for my wrist."
   }
  ]
 }
