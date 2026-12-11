@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "MacRumors",
+   "source_home": "https://www.macrumors.com/",
+   "title": "AI Assistant Instinct to Expand Beyond iMessage With Own App",
+   "link": "https://www.macrumors.com/2026/12/11/ai-assistant-instinct-expand-imessage-own-app/",
+   "published": "2026-12-11T10:18:05Z",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-11T10:20:43Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Instinct , the up-and-coming AI assistant that communicates with users through Apple's iMessage service, is expanding by offering its own standalone app and broadening its agentic capabilities, reports Bloomberg . Going forward, Instinct users will be able to chat with the assistant via Telegram and Signal in addition to iMessage. These options now appear in Instinct's settings, but there's no wor"
+  },
+  {
    "source": "Tom's Guide",
    "source_home": "https://www.tomsguide.com/",
    "title": "I listen to podcasts during runs, and this third-party Garmin app makes it effortless",

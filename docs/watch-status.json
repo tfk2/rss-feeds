@@ -7,9 +7,8 @@
  },
  "DC Rainmaker": {
   "ok": true,
-  "items": 8,
-  "kept": 1,
-  "last_ok": "2026-12-11T10:00Z"
+  "last_ok": "2026-12-11T10:00Z",
+  "error": "HTTPSConnectionPool(host='www.dcrainmaker.com', port=443): Read timed out. (read timeout=20)"
  },
  "Garmin Rumors": {
   "ok": true,
@@ -92,7 +91,7 @@
  "MacRumors": {
   "ok": true,
   "items": 20,
-  "kept": 0,
+  "kept": 1,
   "last_ok": "2026-12-11T10:00Z"
  },
  "9to5Mac Apple Watch": {
