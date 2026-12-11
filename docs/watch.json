@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Android Authority",
+   "source_home": "https://www.androidauthority.com/",
+   "title": "Strava’s 2026 Year in Sport turns your workouts into head-to-head contests and collectible cards",
+   "link": "https://www.androidauthority.com/strava-year-in-sport-2026-3745454/",
+   "published": "2026-12-11T06:56:18Z",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-11T07:01:35Z",
+   "topics": [
+    "sports_software"
+   ],
+   "excerpt": "Turning your running habits into bragging rights."
+  },
+  {
    "source": "Garmin Rumors",
    "source_home": "https://garminrumors.com/",
    "title": "Garmin Express 8.0 Moves to .NET 10, but Some Windows 11 PCs Can’t Open It",
