@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Pocket-lint",
+   "source_home": "https://www.pocket-lint.com/",
+   "title": "This fitness tracker dares you to keep your phone in your pocket",
+   "link": "https://www.pocket-lint.com/google-fitbit-edge-review/",
+   "published": "2026-12-11T19:27:54Z",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-11T19:30:56Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "The Google Fitbit Edge is a fitness-forward tracker that does everything you need it to plus a little extra."
+  },
+  {
    "source": "The Verge",
    "source_home": "https://www.theverge.com/",
    "title": "Repairing Snap’s Specs AR glasses won’t be easy, iFixit’s teardown finds",

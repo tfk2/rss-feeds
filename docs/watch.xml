@@ -5,6 +5,14 @@
 <description>Competitor stories on watches, bike computers, sports earphones, wearables and sports software</description>
 <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
 <item>
+<title>Pocket-lint: This fitness tracker dares you to keep your phone in your pocket</title>
+<link>https://www.pocket-lint.com/google-fitbit-edge-review/</link>
+<guid isPermaLink="true">https://www.pocket-lint.com/google-fitbit-edge-review/</guid>
+<description>The Google Fitbit Edge is a fitness-forward tracker that does everything you need it to plus a little extra.</description>
+<category>watches</category>
+<pubDate>Fri, 11 Dec 2026 19:27:54 +0000</pubDate>
+</item>
+<item>
 <title>The Verge: Repairing Snap’s Specs AR glasses won’t be easy, iFixit’s teardown finds</title>
 <link>https://www.theverge.com/tech/1054866/snap-specs-ar-glasses-ifixit-teardown-difficult-glue</link>
 <guid isPermaLink="true">https://www.theverge.com/tech/1054866/snap-specs-ar-glasses-ifixit-teardown-difficult-glue</guid>
@@ -795,13 +803,5 @@
 <description>404 Media reports that the New Hampshire Department of Justice is reviewing the Apple Watch’s new always-listening AI features and has contacted Apple about their potential implications under state law. Here are the details. more…</description>
 <category></category>
 <pubDate>Mon, 07 Dec 2026 22:01:50 +0000</pubDate>
-</item>
-<item>
-<title>MacRumors: watchOS Can Now Run on the iPod Nano</title>
-<link>https://www.macrumors.com/2026/12/07/watchos-ipod-nano/</link>
-<guid isPermaLink="true">https://www.macrumors.com/2026/12/07/watchos-ipod-nano/</guid>
-<description>Porting operating systems to the iPod nano is a popular developer activity right now, and watchOS is the latest OS to run on Apple's tiny touchscreen iPod. Aaron Lau today shared his project bringing an early version of watchOS to the 7th-generation iPod nano. The GitHub project is designed to support watchOS 1.0, 2.1, and 3.0 to the iPod nano. No iPhone or companion app is required. The project s</description>
-<category>watches</category>
-<pubDate>Mon, 07 Dec 2026 21:35:48 +0000</pubDate>
 </item>
 </channel></rss>
