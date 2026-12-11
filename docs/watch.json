@@ -1,6 +1,20 @@
 {
  "stories": [
   {
+   "source": "Garmin Rumors",
+   "source_home": "https://garminrumors.com/",
+   "title": "Amazfit’s Roadmap Brings Strava Live Segments to Its Top Watches in January",
+   "link": "https://garminrumors.com/amazfit-roadmap-strava-live-segments-january-2027/",
+   "published": "2026-12-11T01:09:00Z",
+   "date": "2026-12-11",
+   "first_seen": "2026-12-11T01:10:42Z",
+   "topics": [
+    "watches",
+    "sports_software"
+   ],
+   "excerpt": "Amazfit’s updated software roadmap brings Strava Live Segments, a feature Garmin has had for years, to its top watches in January, along with weather during outdoor workouts and more accurate real-time running pace. A second group of Amazfit watches gets them in March. When each group of Amazfit watches gets Strava Live Segments, from Amazfit’s […]"
+  },
+  {
    "source": "Wearable Fans",
    "source_home": "https://www.wearablefans.com/",
    "title": "Amazfit Helio Go (A2678) Surfaces at the FCC: First Specs and Design Drawings Revealed",
