@@ -5,6 +5,14 @@
 <description>Competitor stories on watches, bike computers, sports earphones, wearables and sports software</description>
 <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
 <item>
+<title>Notebookcheck: New Garmin Express update fixes high rate of crashes, but Windows 11 26H2 issues remain</title>
+<link>https://www.notebookcheck.net/New-Garmin-Express-update-fixes-high-rate-of-crashes-but-Windows-11-26H2-issues-remain.1474956.0.html</link>
+<guid isPermaLink="true">https://www.notebookcheck.net/New-Garmin-Express-update-fixes-high-rate-of-crashes-but-Windows-11-26H2-issues-remain.1474956.0.html</guid>
+<description>A new Garmin Express has arrived with promises of fixing crashes that have been occuring in Garmin Express v8.0.0. While Garmin claims that a high rate of crashes should no longer occur on v8.0.1, compatibility concerns with Windows 11 26H2 remain.</description>
+<category>watches</category>
+<pubDate>Fri, 11 Dec 2026 13:40:00 +0000</pubDate>
+</item>
+<item>
 <title>Android Authority: This free and open-source app lets you use your Galaxy Watch 7 with an iPhone</title>
 <link>https://www.androidauthority.com/galaxy-watch-iphone-support-3745594/</link>
 <guid isPermaLink="true">https://www.androidauthority.com/galaxy-watch-iphone-support-3745594/</guid>
@@ -795,13 +803,5 @@
 <description>If all you were hoping to save big on during Black Friday was a set of great wireless earbuds, there were some great deals. Apple’s AirPods Pro 3 were one of the stars of the event, selling at multiple retailers for $149 ($100 off), marking their biggest discount yet. While that deal had a weeklong […]</description>
 <category>sports_earphones</category>
 <pubDate>Mon, 07 Dec 2026 15:20:46 +0000</pubDate>
-</item>
-<item>
-<title>Garmin Rumors: Garmin Releases CIRQA Smart Band Stable Version 5.20</title>
-<link>https://garminrumors.com/garmin-releases-cirqa-smart-band-stable-version-5-20/</link>
-<guid isPermaLink="true">https://garminrumors.com/garmin-releases-cirqa-smart-band-stable-version-5-20/</guid>
-<description>Garmin’s stable software update 5.20 is rolling out to the CIRQA Smart Band. See the full changelog and how to update.</description>
-<category>watches</category>
-<pubDate>Mon, 07 Dec 2026 14:25:07 +0000</pubDate>
 </item>
 </channel></rss>
