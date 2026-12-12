@@ -1,6 +1,45 @@
 {
  "stories": [
   {
+   "source": "Gizmochina",
+   "source_home": "https://www.gizmochina.com/",
+   "title": "Nubia launches Watch Live 4 with a 1.93-inch display, Bluetooth calling & 7-day battery life",
+   "link": "https://www.gizmochina.com/2026/12/12/nubia-watch-live-4-smartwatch-launched-specs-price/",
+   "published": "2026-12-12T23:15:47Z",
+   "date": "2026-12-12",
+   "first_seen": "2026-12-12T23:21:33Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Nubia has launched the Watch Live 4, a budget wearable officially classified as a smart band despite its smartwatch-like design. It is listed on JD.com for 299 yuan ($45) and will go on sale in China on December 17. Nubia Watch Live 4 Specifications The Watch Live 4 features a 1.93-inch rectangular HD display and […] The post Nubia launches Watch Live 4 with a 1.93-inch display, Bluetooth calling "
+  },
+  {
+   "source": "Notebookcheck",
+   "source_home": "https://www.notebookcheck.net/",
+   "title": "New Garmin Forerunner smartwatch beta targets graphics issue",
+   "link": "https://www.notebookcheck.net/New-Garmin-Forerunner-smartwatch-beta-targets-graphics-issue.1476123.0.html",
+   "published": "2026-12-12T23:11:00Z",
+   "date": "2026-12-12",
+   "first_seen": "2026-12-12T23:21:33Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "The Garmin Forerunner 70, Forerunner 170, Forerunner 570 and Forerunner 970 smartwatches are receiving new beta software. The version 19.27 and 19.28 updates fix issues linked to two workout types."
+  },
+  {
+   "source": "Notebookcheck",
+   "source_home": "https://www.notebookcheck.net/",
+   "title": "Garmin releases new smartwatch beta with fixes for users",
+   "link": "https://www.notebookcheck.net/Garmin-releases-new-smartwatch-beta-with-fixes-for-users.1476121.0.html",
+   "published": "2026-12-12T23:05:00Z",
+   "date": "2026-12-12",
+   "first_seen": "2026-12-12T23:21:33Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Garmin is rolling out the new smartwatch beta versions 19.27 and 19.28 to several of its smartwatches. These releases fix several bugs linked to the Venu 4, Venu X1, and vivoactive 6’s graphics and one particular activity."
+  },
+  {
    "source": "9to5Mac Apple Watch",
    "source_home": "https://9to5mac.com/",
    "title": "Apple Watch keeps getting smarter with three December app launches",
