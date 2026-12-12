@@ -1,6 +1,58 @@
 {
  "stories": [
   {
+   "source": "Garmin News",
+   "source_home": "https://www.garminnews.com/",
+   "title": "Garmin Rolls Out Fresh Beta Update 19.28 for Venu X1: What’s New?",
+   "link": "https://www.garminnews.com/garmin-rolls-out-fresh-beta-update-19-28-for-venu-x1-whats-new/",
+   "published": "2026-12-12T00:26:15Z",
+   "date": "2026-12-12",
+   "first_seen": "2026-12-12T00:50:42Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Garmin has launched a new beta software update, version 19.28, specifically for owners of the Venu X1 smartwatch. Rather than introducing major new tools, this release focuses on resolving a couple of annoying software bugs to keep the watch running reliably during everyday use and indoor workouts. Protecting System Graphics During Updates One of the […] The post Garmin Rolls Out Fresh Beta Update"
+  },
+  {
+   "source": "Garmin News",
+   "source_home": "https://www.garminnews.com/",
+   "title": "Garmin Vivoactive 6 Receives Fresh Beta Software Update 19.28: What’s New?",
+   "link": "https://www.garminnews.com/garmin-vivoactive-6-receives-fresh-beta-software-update-19-28-whats-new/",
+   "published": "2026-12-12T00:23:28Z",
+   "date": "2026-12-12",
+   "first_seen": "2026-12-12T00:50:42Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Garmin is rolling out a new beta software update, version 19.28, for the Vivoactive 6 smartwatch. Rather than adding new features, this release focuses on fixing specific bugs to improve daily reliability and workout tracking. Preventing Missing System Graphics One of the primary fixes in version 19.28 solves a display bug that occurred during past […] The post Garmin Vivoactive 6 Receives Fresh B"
+  },
+  {
+   "source": "Garmin News",
+   "source_home": "https://www.garminnews.com/",
+   "title": "Garmin Releases Fresh Beta Update 19.27 for Venu 4: What’s New?",
+   "link": "https://www.garminnews.com/garmin-releases-fresh-beta-update-19-27-for-venu-4-whats-new/",
+   "published": "2026-12-12T00:20:42Z",
+   "date": "2026-12-12",
+   "first_seen": "2026-12-12T00:50:42Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Garmin has started pushing out a new beta software update, version 19.27, for owners of the Venu 4 smartwatch. While this release does not introduce brand-new features, it tackles a couple of frustrating bugs to make the watch work more smoothly during everyday wear and indoor workouts. Keeping System Graphics Intact One of the key […] The post Garmin Releases Fresh Beta Update 19.27 for Venu 4: W"
+  },
+  {
+   "source": "Garmin News",
+   "source_home": "https://www.garminnews.com/",
+   "title": "Garmin Drops Fresh Beta Update 19.27 for Forerunner 970 and 570: What’s New?",
+   "link": "https://www.garminnews.com/garmin-drops-freash-beta-update-19-27-for-forerunner-970-and-570-whats-new/",
+   "published": "2026-12-12T00:17:09Z",
+   "date": "2026-12-12",
+   "first_seen": "2026-12-12T00:50:42Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Garmin has begun releasing a fresh beta software update, version 19.27, aimed at users of the Forerunner 970 and Forerunner 570 smartwatches. This release focuses on polishing the user experience by resolving a couple of annoying bugs reported by runners and everyday wearers. Fixing Missing Display Graphics One of the main highlights in version 19.27 […] The post Garmin Drops Fresh Beta Update 19."
+  },
+  {
    "source": "Wearable Fans",
    "source_home": "https://www.wearablefans.com/",
    "title": "Amazfit T-Rex 3 Pro Teardown: Full List of Internal Chips, Battery Specs, and Sensors",
