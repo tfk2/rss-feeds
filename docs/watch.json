@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Notebookcheck",
+   "source_home": "https://www.notebookcheck.net/",
+   "title": "WhatsApp drops rival AI agents on December 14, except in Europe",
+   "link": "https://www.notebookcheck.net/WhatsApp-drops-rival-AI-agents-on-December-14-except-in-Europe.1476825.0.html",
+   "published": "2026-12-13T07:55:00Z",
+   "date": "2026-12-13",
+   "first_seen": "2026-12-13T08:01:12Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Meta is cutting third-party AI assistants such as Instinct off WhatsApp in most countries from December 14, while its own agent Muse stays. Users in the EU are not affected for now, because a European Commission order forces Meta to keep ChatGPT and other rivals on WhatsApp until its antitrust case ends. Meta is appealing."
+  },
+  {
    "source": "Gizmochina",
    "source_home": "https://www.gizmochina.com/",
    "title": "Nubia launches Watch Live 4 with a 1.93-inch display, Bluetooth calling & 7-day battery life",
@@ -1993,19 +2006,6 @@
     "other_wearables"
    ],
    "excerpt": "A recovery band that turns into a GPS watch and earbuds that measure HRV in your ear both picked up The post 11 wearable and health gadgets that earned CES 2027 awards appeared first on Gadgets & Wearables ."
-  },
-  {
-   "source": "Pocket-lint",
-   "source_home": "https://www.pocket-lint.com/",
-   "title": "4 ways to save your old AirPods from the garbage bin",
-   "link": "https://www.pocket-lint.com/what-to-do-with-your-old-air-pods/",
-   "published": "2026-12-06T08:00:17Z",
-   "date": "2026-12-06",
-   "first_seen": "2026-12-06T08:01:04Z",
-   "topics": [
-    "sports_earphones"
-   ],
-   "excerpt": "Don't toss your old AirPods. They've still got some work left to do."
   }
  ]
 }
