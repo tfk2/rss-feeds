@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "9to5Mac Apple Watch",
+   "source_home": "https://9to5mac.com/",
+   "title": "Apple planning multiple Apple Watch redesigns, watchOS ‘rethink’ in 2027: report",
+   "link": "https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year/",
+   "published": "2026-12-13T15:24:39Z",
+   "date": "2026-12-13",
+   "first_seen": "2026-12-13T15:30:56Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Apple last redesigned the Apple Watch in 2024 with the Apple Watch Series 10, introducing the new thinner design language we have today. The other Apple Watches in the lineup, the SE and Ultra, have gone quite some time with no redesign. According to the Power On newsletter , all three of those might undergo some sort of redesign next year – alongside some sort of ‘fundamental rethinking’ of watch"
+  },
+  {
    "source": "Gizmochina",
    "source_home": "https://www.gizmochina.com/",
    "title": "Samsung is preparing Golf Editions of Galaxy Watch 9 and Galaxy Watch Ultra 2",
