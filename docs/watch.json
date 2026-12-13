@@ -3,6 +3,32 @@
   {
    "source": "Garmin Rumors",
    "source_home": "https://garminrumors.com/",
+   "title": "Garmin’s Personal API Stopped Issuing Tokens to Cloud Servers on December 4, and Garmin Hasn’t Said Why",
+   "link": "https://garminrumors.com/garmin-personal-api-cloud-servers-http-500/",
+   "published": "2026-12-13T20:56:47Z",
+   "date": "2026-12-13",
+   "first_seen": "2026-12-13T21:01:27Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Since December 4, Garmin’s Personal API has stopped handing out access tokens to requests that come from cloud servers, according to developers on Garmin’s forums. The same key still works from a home internet connection. Image: Garmin Forums. What’s Happening The Personal API, which Garmin launched in October, lets you pull your own activity and […]"
+  },
+  {
+   "source": "Garmin Rumors",
+   "source_home": "https://garminrumors.com/",
+   "title": "Garmin Releases Connect IQ SDK 9.3.1 With Linux, Windows and Compiler Fixes",
+   "link": "https://garminrumors.com/connect-iq-sdk-9-3-1/",
+   "published": "2026-12-13T20:44:56Z",
+   "date": "2026-12-13",
+   "first_seen": "2026-12-13T21:01:27Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Garmin has released Connect IQ SDK 9.3.1, a bug-fix update for developers who build watch faces, apps and data fields for Garmin watches. Garmin’s SDK page lists it as updated December 8. It follows SDK 9.3, which opened the microphone, speaker and LTE to Garmin apps in October. Screenshot: Garmin Connect IQ developer site. What’s […]"
+  },
+  {
+   "source": "Garmin Rumors",
+   "source_home": "https://garminrumors.com/",
    "title": "Garmin 2026 Recap: Every Watch and Device Garmin Launched This Year",
    "link": "https://garminrumors.com/garmin-2026-recap-every-launch/",
    "published": "2026-12-13T20:21:49Z",
@@ -2045,19 +2071,6 @@
     "watches"
    ],
    "excerpt": "Xiaomi‘s December 10 launch event will bring a new smartwatch alongside the standard Xiaomi 18. The company confirmed today that it’s also announcing the Xiaomi Watch 6 at the same event. Much of the Watch 6’s look comes from the Xiaomi Watch 5—the round body, a crown ring, and a button on the right. However, […] The post Xiaomi announces new smartwatch with 46mm titanium case appeared first on Gi"
-  },
-  {
-   "source": "Engadget",
-   "source_home": "https://www.engadget.com/",
-   "title": "The downsides of switching from Fitbit to Apple Watch",
-   "link": "https://www.engadget.com/2334456/downsides-switching-from-fitbit-to-apple-watch/",
-   "published": "2026-12-06T21:00:00Z",
-   "date": "2026-12-06",
-   "first_seen": "2026-12-06T21:30:55Z",
-   "topics": [
-    "watches"
-   ],
-   "excerpt": "The Apple Watch is an impressive, do-it-all smartwatch with fitness tracking features, but it might not be a straightforward replacement for your Fitbit."
   }
  ]
 }

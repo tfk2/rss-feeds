@@ -5,6 +5,22 @@
 <description>Competitor stories on watches, bike computers, sports earphones, wearables and sports software</description>
 <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
 <item>
+<title>Garmin Rumors: Garmin’s Personal API Stopped Issuing Tokens to Cloud Servers on December 4, and Garmin Hasn’t Said Why</title>
+<link>https://garminrumors.com/garmin-personal-api-cloud-servers-http-500/</link>
+<guid isPermaLink="true">https://garminrumors.com/garmin-personal-api-cloud-servers-http-500/</guid>
+<description>Since December 4, Garmin’s Personal API has stopped handing out access tokens to requests that come from cloud servers, according to developers on Garmin’s forums. The same key still works from a home internet connection. Image: Garmin Forums. What’s Happening The Personal API, which Garmin launched in October, lets you pull your own activity and […]</description>
+<category>watches</category>
+<pubDate>Sun, 13 Dec 2026 20:56:47 +0000</pubDate>
+</item>
+<item>
+<title>Garmin Rumors: Garmin Releases Connect IQ SDK 9.3.1 With Linux, Windows and Compiler Fixes</title>
+<link>https://garminrumors.com/connect-iq-sdk-9-3-1/</link>
+<guid isPermaLink="true">https://garminrumors.com/connect-iq-sdk-9-3-1/</guid>
+<description>Garmin has released Connect IQ SDK 9.3.1, a bug-fix update for developers who build watch faces, apps and data fields for Garmin watches. Garmin’s SDK page lists it as updated December 8. It follows SDK 9.3, which opened the microphone, speaker and LTE to Garmin apps in October. Screenshot: Garmin Connect IQ developer site. What’s […]</description>
+<category>watches</category>
+<pubDate>Sun, 13 Dec 2026 20:44:56 +0000</pubDate>
+</item>
+<item>
 <title>Garmin Rumors: Garmin 2026 Recap: Every Watch and Device Garmin Launched This Year</title>
 <link>https://garminrumors.com/garmin-2026-recap-every-launch/</link>
 <guid isPermaLink="true">https://garminrumors.com/garmin-2026-recap-every-launch/</guid>
@@ -787,21 +803,5 @@
 <description>Strava said on December 2 that its valuation has risen to $3.2 billion and that it now has more than 250 million registered users in over 185 countries. The new valuation comes from an employee tender, a sale of shares held by Strava employees to investors, rather than a round of new funding. Strava is […]</description>
 <category>sports_software</category>
 <pubDate>Wed, 09 Dec 2026 11:24:07 +0000</pubDate>
-</item>
-<item>
-<title>Gadgets &amp; Wearables: Garmin’s Connect IQ store has a problem that goes beyond AI watch faces</title>
-<link>https://gadgetsandwearables.com/2026/12/09/garmin-connect-iq-store-search-sales-problems/</link>
-<guid isPermaLink="true">https://gadgetsandwearables.com/2026/12/09/garmin-connect-iq-store-search-sales-problems/</guid>
-<description>Finding a new watch face for your Garmin might be a little trickier than it should be these days. Developers The post Garmin’s Connect IQ store has a problem that goes beyond AI watch faces appeared first on Gadgets &amp; Wearables .</description>
-<category>watches, other_wearables</category>
-<pubDate>Wed, 09 Dec 2026 11:15:23 +0000</pubDate>
-</item>
-<item>
-<title>Android Authority: Google confirms Fitbit Edge and Air don’t support hourly movement reminders</title>
-<link>https://www.androidauthority.com/fitbit-edge-air-hourly-movement-reminders-3744507/</link>
-<guid isPermaLink="true">https://www.androidauthority.com/fitbit-edge-air-hourly-movement-reminders-3744507/</guid>
-<description>Google is open to feedback but isn't committing to bringing the feature to either tracker.</description>
-<category>watches</category>
-<pubDate>Wed, 09 Dec 2026 10:37:53 +0000</pubDate>
 </item>
 </channel></rss>
