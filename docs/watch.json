@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Garmin Rumors",
+   "source_home": "https://garminrumors.com/",
+   "title": "MARQ (Gen 3) Comes to Japan in Late December, With Suica Payments and inReach Satellite Messaging in Public Beta",
+   "link": "https://garminrumors.com/marq-gen-3-japan-launch-price-inreach/",
+   "published": "2026-12-13T19:47:28Z",
+   "date": "2026-12-13",
+   "first_seen": "2026-12-13T19:50:43Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Garmin Japan has announced that all six MARQ (Gen 3) watches go on sale there starting in late December, about two months after the U.S. launch. The Japanese release also shows how inReach will work there: satellite messaging starts as a public beta this month, and Garmin Pay supports Suica, Japan’s transit and payment card. […]"
+  },
+  {
    "source": "Wearable Fans",
    "source_home": "https://www.wearablefans.com/",
    "title": "Amazfit Balance 3 Teardown Reveals Custom Zepp Chip, 64GB Storage, and 658mAh Battery",
