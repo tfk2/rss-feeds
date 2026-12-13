@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Wearable Fans",
+   "source_home": "https://www.wearablefans.com/",
+   "title": "Amazfit Balance 3 Teardown Reveals Custom Zepp Chip, 64GB Storage, and 658mAh Battery",
+   "link": "https://www.wearablefans.com/2026/12/13/amazfit-balance-3-teardown-reveals-custom-zepp-chip-64gb-storage-and-658mah-battery/",
+   "published": "2026-12-13T18:46:24Z",
+   "date": "2026-12-13",
+   "first_seen": "2026-12-13T19:40:50Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Today, we obtained teardown images of the Amazfit Balance 3, giving us a clear look at the components powering Amazfit’s round flagship smartwatch. Released in summer 2026, the Balance 3 brings a big jump in onboard storage, custom silicon, and a high-capacity battery under the hood. Looking closely at the circuit board, chips, and housing […] The post Amazfit Balance 3 Teardown Reveals Custom Zep"
+  },
+  {
    "source": "Gadgets & Wearables",
    "source_home": "https://gadgetsandwearables.com/",
    "title": "Fitbit Air teardown reveals powerful hardware in a tiny package",
