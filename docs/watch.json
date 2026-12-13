@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "MacRumors",
+   "source_home": "https://www.macrumors.com/",
+   "title": "Apple Watch May Receive 'Full Redesign' Alongside 'Major Changes' to watchOS 28 Next Year",
+   "link": "https://www.macrumors.com/2026/12/13/apple-watch-full-redesign-watchos-28-rumors/",
+   "published": "2026-12-13T15:54:19Z",
+   "date": "2026-12-13",
+   "first_seen": "2026-12-13T16:01:06Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Bloomberg 's Mark Gurman today said to expect \"major changes\" to the Apple Watch on both the hardware and software fronts next year. In his Power On newsletter , Gurman wrote that Apple is preparing to \"shake up\" the Apple Watch experience, with \"full redesigns\" possible for the Apple Watch Series 13, Apple Watch Ultra 5, and Apple Watch SE 4 next year. He said the overhaul will go beyond hardware"
+  },
+  {
    "source": "9to5Mac Apple Watch",
    "source_home": "https://9to5mac.com/",
    "title": "Apple planning multiple Apple Watch redesigns, watchOS ‘rethink’ in 2027: report",
