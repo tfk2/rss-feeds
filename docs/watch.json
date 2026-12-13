@@ -1,6 +1,20 @@
 {
  "stories": [
   {
+   "source": "Gadgets & Wearables",
+   "source_home": "https://gadgetsandwearables.com/",
+   "title": "Fitbit Air teardown reveals powerful hardware in a tiny package",
+   "link": "https://gadgetsandwearables.com/2026/12/13/fitbit-air-internal-hardware-teardown/",
+   "published": "2026-12-13T16:04:08Z",
+   "date": "2026-12-13",
+   "first_seen": "2026-12-13T16:10:41Z",
+   "topics": [
+    "watches",
+    "other_wearables"
+   ],
+   "excerpt": "There’s not a whole lot to look at on the outside of Fitbit Air, but things get considerably more interesting The post Fitbit Air teardown reveals powerful hardware in a tiny package appeared first on Gadgets & Wearables ."
+  },
+  {
    "source": "MacRumors",
    "source_home": "https://www.macrumors.com/",
    "title": "Apple Watch May Receive 'Full Redesign' Alongside 'Major Changes' to watchOS 28 Next Year",
