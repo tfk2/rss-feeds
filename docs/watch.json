@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "source": "Notebookcheck",
+   "source_home": "https://www.notebookcheck.net/",
+   "title": "Samsung refreshing popular smartwatches with new versions",
+   "link": "https://www.notebookcheck.net/Samsung-refreshing-popular-smartwatches-with-new-versions.1478622.0.html",
+   "published": "2026-12-14T13:28:00Z",
+   "date": "2026-12-14",
+   "first_seen": "2026-12-14T13:31:01Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Samsung is preparing to launch two new high-end smartwatches. Departing from current models with unique designs, the Galaxy Watch 9 Golf Edition and Galaxy Watch Ultra 2 Golf Edition will also include customised software."
+  },
+  {
+   "source": "Cycling Weekly",
+   "source_home": "https://www.cyclingweekly.com/",
+   "title": "'It was a monster!' – Cycling Strava artist draws a supersized Santa on the streets of London",
+   "link": "https://www.cyclingweekly.com/news/it-was-a-monster-cycling-strava-artist-draws-a-supersized-santa-on-the-streets-of-london",
+   "published": "2026-12-14T13:22:20Z",
+   "date": "2026-12-14",
+   "first_seen": "2026-12-14T13:31:01Z",
+   "topics": [
+    "sports_software"
+   ],
+   "excerpt": "Anthony ‘Ho Ho’ Hoyle rode over 210km to create this fantastic Father Christmas image – he’s not on the good list now, he never will be"
+  },
+  {
    "source": "Gadgets & Wearables",
    "source_home": "https://gadgetsandwearables.com/",
    "title": "Amazfit users are finally seeing newer offline map data",
