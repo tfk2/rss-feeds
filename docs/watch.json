@@ -1,6 +1,32 @@
 {
  "stories": [
   {
+   "source": "Notebookcheck",
+   "source_home": "https://www.notebookcheck.net/",
+   "title": "Woofen making global debut at CES 2027: EEG cap to track dog health and sleep",
+   "link": "https://www.notebookcheck.net/Woofen-making-global-debut-at-CES-2027-EEG-cap-to-track-dog-health-and-sleep.1477605.0.html",
+   "published": "2027-01-06T16:00:00Z",
+   "date": "2027-01-06",
+   "first_seen": "2026-12-14T19:10:55Z",
+   "topics": [
+    "other_wearables"
+   ],
+   "excerpt": "The Woofen EEG cap helps dog owners track mood, focus, sleep quality, pain levels, and cognitive activity through a fur-friendly wearable design. The waterproof cap analyzes canine EEG data in real time and is expected to launch via Kickstarter in Q2 2027."
+  },
+  {
+   "source": "MacRumors",
+   "source_home": "https://www.macrumors.com/",
+   "title": "Apple Watch's Siri Recap and Live Rewind Delayed After Privacy Backlash",
+   "link": "https://www.macrumors.com/2026/12/14/apple-watch-siri-recap-delayed/",
+   "published": "2026-12-14T19:10:12Z",
+   "date": "2026-12-14",
+   "first_seen": "2026-12-14T19:10:55Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Apple tested new Siri Recap and Live Rewind Audio Intelligence features in the watchOS 27.3 beta, but the release version of watchOS 27.3 leaves them out. Apple says it is delaying the features to address customer feedback and add further refinements. Live Rewind and ‌Siri‌ Recap have been controversial since they were introduced at Apple's September iPhone event. Live Rewind offers a transcript o"
+  },
+  {
    "source": "Garmin News",
    "source_home": "https://www.garminnews.com/",
    "title": "Garmin Releases New Beta Update 24.24 for Fenix 8/8 Pro, Tactix 8, and Enduro 3",
