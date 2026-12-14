@@ -1,6 +1,44 @@
 {
  "stories": [
   {
+   "source": "MacRumors",
+   "source_home": "https://www.macrumors.com/",
+   "title": "Apple Releases watchOS 27.3",
+   "link": "https://www.macrumors.com/2026/12/14/apple-releases-watchos-27-3/",
+   "published": "2026-12-14T18:20:09Z",
+   "date": "2026-12-14",
+   "first_seen": "2026-12-14T18:20:50Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Apple today released watchOS 27.3, a new update to the watchOS 27 operating system that came out in September. It can be downloaded on the Apple Watch or through the Software Update section of the Watch app on a paired iPhone. watchOS 27.3 works in tandem with the new Health app that Apple is adding in iOS 27.3 and iPadOS 27.3. The revamped Health app supports the Readiness score on the Apple Watc"
+  },
+  {
+   "source": "Wearable Fans",
+   "source_home": "https://www.wearablefans.com/",
+   "title": "Honor Life Watch H3 Official: Specs, Price, and How It Stacks Up Against the Huawei Watch D3",
+   "link": "https://www.wearablefans.com/2026/12/14/honor-life-watch-h3-official-specs-price-and-how-it-stacks-up-against-the-huawei-watch-d3/",
+   "published": "2026-12-14T18:16:04Z",
+   "date": "2026-12-14",
+   "first_seen": "2026-12-14T18:20:50Z",
+   "topics": [
+    "watches",
+    "other_wearables"
+   ],
+   "excerpt": "Honor has officially stepped into the medical-grade smartwatch market with the launch of the Honor Life Watch H3. Debuting in China today, December 14, 2026, the new wearable does something very few smartwatches can do: it physically squeezes your wrist to measure your blood pressure. By packing a real air pump and an inflatable airbag […] The post Honor Life Watch H3 Official: Specs, Price, and H"
+  },
+  {
+   "source": "9to5Mac Apple Watch",
+   "source_home": "https://9to5mac.com/",
+   "title": "Apple delaying the launch of Siri Recap and Live Rewind for Apple Watch",
+   "link": "https://9to5mac.com/2026/12/14/apple-delaying-the-siri-recap-and-live-rewind-for-apple-watch/",
+   "published": "2026-12-14T18:15:51Z",
+   "date": "2026-12-14",
+   "first_seen": "2026-12-14T18:20:50Z",
+   "topics": [],
+   "excerpt": "Apple is postponing the release of its two new Audio Intelligence features for Apple Watch. In a statement to 9to5Mac , the company says that it is delaying the public launch of Live Rewind and Siri Recap. The features will remain available to developers and public beta testers as Apple works to “refine them and address feedback.” more…"
+  },
+  {
    "source": "Gadgets & Wearables",
    "source_home": "https://gadgetsandwearables.com/",
    "title": "US Supreme Court won’t hear Apple Watch blood oxygen appeal",
@@ -2031,19 +2069,6 @@
     "watches"
    ],
    "excerpt": "Lenovo's Lecoo sub-brand has launched the Lecoo Watch SE in China, an entry-level smartwatch with a 1.43-inch AMOLED display, Bluetooth calling and up to eight days of battery life. It has a launch price of ¥299 (about $45) and goes on sale on December 10."
-  },
-  {
-   "source": "MacRumors",
-   "source_home": "https://www.macrumors.com/",
-   "title": "Apple Releases watchOS 27.3, tvOS 27.3 and visionOS 27.3 RCs",
-   "link": "https://www.macrumors.com/2026/12/07/apple-releases-watchos-27-3-rc/",
-   "published": "2026-12-07T18:20:00Z",
-   "date": "2026-12-07",
-   "first_seen": "2026-12-07T18:30:53Z",
-   "topics": [
-    "watches"
-   ],
-   "excerpt": "Alongside release candidate versions of iOS 27.3 and iPadOS 27.3, Apple has released the watchOS 27.3, tvOS 27.3, and visionOS 27.3 release candidates. The software comes a week after the third software betas came out. RCs are the final version of the updates that will be released to the public if no bugs are found. Registered developers can download the betas through the Settings app on each devi"
   }
  ]
 }
