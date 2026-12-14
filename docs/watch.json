@@ -1,6 +1,19 @@
 {
  "stories": [
   {
+   "source": "Notebookcheck",
+   "source_home": "https://www.notebookcheck.net/",
+   "title": "Honor launches blood pressure smartwatch with built-in air pump",
+   "link": "https://www.notebookcheck.net/Honor-launches-blood-pressure-smartwatch-with-built-in-air-pump.1478249.0.html",
+   "published": "2026-12-14T07:00:00Z",
+   "date": "2026-12-14",
+   "first_seen": "2026-12-14T07:10:58Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Honor has launched the Life Watch H3 in China, a smartwatch that inflates a TPU airbag in its strap to take oscillometric blood pressure readings. It features a Class II medical device registration, a 1.95-inch AMOLED display, and scheduled 24-hour monitoring with 500 stored records."
+  },
+  {
    "source": "Garmin Rumors",
    "source_home": "https://garminrumors.com/",
    "title": "Garmin Becomes Official Supplier to Germany’s National Ski Teams Through 2028",
