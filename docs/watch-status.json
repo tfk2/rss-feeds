@@ -72,9 +72,8 @@
  },
  "Samsung Newsroom": {
   "ok": true,
-  "items": 50,
-  "kept": 0,
-  "last_ok": "2026-12-14T06:00Z"
+  "last_ok": "2026-12-14T06:00Z",
+  "error": "403 Client Error: Forbidden for url: https://news.samsung.com/global/feed"
  },
  "Zwift press releases": {
   "ok": true,
