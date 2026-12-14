@@ -2091,19 +2091,6 @@
     "watches"
    ],
    "excerpt": "Porting operating systems to the iPod nano is a popular developer activity right now, and watchOS is the latest OS to run on Apple's tiny touchscreen iPod. Aaron Lau today shared his project bringing an early version of watchOS to the 7th-generation iPod nano. The GitHub project is designed to support watchOS 1.0, 2.1, and 3.0 to the iPod nano. No iPhone or companion app is required. The project s"
-  },
-  {
-   "source": "The Verge",
-   "source_home": "https://www.theverge.com/",
-   "title": "The Fitbit Edge will now automatically turn off its screen when you’re asleep",
-   "link": "https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update",
-   "published": "2026-12-07T21:06:34Z",
-   "date": "2026-12-07",
-   "first_seen": "2026-12-07T21:10:38Z",
-   "topics": [
-    "watches"
-   ],
-   "excerpt": "The Fitbit Edge will now turn off its display when it detects you're asleep, disabling calls, notifications, and its tilt-to-wake feature automatically. \"Auto bedtime mode\" first appeared with the Pixel Watch 3 and will allow you to doze off without creating a dedicated sleep schedule or adjusting any settings. This feature is rolling out as […]"
   }
  ]
 }
