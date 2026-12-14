@@ -1,6 +1,30 @@
 {
  "stories": [
   {
+   "source": "9to5Mac Apple Watch",
+   "source_home": "https://9to5mac.com/",
+   "title": "Clunky Apple Watch blood oxygen workaround will remain after Supreme Court decision",
+   "link": "https://9to5mac.com/2026/12/14/clunky-apple-watch-blood-oxygen-workaround-will-remain-after-supreme-court-decision/",
+   "published": "2026-12-14T15:27:49Z",
+   "date": "2026-12-14",
+   "first_seen": "2026-12-14T15:31:04Z",
+   "topics": [],
+   "excerpt": "The US Supreme Court has today declined to hear Apple’s challenge against a ruling by the International Trade Commission (ITC) that led to a dramatic turn of events for the Apple Watch . Two Watch models were initially banned from sale in the US after Apple was found to have infringed two patents held by health tech company Masimo. The company was later forced to reintroduce them without a blood o"
+  },
+  {
+   "source": "Garmin Rumors",
+   "source_home": "https://garminrumors.com/",
+   "title": "Garmin Releases Fenix 9 and 9 Pro Series Beta Version 8.24",
+   "link": "https://garminrumors.com/garmin-releases-fenix-9-and-9-pro-series-beta-version-8-24/",
+   "published": "2026-12-14T15:21:16Z",
+   "date": "2026-12-14",
+   "first_seen": "2026-12-14T15:31:04Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Garmin has released beta version 8.24 for the Fenix 9 and 9 Pro Series. See the full changelog and how to install it."
+  },
+  {
    "source": "Notebookcheck",
    "source_home": "https://www.notebookcheck.net/",
    "title": "Samsung refreshing popular smartwatches with new versions",
@@ -2019,19 +2043,6 @@
     "other_wearables"
    ],
    "excerpt": "Garmin has officially started rolling out a new software update for the Garmin CIRQA Smart Band. Arriving roughly six weeks after the previous 4.20 release, version 5.20 brings several practical improvements and bug fixes to the wearable. New Activity and Step Goal Features With this update, users will notice smarter tracking alerts during their daily […] The post Garmin Releases Fresh Stable Upda"
-  },
-  {
-   "source": "The Verge",
-   "source_home": "https://www.theverge.com/",
-   "title": "Apple and Sony’s latest noise-canceling earbuds have never been cheaper",
-   "link": "https://www.theverge.com/gadgets/1051213/apple-airpods-pro-3-sony-wf1000xm6-pixelsnap-deal-sale",
-   "published": "2026-12-07T15:20:46Z",
-   "date": "2026-12-07",
-   "first_seen": "2026-12-07T15:30:56Z",
-   "topics": [
-    "sports_earphones"
-   ],
-   "excerpt": "If all you were hoping to save big on during Black Friday was a set of great wireless earbuds, there were some great deals. Apple’s AirPods Pro 3 were one of the stars of the event, selling at multiple retailers for $149 ($100 off), marking their biggest discount yet. While that deal had a weeklong […]"
   }
  ]
 }
