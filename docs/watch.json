@@ -2078,19 +2078,6 @@
    "first_seen": "2026-12-07T22:10:43Z",
    "topics": [],
    "excerpt": "404 Media reports that the New Hampshire Department of Justice is reviewing the Apple Watch’s new always-listening AI features and has contacted Apple about their potential implications under state law. Here are the details. more…"
-  },
-  {
-   "source": "MacRumors",
-   "source_home": "https://www.macrumors.com/",
-   "title": "watchOS Can Now Run on the iPod Nano",
-   "link": "https://www.macrumors.com/2026/12/07/watchos-ipod-nano/",
-   "published": "2026-12-07T21:35:48Z",
-   "date": "2026-12-07",
-   "first_seen": "2026-12-07T21:40:38Z",
-   "topics": [
-    "watches"
-   ],
-   "excerpt": "Porting operating systems to the iPod nano is a popular developer activity right now, and watchOS is the latest OS to run on Apple's tiny touchscreen iPod. Aaron Lau today shared his project bringing an early version of watchOS to the 7th-generation iPod nano. The GitHub project is designed to support watchOS 1.0, 2.1, and 3.0 to the iPod nano. No iPhone or companion app is required. The project s"
   }
  ]
 }
