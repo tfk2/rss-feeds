@@ -1,19 +1,6 @@
 {
  "stories": [
   {
-   "source": "MacRumors",
-   "source_home": "https://www.macrumors.com/",
-   "title": "Apple Releases watchOS 27.3",
-   "link": "https://www.macrumors.com/2026/12/14/apple-releases-watchos-27-3/",
-   "published": "2026-12-14T18:20:09Z",
-   "date": "2026-12-14",
-   "first_seen": "2026-12-14T18:20:50Z",
-   "topics": [
-    "watches"
-   ],
-   "excerpt": "Apple today released watchOS 27.3, a new update to the watchOS 27 operating system that came out in September. It can be downloaded on the Apple Watch or through the Software Update section of the Watch app on a paired iPhone. watchOS 27.3 works in tandem with the new Health app that Apple is adding in iOS 27.3 and iPadOS 27.3. The revamped Health app supports the Readiness score on the Apple Watc"
-  },
-  {
    "source": "Wearable Fans",
    "source_home": "https://www.wearablefans.com/",
    "title": "Honor Life Watch H3 Official: Specs, Price, and How It Stacks Up Against the Huawei Watch D3",
@@ -37,6 +24,19 @@
    "first_seen": "2026-12-14T18:20:50Z",
    "topics": [],
    "excerpt": "Apple is postponing the release of its two new Audio Intelligence features for Apple Watch. In a statement to 9to5Mac , the company says that it is delaying the public launch of Live Rewind and Siri Recap. The features will remain available to developers and public beta testers as Apple works to “refine them and address feedback.” more…"
+  },
+  {
+   "source": "MacRumors",
+   "source_home": "https://www.macrumors.com/",
+   "title": "Apple Releases watchOS 27.3",
+   "link": "https://www.macrumors.com/2026/12/14/apple-releases-watchos-27-3/",
+   "published": "2026-12-14T18:11:00Z",
+   "date": "2026-12-14",
+   "first_seen": "2026-12-14T18:20:50Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Apple today released watchOS 27.3, a new update to the watchOS 27 operating system that came out in September. It can be downloaded on the Apple Watch or through the Software Update section of the Watch app on a paired iPhone. watchOS 27.3 works in tandem with the new Health app that Apple is adding in iOS 27.3 and iPadOS 27.3. The revamped Health app supports the Readiness score on the Apple Watc"
   },
   {
    "source": "Gadgets & Wearables",

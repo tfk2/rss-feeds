@@ -5,14 +5,6 @@
 <description>Competitor stories on watches, bike computers, sports earphones, wearables and sports software</description>
 <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
 <item>
-<title>MacRumors: Apple Releases watchOS 27.3</title>
-<link>https://www.macrumors.com/2026/12/14/apple-releases-watchos-27-3/</link>
-<guid isPermaLink="true">https://www.macrumors.com/2026/12/14/apple-releases-watchos-27-3/</guid>
-<description>Apple today released watchOS 27.3, a new update to the watchOS 27 operating system that came out in September. It can be downloaded on the Apple Watch or through the Software Update section of the Watch app on a paired iPhone. watchOS 27.3 works in tandem with the new Health app that Apple is adding in iOS 27.3 and iPadOS 27.3. The revamped Health app supports the Readiness score on the Apple Watc</description>
-<category>watches</category>
-<pubDate>Mon, 14 Dec 2026 18:20:09 +0000</pubDate>
-</item>
-<item>
 <title>Wearable Fans: Honor Life Watch H3 Official: Specs, Price, and How It Stacks Up Against the Huawei Watch D3</title>
 <link>https://www.wearablefans.com/2026/12/14/honor-life-watch-h3-official-specs-price-and-how-it-stacks-up-against-the-huawei-watch-d3/</link>
 <guid isPermaLink="true">https://www.wearablefans.com/2026/12/14/honor-life-watch-h3-official-specs-price-and-how-it-stacks-up-against-the-huawei-watch-d3/</guid>
@@ -27,6 +19,14 @@
 <description>Apple is postponing the release of its two new Audio Intelligence features for Apple Watch. In a statement to 9to5Mac , the company says that it is delaying the public launch of Live Rewind and Siri Recap. The features will remain available to developers and public beta testers as Apple works to “refine them and address feedback.” more…</description>
 <category></category>
 <pubDate>Mon, 14 Dec 2026 18:15:51 +0000</pubDate>
+</item>
+<item>
+<title>MacRumors: Apple Releases watchOS 27.3</title>
+<link>https://www.macrumors.com/2026/12/14/apple-releases-watchos-27-3/</link>
+<guid isPermaLink="true">https://www.macrumors.com/2026/12/14/apple-releases-watchos-27-3/</guid>
+<description>Apple today released watchOS 27.3, a new update to the watchOS 27 operating system that came out in September. It can be downloaded on the Apple Watch or through the Software Update section of the Watch app on a paired iPhone. watchOS 27.3 works in tandem with the new Health app that Apple is adding in iOS 27.3 and iPadOS 27.3. The revamped Health app supports the Readiness score on the Apple Watc</description>
+<category>watches</category>
+<pubDate>Mon, 14 Dec 2026 18:11:00 +0000</pubDate>
 </item>
 <item>
 <title>Gadgets &amp; Wearables: US Supreme Court won’t hear Apple Watch blood oxygen appeal</title>
