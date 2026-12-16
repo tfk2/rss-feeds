@@ -8,7 +8,7 @@
  "DC Rainmaker": {
   "ok": true,
   "items": 8,
-  "kept": 1,
+  "kept": 0,
   "last_ok": "2026-12-16T18:00Z"
  },
  "Garmin Rumors": {
@@ -32,7 +32,7 @@
  "Garmin News": {
   "ok": true,
   "items": 12,
-  "kept": 9,
+  "kept": 11,
   "last_ok": "2026-12-16T18:00Z"
  },
  "Wearable Fans": {
