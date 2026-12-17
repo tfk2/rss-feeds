@@ -20,7 +20,7 @@
  "Gadgets & Wearables": {
   "ok": true,
   "items": 10,
-  "kept": 8,
+  "kept": 9,
   "last_ok": "2026-12-17T18:00Z"
  },
  "Zwift Insider": {
@@ -92,7 +92,7 @@
  "MacRumors": {
   "ok": true,
   "items": 20,
-  "kept": 0,
+  "kept": 1,
   "last_ok": "2026-12-17T18:00Z"
  },
  "9to5Mac Apple Watch": {
