@@ -6,6 +6,14 @@
 <atom:link rel="self" href="https://tfk2.github.io/rss-feeds/ccs-insight.xml" type="application/rss+xml"/>
 <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
 <item>
+<title>Top 10 Telecom Stories of 2026</title>
+<link>https://www.ccsinsight.com/blog/top-10-telecom-stories-of-2026/</link>
+<guid isPermaLink="true">https://www.ccsinsight.com/blog/top-10-telecom-stories-of-2026/</guid>
+<description>&lt;p&gt;&lt;img src="https://www.ccsinsight.com/wp-content/uploads/2026/12/Telecom_stories_2026.png" alt=""&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;As another action-packed year in the telecom world draws to a close, it's time for me to reveal my top stories of the past 12 months. You can also read ...&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;As another action-packed year in the telecom world draws to a close, it’s time for me to reveal my top stories of the past 12 months. You can also read my previous reviews of 2025, 2024, 2023, 2022, 2021 and 2020.&lt;/p&gt;</description>
+<media:content url="https://www.ccsinsight.com/wp-content/uploads/2026/12/Telecom_stories_2026.png" medium="image"/>
+<pubDate>Thu, 17 Dec 2026 12:10:47 +0000</pubDate>
+</item>
+<item>
 <title>A Smoother Path to 6G for Operators</title>
 <link>https://www.ccsinsight.com/blog/a-smoother-path-to-6g-for-operators/</link>
 <guid isPermaLink="true">https://www.ccsinsight.com/blog/a-smoother-path-to-6g-for-operators/</guid>
@@ -76,13 +84,5 @@
 <description>&lt;p&gt;&lt;img src="https://www.ccsinsight.com/wp-content/uploads/2026/11/Predictions_VodafoneThree_Andrea-Dona.png" alt=""&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;At our recent Predictions for 2027 and Beyond event, I had the pleasure of interviewing Andrea Dona, Chief Network Officer at VodafoneThree. We started by talking about the company's recent ...&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;At our recent Predictions for 2027 and Beyond event, I had the pleasure of interviewing Andrea Dona, Chief Network Officer at VodafoneThree.&lt;/p&gt;</description>
 <media:content url="https://www.ccsinsight.com/wp-content/uploads/2026/11/Predictions_VodafoneThree_Andrea-Dona.png" medium="image"/>
 <pubDate>Thu, 19 Nov 2026 08:58:00 +0000</pubDate>
-</item>
-<item>
-<title>Digital Sovereignty: Control without Isolation</title>
-<link>https://www.ccsinsight.com/blog/digital-sovereignty-control-without-isolation/</link>
-<guid isPermaLink="true">https://www.ccsinsight.com/blog/digital-sovereignty-control-without-isolation/</guid>
-<description>&lt;p&gt;&lt;img src="https://www.ccsinsight.com/wp-content/uploads/2026/11/Broadcom_digital-sovereignty.png" alt=""&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Nearly every major cloud and infrastructure supplier now has a sovereignty proposition. Some reflect investment in local infrastructure and operating safeguards; others lean heavily on data location. For buyers, the ...&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Nearly every major cloud and infrastructure supplier now has a sovereignty proposition. Some reflect investment in local infrastructure and operating safeguards; others lean heavily on data location. For buyers, the hard part is distinguishing meaningful control from another appealing label.&lt;/p&gt;</description>
-<media:content url="https://www.ccsinsight.com/wp-content/uploads/2026/11/Broadcom_digital-sovereignty.png" medium="image"/>
-<pubDate>Wed, 18 Nov 2026 11:28:00 +0000</pubDate>
 </item>
 </channel></rss>
