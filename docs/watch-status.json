@@ -38,7 +38,7 @@
  "Wearable Fans": {
   "ok": true,
   "items": 10,
-  "kept": 6,
+  "kept": 5,
   "last_ok": "2026-12-18T22:00Z"
  },
  "SammyGuru": {
@@ -134,7 +134,7 @@
  "Notebookcheck": {
   "ok": true,
   "items": 500,
-  "kept": 25,
+  "kept": 26,
   "last_ok": "2026-12-18T22:00Z"
  },
  "Pocket-lint": {
