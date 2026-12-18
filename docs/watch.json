@@ -14,6 +14,17 @@
    "excerpt": "The Woofen EEG cap helps dog owners track mood, focus, sleep quality, pain levels, and cognitive activity through a fur-friendly wearable design. The waterproof cap analyzes canine EEG data in real time and is expected to launch via Kickstarter in Q2 2027."
   },
   {
+   "source": "9to5Mac Apple Watch",
+   "source_home": "https://9to5mac.com/",
+   "title": "OpenAI rolls out its first ChatGPT app for Apple Watch with Dots support",
+   "link": "https://9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar/",
+   "published": "2026-12-18T02:58:07Z",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-18T03:01:06Z",
+   "topics": [],
+   "excerpt": "OpenAI is rolling out its first ChatGPT app for Apple Watch. You can now reach your Dot from your watch face or your Mac’s menu bar. more…"
+  },
+  {
    "source": "Garmin Rumors",
    "source_home": "https://garminrumors.com/",
    "title": "Polar Returns to CES After 12 Years and Will Reveal New Products on January 6",
@@ -2002,19 +2013,6 @@
     "sports_software"
    ],
    "excerpt": "Turning your running habits into bragging rights."
-  },
-  {
-   "source": "Garmin Rumors",
-   "source_home": "https://garminrumors.com/",
-   "title": "Garmin Express 8.0 Moves to .NET 10, but Some Windows 11 PCs Can’t Open It",
-   "link": "https://garminrumors.com/garmin-express-8-windows-11-crash/",
-   "published": "2026-12-11T02:50:56Z",
-   "date": "2026-12-11",
-   "first_seen": "2026-12-11T03:10:43Z",
-   "topics": [
-    "watches"
-   ],
-   "excerpt": "Garmin has released Garmin Express 8.0 for Windows, the biggest update to its desktop app in a while, followed quickly by an 8.0.1 fix. For some Windows 11 users, though, Express now closes right after the splash screen. Garmin’s Express release notes. Screenshot: Garmin forums. What’s New in Express 8.0 According to Garmin’s release notes, […]"
   }
  ]
 }
