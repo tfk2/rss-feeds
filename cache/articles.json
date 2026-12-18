@@ -123,55 +123,5 @@
   "image": "https://insider.fitt.co/wp-content/uploads/2026/12/P1222063-1.jpg",
   "para": "Athletes from 21 countries descended on Fort Worth for the fifth DEKA World Championships, with women accounting for 52% of competitors and world titles claimed by athletes as young as 10.",
   "published": ""
- },
- "https://www.ccsinsight.com/blog/a-smoother-path-to-6g-for-operators/": {
-  "image": "https://www.ccsinsight.com/wp-content/uploads/2026/12/Path_to_6G.png",
-  "para": "Leading operators are now looking toward the 6G era, and they’re hopeful that a growing industry consensus will support a smooth transition to the technology.",
-  "published": "2026-12-16T10:24:38+00:00"
- },
- "https://www.ccsinsight.com/blog/agents-everywhere-interview-with-qualcomms-ben-timmons/": {
-  "image": "https://www.ccsinsight.com/wp-content/uploads/2026/11/Predictions_Qualcomm_Ben-Timmons.png",
-  "para": "At our Predictions for 2027 and Beyond event, I had the pleasure of speaking with Ben Timmons, Senior Director of Business Development at Qualcomm, about the rise of agentic AI and what it means for devices, networks and operators.",
-  "published": "2026-11-20T08:53:43+00:00"
- },
- "https://www.ccsinsight.com/blog/all-eyes-on-cityfibre-as-cma-blocks-nexfibre-netomnia-tie-up/": {
-  "image": "https://www.ccsinsight.com/wp-content/uploads/2026/12/Merger_Netomina_CityFibre.jpeg",
-  "para": "Yesterday, the Competition and Markets Authority (CMA) blocked Nexfibre’s proposed acquisition of Substantial Group’s fibre network, Netomnia. The announcement came as little surprise after the CMA’s negative initial assessment of the deal in October and Nexfibre’s subsequent decision to not offer remedies for concerns over pricing, service quality and customer choice.",
-  "published": "2026-12-15T17:20:42+00:00"
- },
- "https://www.ccsinsight.com/blog/aws-quick-makes-its-case-in-workplace-ai/": {
-  "image": "https://www.ccsinsight.com/wp-content/uploads/2026/11/Workplace_AI_enterprise.png",
-  "para": "Does the market need yet another AI productivity product? That question came to mind at an analyst roundtable hosted by Amazon Web Services (AWS) in London on 20 October, attended by FDM CCS Insight. The product in question, formerly Amazon Quick and renamed AWS Quick on 9 November, is described by AWS as “the AI workspace built only for work”. It marks a more deliberate move by AWS into enterprise productivity, workflow automation and agentic AI, and puts it up against established assistants such as Microsoft 365 Copilot, Salesforce Agentforce and Google Gemini Enterprise.",
-  "published": "2026-11-27T12:34:31+00:00"
- },
- "https://www.ccsinsight.com/blog/from-bill-payments-to-benefits-jazzcashs-path-to-becoming-pakistans-major-financial-services-platform/": {
-  "image": "https://www.ccsinsight.com/wp-content/uploads/2026/11/Pakistan_mobile_services.png",
-  "para": "This month I’ve been travelling in Africa where I’ve seen the tremendous impact of mobile technologies and mobile financial services across the continent. While I was on holiday in Kenya, I saw M-PESA extremely widely adopted, including at almost every trader in Kibera, Africa’s largest informal settlement with a population of somewhere between 500,000 and 1.2 million people (estimates vary greatly). At the Africa Tech Festival in Cape Town, where I’ve also been, the energy was enormous with a vibrant start-up pavilion complementing the large brands.",
-  "published": "2026-11-27T17:20:04+00:00"
- },
- "https://www.ccsinsight.com/blog/green-design-should-be-the-foundation-for-future-mobile-networks/": {
-  "image": "https://www.ccsinsight.com/wp-content/uploads/2026/11/Green_mobile_networks.png",
-  "para": "Energy efficiency is becoming even more important for mobile networks. Electricity costs are rising fast in most countries. To support increased data traffic, operators are using a greater number of spectrum bands, which often require different radios and antennas and threaten to raise energy usage.",
-  "published": "2026-11-23T15:20:09+00:00"
- },
- "https://www.ccsinsight.com/blog/orange-puts-trust-at-the-centre-of-its-annual-tech-showcase/": {
-  "image": "https://www.ccsinsight.com/wp-content/uploads/2026/11/Orange_OpenTech_2026_edit2.png",
-  "para": "Last week, I attended Orange’s annual technology showcase, OpenTech, in Paris. The event brought together hundreds of customers, partners, developers and the media to see over 50 product demonstrations and hear from senior executives. It was the fourth edition of the company’s event, and you can read my previous reviews from 2023, 2024 and 2025.",
-  "published": "2026-11-24T14:11:31+00:00"
- },
- "https://www.ccsinsight.com/blog/smartphone-intelligence-continues-to-evolve-with-rain-rfid/": {
-  "image": "https://www.ccsinsight.com/wp-content/uploads/2026/12/RFID_smartphones_intelligence.png",
-  "para": "Smartphones have gained numerous ways to interact with the real world. They may have started out as a tool to go online, but they’ve evolved to become something much more. With AI-native 6G, the mobile network will also gain new capabilities to sense the world. But AI is already here and improving quickly — no one is waiting for 6G to connect the physical world. AI models need large quantities of accurate real-world information to process for them to be valuable in understanding the world.",
-  "published": "2026-12-17T14:51:57+00:00"
- },
- "https://www.ccsinsight.com/blog/top-10-telecom-stories-of-2026/": {
-  "image": "https://www.ccsinsight.com/wp-content/uploads/2026/12/Telecom_stories_2026.png",
-  "para": "As another action-packed year in the telecom world draws to a close, it’s time for me to reveal my top stories of the past 12 months. You can also read my previous reviews of 2025, 2024, 2023, 2022, 2021 and 2020.",
-  "published": "2026-12-17T12:10:47+00:00"
- },
- "https://www.ccsinsight.com/blog/upgrading-5g-with-intelligent-technologies-can-deliver-improved-network-performance/": {
-  "image": "https://www.ccsinsight.com/wp-content/uploads/2026/12/5G_intelligent_network.jpeg",
-  "para": "Intelligent technology in mobile networks is already helping operators to improve performance, several years before the AI-native 6G standard arrives. Intelligence helps to reduce signal interference, improve channel estimation and cell scheduling. While this is neither as ambitious, or as hyped, as building mini AI data centres on mobile base station sites, such intelligent examples are becoming essential for the operation of mobile networks.",
-  "published": "2026-12-18T15:49:41+00:00"
  }
 }
