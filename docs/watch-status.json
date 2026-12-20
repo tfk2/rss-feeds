@@ -55,8 +55,9 @@
  },
  "Endurance Sportswire": {
   "ok": true,
-  "last_ok": "2026-12-20T11:00Z",
-  "error": "HTTPSConnectionPool(host='www.endurancesportswire.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.endurancesportswire.com', port=443) a"
+  "items": 12,
+  "kept": 0,
+  "last_ok": "2026-12-20T12:00Z"
  },
  "Garmin Newsroom": {
   "ok": true,
@@ -115,7 +116,7 @@
  "road.cc": {
   "ok": true,
   "items": 25,
-  "kept": 0,
+  "kept": 1,
   "last_ok": "2026-12-20T12:00Z"
  },
  "Cycling Weekly": {
