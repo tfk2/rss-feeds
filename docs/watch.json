@@ -1822,19 +1822,6 @@
     "watches"
    ],
    "excerpt": "Garmin and the German Ski Association (DSV) have signed a technology partnership that makes Garmin the “official equipment supplier of the German national ski teams,” Garmin Germany announced on December 10. The first contract runs through 2028. Image: Garmin. Athletes Choose for Themselves The deal isn’t tied to one team or discipline. Instead, each athlete […]"
-  },
-  {
-   "source": "Garmin Rumors",
-   "source_home": "https://garminrumors.com/",
-   "title": "Garmin’s Personal API Stopped Issuing Tokens to Cloud Servers on December 4, and Garmin Hasn’t Said Why",
-   "link": "https://garminrumors.com/garmin-personal-api-cloud-servers-http-500/",
-   "published": "2026-12-13T20:56:47Z",
-   "date": "2026-12-13",
-   "first_seen": "2026-12-13T21:01:27Z",
-   "topics": [
-    "watches"
-   ],
-   "excerpt": "Since December 4, Garmin’s Personal API has stopped handing out access tokens to requests that come from cloud servers, according to developers on Garmin’s forums. The same key still works from a home internet connection. Image: Garmin Forums. What’s Happening The Personal API, which Garmin launched in October, lets you pull your own activity and […]"
   }
  ]
 }
