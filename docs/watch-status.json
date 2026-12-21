@@ -38,7 +38,7 @@
  "Wearable Fans": {
   "ok": true,
   "items": 10,
-  "kept": 4,
+  "kept": 3,
   "last_ok": "2026-12-21T18:00Z"
  },
  "SammyGuru": {
@@ -98,7 +98,7 @@
  "9to5Mac Apple Watch": {
   "ok": true,
   "items": 100,
-  "kept": 7,
+  "kept": 6,
   "last_ok": "2026-12-21T18:00Z"
  },
  "Gizmochina": {
