@@ -18,8 +18,9 @@
  },
  "Gadgets & Wearables": {
   "ok": true,
-  "last_ok": "2026-12-21T00:00Z",
-  "error": "HTTPSConnectionPool(host='gadgetsandwearables.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='gadgetsandwearables.com', port=443) at 0x7f30"
+  "items": 10,
+  "kept": 10,
+  "last_ok": "2026-12-21T01:00Z"
  },
  "Zwift Insider": {
   "ok": true,
