@@ -122,7 +122,7 @@
  "Cycling Weekly": {
   "ok": true,
   "items": 50,
-  "kept": 4,
+  "kept": 3,
   "last_ok": "2026-12-21T13:00Z"
  },
  "Android Central": {
@@ -134,7 +134,7 @@
  "Notebookcheck": {
   "ok": true,
   "items": 500,
-  "kept": 23,
+  "kept": 22,
   "last_ok": "2026-12-21T13:00Z"
  },
  "Pocket-lint": {
