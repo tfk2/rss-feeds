@@ -14,7 +14,7 @@
  "Garmin Rumors": {
   "ok": true,
   "items": 30,
-  "kept": 20,
+  "kept": 21,
   "last_ok": "2026-12-21T19:00Z"
  },
  "Gadgets & Wearables": {
@@ -134,7 +134,7 @@
  "Notebookcheck": {
   "ok": true,
   "items": 500,
-  "kept": 22,
+  "kept": 21,
   "last_ok": "2026-12-21T19:00Z"
  },
  "Pocket-lint": {
