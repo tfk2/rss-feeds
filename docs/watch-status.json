@@ -115,9 +115,8 @@
  },
  "road.cc": {
   "ok": true,
-  "items": 25,
-  "kept": 2,
-  "last_ok": "2026-12-22T21:00Z"
+  "last_ok": "2026-12-22T21:00Z",
+  "error": "HTTPSConnectionPool(host='road.cc', port=443): Read timed out. (read timeout=20)"
  },
  "Cycling Weekly": {
   "ok": true,
@@ -134,7 +133,7 @@
  "Notebookcheck": {
   "ok": true,
   "items": 500,
-  "kept": 21,
+  "kept": 20,
   "last_ok": "2026-12-22T21:00Z"
  },
  "Pocket-lint": {
