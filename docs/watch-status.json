@@ -115,9 +115,8 @@
  },
  "road.cc": {
   "ok": true,
-  "items": 25,
-  "kept": 1,
-  "last_ok": "2026-12-22T00:00Z"
+  "last_ok": "2026-12-22T00:00Z",
+  "error": "502 Server Error: Bad Gateway for url: https://road.cc/rss"
  },
  "Cycling Weekly": {
   "ok": true,
