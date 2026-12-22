@@ -115,8 +115,9 @@
  },
  "road.cc": {
   "ok": true,
-  "last_ok": "2026-12-22T00:00Z",
-  "error": "502 Server Error: Bad Gateway for url: https://road.cc/rss"
+  "items": 25,
+  "kept": 1,
+  "last_ok": "2026-12-22T00:00Z"
  },
  "Cycling Weekly": {
   "ok": true,
@@ -133,7 +134,7 @@
  "Notebookcheck": {
   "ok": true,
   "items": 500,
-  "kept": 23,
+  "kept": 24,
   "last_ok": "2026-12-22T00:00Z"
  },
  "Pocket-lint": {
@@ -169,7 +170,7 @@
  "The Verge": {
   "ok": true,
   "items": 10,
-  "kept": 2,
+  "kept": 1,
   "last_ok": "2026-12-22T00:00Z"
  },
  "Engadget": {
