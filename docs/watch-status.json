@@ -139,8 +139,9 @@
  },
  "Pocket-lint": {
   "ok": true,
-  "last_ok": "2026-12-23T04:00Z",
-  "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  "items": 10,
+  "kept": 1,
+  "last_ok": "2026-12-23T04:00Z"
  },
  "TechRadar": {
   "ok": true,
@@ -174,8 +175,7 @@
  },
  "Engadget": {
   "ok": true,
-  "items": 20,
-  "kept": 2,
-  "last_ok": "2026-12-23T04:00Z"
+  "last_ok": "2026-12-23T04:00Z",
+  "error": "no items (bozo: none; starts: '<?xml version=\"1.0\" encoding=\"UTF-8\"?> <rss version=\"2.0\" xmlns:content=\"http://purl.org/rss/1.0/modules/content/\" ')"
  }
 }
