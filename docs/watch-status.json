@@ -134,7 +134,7 @@
  "Notebookcheck": {
   "ok": true,
   "items": 500,
-  "kept": 21,
+  "kept": 20,
   "last_ok": "2026-12-23T13:00Z"
  },
  "Pocket-lint": {
@@ -175,7 +175,8 @@
  },
  "Engadget": {
   "ok": true,
-  "last_ok": "2026-12-23T12:00Z",
-  "error": "no items (bozo: none; starts: '<?xml version=\"1.0\" encoding=\"UTF-8\"?> <rss version=\"2.0\" xmlns:content=\"http://purl.org/rss/1.0/modules/content/\" ')"
+  "items": 20,
+  "kept": 2,
+  "last_ok": "2026-12-23T13:00Z"
  }
 }
