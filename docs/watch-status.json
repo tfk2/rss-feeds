@@ -86,7 +86,7 @@
  "Android Authority": {
   "ok": true,
   "items": 80,
-  "kept": 3,
+  "kept": 4,
   "last_ok": "2026-12-23T16:00Z"
  },
  "MacRumors": {
@@ -140,7 +140,7 @@
  "Pocket-lint": {
   "ok": true,
   "items": 10,
-  "kept": 1,
+  "kept": 0,
   "last_ok": "2026-12-23T16:00Z"
  },
  "TechRadar": {
