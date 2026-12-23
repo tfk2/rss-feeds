@@ -149,11 +149,6 @@
   "para": "This month I’ve been travelling in Africa where I’ve seen the tremendous impact of mobile technologies and mobile financial services across the continent. While I was on holiday in Kenya, I saw M-PESA extremely widely adopted, including at almost every trader in Kibera, Africa’s largest informal settlement with a population of somewhere between 500,000 and 1.2 million people (estimates vary greatly). At the Africa Tech Festival in Cape Town, where I’ve also been, the energy was enormous with a vibrant start-up pavilion complementing the large brands.",
   "published": "2026-11-27T17:20:04+00:00"
  },
- "https://www.ccsinsight.com/blog/green-design-should-be-the-foundation-for-future-mobile-networks/": {
-  "image": "https://www.ccsinsight.com/wp-content/uploads/2026/11/Green_mobile_networks.png",
-  "para": "Energy efficiency is becoming even more important for mobile networks. Electricity costs are rising fast in most countries. To support increased data traffic, operators are using a greater number of spectrum bands, which often require different radios and antennas and threaten to raise energy usage.",
-  "published": "2026-11-23T15:20:09+00:00"
- },
  "https://www.ccsinsight.com/blog/orange-puts-trust-at-the-centre-of-its-annual-tech-showcase/": {
   "image": "https://www.ccsinsight.com/wp-content/uploads/2026/11/Orange_OpenTech_2026_edit2.png",
   "para": "Last week, I attended Orange’s annual technology showcase, OpenTech, in Paris. The event brought together hundreds of customers, partners, developers and the media to see over 50 product demonstrations and hear from senior executives. It was the fourth edition of the company’s event, and you can read my previous reviews from 2023, 2024 and 2025.",
@@ -173,5 +168,10 @@
   "image": "https://www.ccsinsight.com/wp-content/uploads/2026/12/5G_intelligent_network.jpeg",
   "para": "Intelligent technology in mobile networks is already helping operators to improve performance, several years before the AI-native 6G standard arrives. Intelligence helps to reduce signal interference, improve channel estimation and cell scheduling. While this is neither as ambitious, or as hyped, as building mini AI data centres on mobile base station sites, such intelligent examples are becoming essential for the operation of mobile networks.",
   "published": "2026-12-18T15:49:41+00:00"
+ },
+ "https://www.ccsinsight.com/blog/using-a-luneburg-lens-promises-to-revolutionise-microwave-backhaul/": {
+  "image": "https://www.ccsinsight.com/wp-content/uploads/2026/12/Mobile_backhaul_MB2.png",
+  "para": "Operators are seeking cost-effective ways to increase mobile network capacity as mobile data traffic continues to rise. The most visible response to this greater mobile network traffic is for operators to deploy new spectrum bands, like upper 6GHz, that add a sizeable amount of new capacity. Or, operators can expand the area of a country covered by existing capacity spectrum bands, boosting the ability of the network to cope with higher loads in more-suburban areas.",
+  "published": "2026-12-23T11:38:17+00:00"
  }
 }
