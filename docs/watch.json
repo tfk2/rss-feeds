@@ -14,6 +14,30 @@
    "excerpt": "The Woofen EEG cap helps dog owners track mood, focus, sleep quality, pain levels, and cognitive activity through a fur-friendly wearable design. The waterproof cap analyzes canine EEG data in real time and is expected to launch via Kickstarter in Q2 2027."
   },
   {
+   "source": "9to5Mac Apple Watch",
+   "source_home": "https://9to5mac.com/",
+   "title": "Apple Watch gets new fitness-focused ad: ‘Quitting is comfortable. Don’t give in.’",
+   "link": "https://9to5mac.com/2026/12/24/apple-watch-gets-new-fitness-focused-ad-quitting-is-comfortable-dont-give-in/",
+   "published": "2026-12-24T18:08:37Z",
+   "date": "2026-12-24",
+   "first_seen": "2026-12-24T18:10:48Z",
+   "topics": [],
+   "excerpt": "Apple is getting a head start on New Year’s resolutions with a new video promoting the Apple Watch Series 12 ( $309, reg. $399 ). The emphasis this time is on sticking with your fitness goals throughout the year. more…"
+  },
+  {
+   "source": "9to5Google",
+   "source_home": "https://9to5google.com/",
+   "title": "Pebble smartwatch reboot gets a major update with ‘Find My Phone,’ dark mode, more",
+   "link": "https://9to5google.com/2026/12/24/pebble-smartwatch-major-update/",
+   "published": "2026-12-24T17:40:00Z",
+   "date": "2026-12-24",
+   "first_seen": "2026-12-24T18:10:48Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "Pebble, the revival of one of the most beloved smartwatches, has announced some major updates to close out 2026, including some long-awaited features. more…"
+  },
+  {
    "source": "Gadgets & Wearables",
    "source_home": "https://gadgetsandwearables.com/",
    "title": "Pebble details big software update as 2 Duo battery life tops five weeks",
@@ -1666,19 +1690,6 @@
     "watches"
    ],
    "excerpt": "Apple today seeded the first betas of iOS 27.4, iPadOS 27.4, macOS Golden Gate 27.4, tvOS 27.4, and watchOS 27.4. The new software comes two days after Apple released the betas for developers. iOS 27.4 is a smaller update with limited new features. It introduces a new Safari Image Search option for uploading files or photos directly from the search interface to Google or another search engine of c"
-  },
-  {
-   "source": "Garmin News",
-   "source_home": "https://www.garminnews.com/",
-   "title": "Garmin Approach S72 Update 24.25 Fixes Treadmill and Swim Bugs",
-   "link": "https://www.garminnews.com/garmin-approach-s72-update-24-25-fixes-treadmill-and-swim-bugs/",
-   "published": "2026-12-17T18:02:51Z",
-   "date": "2026-12-17",
-   "first_seen": "2026-12-17T19:10:42Z",
-   "topics": [
-    "watches"
-   ],
-   "excerpt": "Garmin is releasing a new stable software update, version 24.25, for its Approach S72 golf smartwatch. Just like other recent patches from the company, this release skips new features and focuses on fixing a few annoying bugs to keep the watch dependable for everyday workouts. What Is Fixed in Version 24.25 This update addresses three […] The post Garmin Approach S72 Update 24.25 Fixes Treadmill a"
   }
  ]
 }
