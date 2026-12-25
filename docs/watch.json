@@ -16,6 +16,21 @@
   {
    "source": "Gadgets & Wearables",
    "source_home": "https://gadgetsandwearables.com/",
+   "title": "Suunto Run watches look set to gain Runna and TrainingPeaks integration",
+   "link": "https://gadgetsandwearables.com/2026/12/25/suunto-run-run-2-training-platform-update/",
+   "published": "2026-12-25T16:19:35Z",
+   "date": "2026-12-25",
+   "first_seen": "2026-12-25T16:21:00Z",
+   "topics": [
+    "watches",
+    "other_wearables",
+    "sports_software"
+   ],
+   "excerpt": "Here’s a nice Christmas surprise for anyone who bought one of Suunto’s lightweight running watches. A Suunto-branded graphic circulating on The post Suunto Run watches look set to gain Runna and TrainingPeaks integration appeared first on Gadgets & Wearables ."
+  },
+  {
+   "source": "Gadgets & Wearables",
+   "source_home": "https://gadgetsandwearables.com/",
    "title": "Why your Garmin can tell you to train and rest at the same time",
    "link": "https://gadgetsandwearables.com/2026/12/25/garmin-recovery-metrics-disagree/",
    "published": "2026-12-25T16:10:26Z",
@@ -41,19 +56,6 @@
    "excerpt": "Oura has acknowledged a bug that causes its iPhone app to repeatedly send data to Apple Health, leaving some users The post An Oura app bug is eating through iPhone storage and draining batteries appeared first on Gadgets & Wearables ."
   },
   {
-   "source": "Garmin Rumors",
-   "source_home": "https://garminrumors.com/",
-   "title": "What to Expect From Garmin in 2027",
-   "link": "https://garminrumors.com/what-to-expect-from-garmin-in-2027/",
-   "published": "2026-12-25T14:00:00Z",
-   "date": "2026-12-25",
-   "first_seen": "2026-12-25T14:01:06Z",
-   "topics": [
-    "watches"
-   ],
-   "excerpt": "2026 was a big year for Garmin, with the Fenix 9 and Fenix 9 Pro, the CIRQA Smart Band, MARQ Gen 3, the Enduro 4 and several record quarters. You can look back at all of it in The 2026 Cooldown, our year in review, also available as a PDF. Here’s what looks likely for […]"
-  },
-  {
    "source": "TechRadar",
    "source_home": "https://www.techradar.com/",
    "title": "Got a new Fitbit Air? Don't miss my 3 favorite hidden features",
@@ -65,6 +67,19 @@
     "watches"
    ],
    "excerpt": "Google's screenless fitness tracker has several clever tricks hidden away alongside the core features."
+  },
+  {
+   "source": "Garmin Rumors",
+   "source_home": "https://garminrumors.com/",
+   "title": "What to Expect From Garmin in 2027",
+   "link": "https://garminrumors.com/what-to-expect-from-garmin-in-2027/",
+   "published": "2026-12-25T14:00:00Z",
+   "date": "2026-12-25",
+   "first_seen": "2026-12-25T14:01:06Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "2026 was a big year for Garmin, with the Fenix 9 and Fenix 9 Pro, the CIRQA Smart Band, MARQ Gen 3, the Enduro 4 and several record quarters. You can look back at all of it in The 2026 Cooldown, our year in review, also available as a PDF. Here’s what looks likely for […]"
   },
   {
    "source": "Zwift Insider",
@@ -1483,19 +1498,6 @@
     "watches"
    ],
    "excerpt": "Garmin’s next Instinct appears to be on the way, and the lineup could get bigger. The Instinct 4 is expected to come in two versions like the Instinct 3: Solar, with a memory-in-pixel (MIP) display, and AMOLED. A new Instinct 4 Pro will join them, the first Pro model in the Instinct line, with a […]"
-  },
-  {
-   "source": "Garmin Rumors",
-   "source_home": "https://garminrumors.com/",
-   "title": "Garmin Releases Venu 4 Stable Version 19.28",
-   "link": "https://garminrumors.com/garmin-releases-venu-4-stable-version-19-28/",
-   "published": "2026-12-18T16:11:14Z",
-   "date": "2026-12-18",
-   "first_seen": "2026-12-18T16:20:52Z",
-   "topics": [
-    "watches"
-   ],
-   "excerpt": "Garmin’s stable software update 19.28 is rolling out to the Venu 4. See the full changelog and how to update."
   }
  ]
 }
