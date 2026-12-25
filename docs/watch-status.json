@@ -32,7 +32,7 @@
  "Garmin News": {
   "ok": true,
   "items": 12,
-  "kept": 10,
+  "kept": 9,
   "last_ok": "2026-12-25T18:00Z"
  },
  "Wearable Fans": {
@@ -152,7 +152,7 @@
  "Tom's Guide": {
   "ok": true,
   "items": 50,
-  "kept": 2,
+  "kept": 1,
   "last_ok": "2026-12-25T18:00Z"
  },
  "9to5Google": {
