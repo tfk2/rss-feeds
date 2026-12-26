@@ -14,6 +14,19 @@
    "excerpt": "The Woofen EEG cap helps dog owners track mood, focus, sleep quality, pain levels, and cognitive activity through a fur-friendly wearable design. The waterproof cap analyzes canine EEG data in real time and is expected to launch via Kickstarter in Q2 2027."
   },
   {
+   "source": "Engadget",
+   "source_home": "https://www.engadget.com/",
+   "title": "Your Wear OS smartwatch can use your phone to save battery when finding your location",
+   "link": "https://www.engadget.com/2352582/wear-os-watches-save-battery-using-phone-gps/",
+   "published": "2026-12-26T16:15:00Z",
+   "date": "2026-12-26",
+   "first_seen": "2026-12-26T16:31:13Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "A new Google Play Services release changes how Wear OS handles outdoor tracking. See who benefits most, what you give up and how to check that you have it."
+  },
+  {
    "source": "Gadgets & Wearables",
    "source_home": "https://gadgetsandwearables.com/",
    "title": "Why your new Garmin needs several weeks to figure you out",
@@ -175,19 +188,6 @@
    "excerpt": "Oura has acknowledged a bug that causes its iPhone app to repeatedly send data to Apple Health, leaving some users The post An Oura app bug is eating through iPhone storage and draining batteries appeared first on Gadgets & Wearables ."
   },
   {
-   "source": "Garmin Rumors",
-   "source_home": "https://garminrumors.com/",
-   "title": "What to Expect From Garmin in 2027",
-   "link": "https://garminrumors.com/what-to-expect-from-garmin-in-2027/",
-   "published": "2026-12-25T14:00:00Z",
-   "date": "2026-12-25",
-   "first_seen": "2026-12-25T14:01:06Z",
-   "topics": [
-    "watches"
-   ],
-   "excerpt": "2026 was a big year for Garmin, with the Fenix 9 and Fenix 9 Pro, the CIRQA Smart Band, MARQ Gen 3, the Enduro 4 and several record quarters. You can look back at all of it in The 2026 Cooldown, our year in review, also available as a PDF. Here’s what looks likely for […]"
-  },
-  {
    "source": "TechRadar",
    "source_home": "https://www.techradar.com/",
    "title": "Got a new Fitbit Air? Don't miss my 3 favorite hidden features",
@@ -199,6 +199,19 @@
     "watches"
    ],
    "excerpt": "Google's screenless fitness tracker has several clever tricks hidden away alongside the core features."
+  },
+  {
+   "source": "Garmin Rumors",
+   "source_home": "https://garminrumors.com/",
+   "title": "What to Expect From Garmin in 2027",
+   "link": "https://garminrumors.com/what-to-expect-from-garmin-in-2027/",
+   "published": "2026-12-25T14:00:00Z",
+   "date": "2026-12-25",
+   "first_seen": "2026-12-25T14:01:06Z",
+   "topics": [
+    "watches"
+   ],
+   "excerpt": "2026 was a big year for Garmin, with the Fenix 9 and Fenix 9 Pro, the CIRQA Smart Band, MARQ Gen 3, the Enduro 4 and several record quarters. You can look back at all of it in The 2026 Cooldown, our year in review, also available as a PDF. Here’s what looks likely for […]"
   },
   {
    "source": "Zwift Insider",
