@@ -1,0 +1,95 @@
+# Competitor watch list.
+# watch.py reads every source below, keeps only stories on the topics further down,
+# and writes one merged list to docs/watch.json (for Claude) and docs/watch.xml (for Inoreader).
+#
+# Each source:
+#   name:  shown in the list
+#   home:  the site's homepage (used for the nofollow credit line)
+#   type:  rss    an existing RSS or Atom feed at url
+#          wp     a WordPress REST API, url is the site root (e.g. https://example.com)
+#          local  a feed this repo builds itself from sites.yaml, url is docs/<slug>.xml
+#   filter: false  keep every story (only for sites that cover nothing but our topics)
+#   topics: [watches]  only keep stories on the listed topics (names from the topics section)
+#
+# A source that fails is logged as FAIL in the Actions run and the others carry on.
+
+keep_days: 7          # stories older than this drop out of watch.json
+
+sources:
+  # Specialist sites
+  - {name: Wareable, home: https://www.wareable.com/, type: local, url: docs/wareable.xml}
+  - {name: DC Rainmaker, home: https://www.dcrainmaker.com/, type: rss, url: https://www.dcrainmaker.com/feed/}
+  - {name: Garmin Rumors, home: https://garminrumors.com/, type: wp, url: https://garminrumors.com}
+  - {name: Gadgets & Wearables, home: https://gadgetsandwearables.com/, type: rss, url: https://gadgetsandwearables.com/feed/}
+  - {name: Zwift Insider, home: https://zwiftinsider.com/, type: rss, url: https://zwiftinsider.com/feed/}
+
+  - {name: Garmin News, home: https://www.garminnews.com/, type: rss, url: https://www.garminnews.com/feed/}
+  - {name: Wearable Fans, home: https://www.wearablefans.com/, type: rss, url: https://www.wearablefans.com/feed/}
+  # Blocks GitHub and Claude (403); read it in Inoreader instead.
+  #   - {name: Huawei Central, home: https://www.huaweicentral.com/, type: wp, url: https://www.huaweicentral.com, topics: [watches]}
+  - {name: SammyGuru, home: https://sammyguru.com/, type: rss, url: https://sammyguru.com/feed/, topics: [watches]}
+  - {name: Athletech News, home: https://athletechnews.com/, type: rss, url: https://athletechnews.com/feed/}
+  # Blocks GitHub and Claude (403); read it in Inoreader instead.
+  #   - {name: Endurance.biz, home: https://endurance.biz/, type: wp, url: https://endurance.biz}   # often a few days behind
+
+  - {name: Endurance Sportswire, home: https://www.endurancesportswire.com/, type: rss, url: https://www.endurancesportswire.com/feed/}
+
+  # Company newsrooms (primary sources)
+  - {name: Garmin Newsroom, home: https://www.garmin.com/en-US/newsroom/, type: rss, url: https://www.garmin.com/en-US/newsroom/feed/}
+  - {name: Apple Newsroom, home: https://www.apple.com/uk/newsroom/, type: rss, url: https://www.apple.com/uk/newsroom/rss-feed.rss, topics: [watches]}
+  - {name: Samsung Newsroom, home: https://news.samsung.com/global/, type: rss, url: https://news.samsung.com/global/feed, topics: [watches, other_wearables]}
+  - {name: Zwift press releases, home: https://news.zwift.com/, type: rss, url: https://news.zwift.com/en-WW/press_releases.atom}
+
+  # Software updates and leaks
+  - {name: Android Authority, home: https://www.androidauthority.com/, type: rss, url: https://www.androidauthority.com/feed/, topics: [watches, sports_software]}
+  - {name: MacRumors, home: https://www.macrumors.com/, type: rss, url: https://feeds.macrumors.com/MacRumors-All, topics: [watches]}
+  - {name: 9to5Mac Apple Watch, home: https://9to5mac.com/, type: rss, url: https://9to5mac.com/guides/apple-watch/feed/, filter: false}
+  - {name: Gizmochina, home: https://www.gizmochina.com/, type: rss, url: https://www.gizmochina.com/feed/, topics: [watches]}
+
+  # Cycling
+  - {name: Bikerumor, home: https://bikerumor.com/, type: rss, url: https://bikerumor.com/feed/}
+  - {name: road.cc, home: https://road.cc/, type: rss, url: https://road.cc/rss}
+  - {name: Cycling Weekly, home: https://www.cyclingweekly.com/, type: rss, url: https://www.cyclingweekly.com/feeds.xml}
+
+  # Generalist tech sites (heavily filtered)
+  - {name: Android Central, home: https://www.androidcentral.com/, type: rss, url: https://www.androidcentral.com/feeds/all}
+  - {name: Notebookcheck, home: https://www.notebookcheck.net/, type: rss, url: https://www.notebookcheck.net/News.152.100.html}
+  - {name: Pocket-lint, home: https://www.pocket-lint.com/, type: rss, url: https://www.pocket-lint.com/feed/}
+  - {name: TechRadar, home: https://www.techradar.com/, type: rss, url: https://www.techradar.com/feeds.xml}
+  - {name: Tom's Guide, home: https://www.tomsguide.com/, type: rss, url: https://www.tomsguide.com/feeds.xml}
+  - {name: 9to5Google, home: https://9to5google.com/, type: rss, url: https://9to5google.com/feed/}
+  - {name: WinFuture, home: https://winfuture.de/, type: rss, url: https://static.winfuture.de/feeds/WinFuture-News-rss2.0.xml}   # German
+  - {name: The Verge, home: https://www.theverge.com/, type: rss, url: https://www.theverge.com/rss/index.xml}
+  - {name: Engadget, home: https://www.engadget.com/, type: rss, url: https://www.engadget.com/rss.xml, topics: [watches, other_wearables]}
+
+# A story is kept when its title or excerpt matches any topic pattern (case-insensitive
+# regular expressions, whole words) and matches none of the exclude patterns.
+topics:
+  watches: >-
+    garmin|fenix|forerunner|epix|enduro|instinct|venu|vivoactive|marq|coros|suunto|polar|
+    apple watch|watchos|wear ?os|galaxy watch|pixel watch|fitbit|amazfit|zepp|huawei watch|
+    xiaomi (?:watch|band)|smart ?watch(?:es)?|running watch(?:es)?|gps watch(?:es)?|
+    sports? watch(?:es)?|multisport watch(?:es)?|triathlon watch(?:es)?
+  cycling_computers: >-
+    wahoo|elemnt|kickr|hammerhead|karoo|bryton|igpsport|edge \d{3,4}|bike computers?|
+    cycling computers?|power ?meters?|favero|assioma|4iiii|stages cycling|sram axs|
+    smart trainers?|tacx|tickr
+  sports_earphones: >-
+    shokz|openrun|openswim|openfit|powerbeats|beats fit|airpods|jabra elite|bone[- ]conduction|
+    open[- ]ear|(?:running|sports?|workout|gym) (?:earbuds|headphones)
+  other_wearables: >-
+    whoop|oura|ultrahuman|ringconn|smart ?rings?|fitness trackers?|heart rate monitors?|
+    chest straps?|\bhrm\b|stryd|muscle oxygen|cgm|glucose monitor|recovery tracker|
+    blood pressure watch|wearables?
+  sports_software: >-
+    strava|trainingpeaks|training ?peaks|zwift|runna|komoot|intervals\.icu|rouvy|mywhoosh|
+    trainerroad|final surge|connect iq|garmin connect|apple fitness|apple health|health ?kit|
+    samsung health|polar flow|suunto app|coros app|nike run club|ladder app|peloton
+
+# Exclude is checked against the title of every story, even from unfiltered sources.
+# Reviews, buyer's guides and comparisons are not news, so they are left out too.
+exclude: >-
+    ^best\b|\breview\b|hands-on|tested and compared|\bvs\.?\b|\bversus\b|
+    \bdeals?\b|% off|\bsave (?:\$|£|up to)|price cut|price drop|lowest price|cheapest|
+    black friday|cyber monday|prime day|coupon|promo code|\bsale\b|giveaway|\bquiz\b|wordle|
+    connections hint|horoscope
